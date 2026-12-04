@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T03:40:00+09:00",
+ "updatedAt": "2026-12-05T03:40:00+09:00",
  "home": "小平駅・一橋学園駅（各徒歩15分）",
  "items": [
   {
@@ -36,106 +36,35 @@
    "src": "江戸東京たてもの園"
   },
   {
-   "id": "2026-10-yomiuriland-jewel",
-   "cat": "fest",
-   "title": "よみうりランド ジュエルミネーション",
-   "desc": "丘の上の遊園地全体が宝石のような光に包まれる大型イルミネーション。夜景とアトラクションの両方が楽しめます。",
-   "start": "2026-10-29",
-   "end": "2027-04-04",
-   "time": "16:00〜20:30頃（季節で変動）",
-   "venue": "よみうりランド",
-   "area": "稲城市",
-   "price": "大人1,800円ほか（入園料込み・のりもの別）",
+   "id": "2026-12-kanda-curry-stamp-rally",
+   "cat": "food",
+   "title": "第13回 神田カレー街食べ歩きスタンプラリー2026",
+   "desc": "神田エリアのカレー店152店を巡るスタンプラリー。規定数以上集めて応募するとマイスター賞がもらえる。",
+   "start": "2026-08-01",
+   "end": "2026-12-20",
+   "venue": "神田カレー街 参加店舗",
+   "area": "千代田区",
    "free": false,
    "train": {
     "kodaira": {
-     "min": 55,
-     "note": "西武新宿線・京王線で京王よみうりランド（ゴンドラ）"
-    },
-    "hitotsubashi": {
      "min": 50,
-     "note": "国分寺→中央線・京王線で京王よみうりランド"
+     "note": "国分寺→中央線で神田"
+    },
+    "hitotsubashi": {
+     "min": 45,
+     "note": "同左"
     }
    },
    "car": {
-    "min": 40
+    "min": 65
    },
    "tags": [
-    "イルミネーション",
-    "遊園地"
+    "カレー",
+    "スタンプラリー"
    ],
-   "url": "https://illumi.walkerplus.com/detail/ar0313e17494/",
+   "url": "https://www.walkerplus.com/event/ar0313e607065/",
    "src": "ウォーカープラス",
-   "img": "https://image.walkerplus.com/wpimg/walkertouch/wtd/event/94/n/17494_13.jpg"
-  },
-  {
-   "id": "2026-11-showa-koyo",
-   "cat": "fest",
-   "title": "黄葉・紅葉まつり＆秋の夜散歩2026",
-   "desc": "かたらいのイチョウ並木・カナール・日本庭園が夜にライトアップされる秋の恒例行事。昼の紅葉と夜景を両方楽しめます。",
-   "start": "2026-10-29",
-   "end": "2026-11-29",
-   "time": "開園9:30〜21:00／点灯16:30〜20:30",
-   "venue": "国営昭和記念公園",
-   "area": "立川市",
-   "price": "入園料のほか、夜の日本庭園は観賞券 大人1,200円",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 30,
-     "note": "国分寺線→国分寺→中央線で西立川"
-    },
-    "hitotsubashi": {
-     "min": 20,
-     "note": "多摩湖線→国分寺→中央線で西立川"
-    }
-   },
-   "car": {
-    "min": 25,
-    "parking": "あり（有料）"
-   },
-   "tags": [
-    "紅葉",
-    "ライトアップ",
-    "屋外"
-   ],
-   "url": "https://www.showakinen-koen.jp/event/58732/",
-   "src": "国営昭和記念公園"
-  },
-  {
-   "id": "2026-11-moomin-christmas-hanno",
-   "cat": "fest",
-   "title": "ムーミン谷のクリスマス2026／メッツァの北欧クリスマス",
-   "desc": "飯能のムーミンバレーパークとメッツァビレッジで開催される冬のイベント。ショーやナイトパス、湖上花火（週末・祝日ほか）、北欧クリスマスの催しが楽しめる。",
-   "start": "2026-10-31",
-   "end": "2026-12-25",
-   "time": "10:00〜20:00（日により異なる）",
-   "venue": "ムーミンバレーパーク／メッツァビレッジ（飯能市宮沢）",
-   "area": "飯能市",
-   "price": "メッツァビレッジ入場無料／パーク1日券 大人4,300円（当日）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 70,
-     "note": "西武新宿線で所沢、西武池袋線で飯能、バス・徒歩でメッツァ"
-    },
-    "hitotsubashi": {
-     "min": "75",
-     "note": "西武国分寺線で所沢、西武池袋線で飯能、バス・徒歩でメッツァ"
-    }
-   },
-   "car": {
-    "min": 45,
-    "parking": "あり"
-   },
-   "tags": [
-    "クリスマス",
-    "北欧",
-    "花火",
-    "家族向け"
-   ],
-   "url": "https://metsa-hanno.com/event/47204/",
-   "src": "メッツァ公式"
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/65/l2/607065.jpg"
   },
   {
    "id": "2026-11-green-springs-illumi",
@@ -235,106 +164,6 @@
    "img": "https://musashino-kanko.com/wp/wp-content/uploads/2026/10/78af37592e7b79b6202543f48f13b67a.jpg"
   },
   {
-   "id": "2026-11-roppongi-hills-xmas",
-   "cat": "fest",
-   "title": "ROPPONGI HILLS CHRISTMAS 2026 けやき坂イルミネーション",
-   "desc": "六本木ヒルズのけやき坂通りを彩るクリスマスイルミネーション。",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "time": "17:00〜22:00",
-   "venue": "六本木ヒルズ けやき坂通り",
-   "area": "港区",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 55,
-     "note": "高田馬場・新宿経由で六本木"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "国分寺・新宿経由で六本木"
-    }
-   },
-   "car": {
-    "min": 60,
-    "parking": "周辺に有料駐車場あり"
-   },
-   "tags": [
-    "イルミネーション",
-    "屋外",
-    "夜"
-   ],
-   "url": "https://illumi.walkerplus.com/detail/ar0313e17503/",
-   "src": "ウォーカープラス",
-   "img": "https://image.walkerplus.com/wpimg/walkertouch/wtd/event/03/n/17503_4.jpg"
-  },
-  {
-   "id": "2026-11-skytree-xmas-market",
-   "cat": "fest",
-   "title": "絵本の中のクリスマスマーケット in 東京スカイツリータウン",
-   "desc": "東京ソラマチ4階スカイアリーナで開かれるクリスマスマーケット。入場無料。",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "time": "11:00〜22:00（L.O.21:00）",
-   "venue": "東京ソラマチ4階 スカイアリーナ",
-   "area": "墨田区",
-   "price": "入場無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "西武新宿線で高田馬場、山手線・半蔵門線等で押上"
-    },
-    "hitotsubashi": {
-     "min": "60",
-     "note": "西武国分寺線・中央線で神田・錦糸町経由等で押上"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "クリスマスマーケット",
-    "スカイツリー",
-    "無料"
-   ],
-   "url": "https://www.zato.co.jp/",
-   "src": "PR TIMES（運営会社発表）"
-  },
-  {
-   "id": "2026-11-saitama-cocoon-christmas",
-   "cat": "fest",
-   "title": "コクーンシティ クリスマス",
-   "desc": "さいたま新都心のコクーンシティで開かれるクリスマスマーケットとイルミネーション。イルミは2027/2/14まで続く。",
-   "start": "2026-11-07",
-   "end": "2026-12-25",
-   "time": "マーケット12:00-22:00、イルミ17:00-23:00",
-   "venue": "コクーンシティ",
-   "area": "さいたま市",
-   "price": "入場無料（飲食・物販は別）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 60,
-     "note": "西武新宿線→高田馬場→埼京線でさいたま新都心"
-    },
-    "hitotsubashi": {
-     "min": 60,
-     "note": "国分寺→中央線・埼京線でさいたま新都心"
-    }
-   },
-   "car": {
-    "min": 55
-   },
-   "tags": [
-    "クリスマスマーケット",
-    "イルミネーション"
-   ],
-   "url": "https://www.cocooncity.jp/christmas2026/",
-   "src": "コクーンシティ公式"
-  },
-  {
    "id": "2026-11-musashisakai-illumi",
    "cat": "fest",
    "title": "武蔵境イルミネーション2026",
@@ -365,203 +194,37 @@
    "img": "https://musashino-kanko.com/wp/wp-content/uploads/2026/10/cc4d31291f8b5feca114d266423114f6.jpg"
   },
   {
-   "id": "2026-11-chuo-pokemon-legend-research",
-   "cat": "family",
-   "title": "レジェンドリサーチ in 日本橋＆八重洲",
-   "desc": "東京駅周辺の三井不動産グループ施設に、伝説のポケモンなど19匹の立像が登場。有料の謎解きキット（3,300円）もある。",
-   "start": "2026-11-11",
-   "end": "2026-11-29",
-   "venue": "日本橋三井タワー、COREDO室町、東京ミッドタウン八重洲ほか",
-   "area": "中央区",
-   "price": "観覧無料／謎解きキット3,300円",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 60,
-     "note": "国分寺→中央線で東京→日本橋"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺→中央線で東京→日本橋"
-    }
-   },
-   "car": {
-    "min": 65
-   },
-   "tags": [
-    "ポケモン",
-    "謎解き",
-    "無料"
-   ],
-   "url": "https://pokemongo.com/news/legend_research_jp",
-   "src": "Pokémon GO公式ニュース"
-  },
-  {
-   "id": "2026-11-suginami-shinei-50th",
-   "cat": "family",
-   "title": "「シンエイ動画50周年」展（杉並アニメーションミュージアム）",
-   "desc": "シンエイ動画の作品を振り返る企画展。セル画などを展示。月曜休館。",
-   "start": "2026-11-11",
-   "end": "2026-11-29",
-   "time": "10:00-18:00（入館17:30まで）",
-   "venue": "杉並アニメーションミュージアム",
-   "area": "杉並区",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "西武新宿線→中央線で荻窪"
-    },
-    "hitotsubashi": {
-     "min": 35,
-     "note": "国分寺→中央線で荻窪"
-    }
-   },
-   "car": {
-    "min": 45
-   },
-   "tags": [
-    "アニメ",
-    "展覧会",
-    "無料"
-   ],
-   "url": "https://www.city.suginami.tokyo.jp/s033/event/26970.html",
-   "src": "杉並区"
-  },
-  {
-   "id": "2026-11-marunouchi-illumi",
+   "id": "2026-11-hibiya-magic-time-illumi",
    "cat": "fest",
-   "title": "丸の内イルミネーション2026",
-   "desc": "東京駅前の丸の内仲通りなどを彩る、25回目を迎える冬の風物詩。行幸通りは11月27日〜12月25日。",
+   "title": "HIBIYA Magic Time Illumination 2026（東京ミッドタウン日比谷）",
+   "desc": "日比谷ステップ広場に高さ約8mのフルカラーのツリーが立つ冬のイルミネーション。ツリーの特別演出は12/25まで。",
    "start": "2026-11-12",
-   "end": "2027-02-14",
-   "time": "16:00〜23:00（12月は24時まで延長予定）",
-   "venue": "丸の内仲通り・行幸通り周辺",
+   "end": "2027-02-28",
+   "time": "16:00〜23:00",
+   "venue": "東京ミッドタウン日比谷",
    "area": "千代田区",
    "price": "無料",
    "free": true,
    "train": {
     "kodaira": {
-     "min": 60,
-     "note": "国分寺経由、中央線で東京駅"
+     "min": 55,
+     "note": "国分寺→中央線で東京→有楽町"
     },
     "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺経由、中央線で東京駅"
+     "min": 50,
+     "note": "同左"
     }
    },
    "car": {
-    "min": 65,
-    "parking": "なし（公共交通推奨）"
+    "min": 60,
+    "parking": "周辺有料駐車場"
    },
    "tags": [
     "イルミネーション",
-    "屋外",
-    "夜"
-   ],
-   "url": "https://www.marunouchi.com/lp/brightholiday2026/",
-   "src": "丸の内",
-   "img": "https://image.walkerplus.com/wpimg/walkertouch/wtd/event/71/n/17371_9.jpg"
-  },
-  {
-   "id": "2026-11-yokohama-minatomirai-xmas",
-   "cat": "fest",
-   "title": "みなとみらいクリスマスマーケット2026",
-   "desc": "みなとみらいのグランモール公園で開かれるクリスマスマーケット。",
-   "start": "2026-11-13",
-   "end": "2026-12-25",
-   "time": "11:00-21:30",
-   "venue": "グランモール公園",
-   "area": "横浜市",
-   "price": "入場無料（飲食代別）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 85,
-     "note": "新宿・渋谷経由→みなとみらい線でみなとみらい"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺→中央線・東横線等でみなとみらい"
-    }
-   },
-   "car": {
-    "min": 85,
-    "parking": "少ない（公共交通推奨）"
-   },
-   "tags": [
-    "クリスマスマーケット"
-   ],
-   "url": "https://www.enjoytokyo.jp/feature/christmas/topics_market_kanto/",
-   "src": "enjoytokyo"
-  },
-  {
-   "id": "2026-11-tokyotower-xmas-market",
-   "cat": "fest",
-   "title": "TOKYO TOWER Christmas Market 2026",
-   "desc": "東京タワー正面玄関前広場の特設会場で開かれるクリスマスマーケット。入場は無料で、飲食・物販は別料金。",
-   "start": "2026-11-13",
-   "end": "2026-12-25",
-   "time": "12:00〜22:00（L.O.21:30）",
-   "venue": "東京タワー正面玄関前広場",
-   "area": "港区",
-   "price": "入場無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 60,
-     "note": "西武新宿線で高田馬場、山手線・都営線等で赤羽橋または御成門"
-    },
-    "hitotsubashi": {
-     "min": "55",
-     "note": "西武国分寺線・中央線で新宿経由、地下鉄で赤羽橋"
-    }
-   },
-   "car": {
-    "min": 60
-   },
-   "tags": [
-    "クリスマスマーケット",
-    "東京タワー",
     "無料"
    ],
-   "url": "https://christmasmarket.jp/202611-tokyotower",
-   "src": "主催（クリスマスマーケット実行委員会）"
-  },
-  {
-   "id": "2026-11-kadokawa-shokudo-tokorozawa",
-   "cat": "food",
-   "title": "角川食堂「秋の実りとスイーツフェア」",
-   "desc": "さつまいも・栗・かぼちゃ・きのこ・秋鮭など秋の食材を使ったブッフェ。栗のチーズケーキや紫芋プリンなどの限定デザートも並ぶ。",
-   "start": "2026-11-14",
-   "end": "2026-11-30",
-   "time": "11:00〜17:00（L.O.16:00）火曜休",
-   "venue": "ところざわサクラタウン 角川食堂",
-   "area": "所沢市",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 50,
-     "note": "西武線で所沢→武蔵野線で東所沢→徒歩約10分"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺→西国分寺→武蔵野線で東所沢→徒歩"
-    }
-   },
-   "car": {
-    "min": 30,
-    "parking": "あり"
-   },
-   "tags": [
-    "ブッフェ",
-    "スイーツ",
-    "秋"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0311e614256/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/56/l2/614256.jpg"
+   "url": "https://www.walkerplus.com/article/1450876/",
+   "src": "ウォーカープラス"
   },
   {
    "id": "2026-11-tamacenter-illumi",
@@ -599,41 +262,6 @@
    "img": "https://image.walkerplus.com/wpimg/walkertouch/wtd/event/83/n/17383_6.jpg"
   },
   {
-   "id": "2026-11-ebisu-baccarat-eternal-lights",
-   "cat": "fest",
-   "title": "Baccarat ETERNAL LIGHTS（恵比寿ガーデンプレイス）",
-   "desc": "センター広場に高さ約5mの大型バカラシャンデリアが灯る恵比寿の冬の恒例イルミネーション。ツリーとクリスマスマルシェも12/25まで。",
-   "start": "2026-11-14",
-   "end": "2027-01-11",
-   "time": "11:00〜23:00",
-   "venue": "恵比寿ガーデンプレイス センター広場",
-   "area": "渋谷区",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 50,
-     "note": "西武新宿線で高田馬場、山手線で恵比寿"
-    },
-    "hitotsubashi": {
-     "min": "45",
-     "note": "西武国分寺線・中央線で国分寺経由、中央線・山手線で恵比寿"
-    }
-   },
-   "car": {
-    "min": 55,
-    "parking": "あり"
-   },
-   "tags": [
-    "イルミネーション",
-    "シャンデリア",
-    "恵比寿",
-    "無料"
-   ],
-   "url": "https://event.gardenplace.jp/special/2026baccarat/",
-   "src": "恵比寿ガーデンプレイス"
-  },
-  {
    "id": "2026-11-kodaira-mewtech-xmas",
    "cat": "family",
    "title": "クリスマスワークショップ 3色のLEDが光るドアチャイムを作ろう",
@@ -666,41 +294,6 @@
    ],
    "url": "https://iko-yo.net/events/532519",
    "src": "いこーよ"
-  },
-  {
-   "id": "2026-11-tokyo-snow-dome-city",
-   "cat": "family",
-   "title": "TOKYO SNOW DOME CITY（東京ドームシティ ウィンターイルミネーション）",
-   "desc": "シナモロールとのコラボを掲げる、東京ドームシティ全体の冬のイルミネーション。11月19日に点灯開始。",
-   "start": "2026-11-19",
-   "end": "2027-02-28",
-   "time": "17:00〜24:00（変更あり）",
-   "venue": "東京ドームシティ",
-   "area": "文京区",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 55,
-     "note": "西武新宿線・中央線・丸ノ内線等で水道橋/後楽園"
-    },
-    "hitotsubashi": {
-     "min": 60,
-     "note": "国分寺・中央線経由で水道橋"
-    }
-   },
-   "car": {
-    "min": 55,
-    "parking": "周辺の有料駐車場（公共交通推奨）"
-   },
-   "tags": [
-    "イルミネーション",
-    "夜",
-    "キャラクター"
-   ],
-   "url": "https://www.tokyo-dome.co.jp/illumination/",
-   "src": "東京ドームシティ",
-   "img": "https://www.tokyo-dome.co.jp/themes/common/img/ogp/ogp.jpg"
   },
   {
    "id": "2026-11-fuchu-mannaka-illumi",
@@ -767,68 +360,6 @@
    ],
    "url": "https://www.musashino-shouren.com/event/illumi2026/",
    "src": "三鷹駅北口商店会"
-  },
-  {
-   "id": "2026-11-tokyo-xmas-market",
-   "cat": "fest",
-   "title": "東京クリスマスマーケット（新豊洲）",
-   "desc": "ベイエリアの新豊洲で今年初開催となるクリスマスマーケット。芝公園会場は12月4日〜25日の開催です。",
-   "start": "2026-11-20",
-   "end": "2026-12-25",
-   "time": "11:00〜21:30（初日は16:00〜、最終入場20:30）",
-   "venue": "新豊洲（江東区豊洲6-4）",
-   "area": "江東区",
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "新宿線・中央線経由で豊洲／新豊洲"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "国分寺→中央線経由で豊洲／新豊洲"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "クリスマス",
-    "グルメ"
-   ],
-   "url": "https://tokyochristmas.net/",
-   "src": "公式サイト"
-  },
-  {
-   "id": "2026-11-yokohama-akarenga-xmas",
-   "cat": "fest",
-   "title": "横浜赤レンガ倉庫 Christmas Market",
-   "desc": "横浜赤レンガ倉庫のイベント広場で開かれる本格的なクリスマスマーケット。",
-   "start": "2026-11-20",
-   "end": "2026-12-25",
-   "time": "11:00-21:00〜22:00（エリアで異なる）",
-   "venue": "横浜赤レンガ倉庫イベント広場",
-   "area": "横浜市",
-   "price": "入場料500円〜（飲食・物販は別）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 85,
-     "note": "新宿・渋谷経由→みなとみらい線で馬車道"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺→中央線・東横線等で馬車道"
-    }
-   },
-   "car": {
-    "min": 85,
-    "parking": "少ない（公共交通推奨）"
-   },
-   "tags": [
-    "クリスマスマーケット"
-   ],
-   "url": "https://www.enjoytokyo.jp/feature/christmas/topics_market_kanto/",
-   "src": "enjoytokyo"
   },
   {
    "id": "2026-11-bloom-truck-market-hachioji",
@@ -958,40 +489,6 @@
    },
    "car": {
     "min": 50,
-    "parking": "なし"
-   }
-  },
-  {
-   "id": "2026-10-haikyu-challengers",
-   "cat": "family",
-   "title": "古舘春一 ハイキュー!!展 挑戦者たち",
-   "desc": "原画や描き下ろしイラストで『ハイキュー!!』の物語をたどる展覧会。日時指定制で後期は12/1〜。",
-   "start": "2026-11-21",
-   "end": "2027-01-11",
-   "time": "10:00〜20:00（最終入館は閉館30分前）",
-   "venue": "森アーツセンターギャラリー（六本木ヒルズ森タワー52階）",
-   "area": "港区",
-   "free": false,
-   "tags": [
-    "アニメ",
-    "漫画",
-    "展覧会",
-    "六本木"
-   ],
-   "url": "https://eplus.jp/haikyu-challengers-ex/",
-   "src": "イープラス（公式チケット）",
-   "train": {
-    "kodaira": {
-     "min": 55,
-     "note": "中央線・地下鉄で六本木（日比谷線 六本木駅直結）"
-    },
-    "hitotsubashi": {
-     "min": 45,
-     "note": "中央線・地下鉄で六本木"
-    }
-   },
-   "car": {
-    "min": 55,
     "parking": "なし"
    }
   },
@@ -1129,39 +626,6 @@
    "img": "https://www.seibuen-amusement-park.jp/2026-ch-w-1920.jpg"
   },
   {
-   "id": "2026-11-ikebukuro-tamago-fes",
-   "cat": "food",
-   "title": "卵フェスin東京2026",
-   "desc": "約9万個のたまごを使ったたまごかけごはん食べ放題が目玉。卵や鶏を使ったスイーツ・惣菜など約25ブースのフードエリアは入場無料。",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "time": "10:00-20:00（最終日18:30閉場）",
-   "venue": "サンシャインシティ ワールドインポートマートビル4階 展示ホールA1",
-   "area": "豊島区",
-   "price": "食べ放題1,500円（事前予約制）、フードエリア入場無料",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "乗換→池袋線で池袋"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "国分寺経由→池袋"
-    }
-   },
-   "car": {
-    "min": 50,
-    "parking": "あり"
-   },
-   "tags": [
-    "卵",
-    "フェス"
-   ],
-   "url": "https://japantkg.theshop.jp/",
-   "src": "卵フェス公式"
-  },
-  {
    "id": "2026-11-harajuku-holiday-market",
    "cat": "fest",
    "title": "HOLIDAY MARKET powered by nanoblock（原宿 and ST TOKYO）",
@@ -1195,69 +659,39 @@
    "src": "and ST TOKYO"
   },
   {
-   "id": "2026-11-roppongi-rock-anthem-ex",
-   "cat": "music",
-   "title": "ロックアンセムEX",
-   "desc": "11/27はOKAMOTO'S・ドレスコーズ・THE BAWDIES、11/29はBase Ball Bear・山内総一郎ほかが出るロックイベント。",
+   "id": "2026-12-tokyodome-chokaguya",
+   "cat": "family",
+   "title": "超かぐや姫！×東京ドームシティ ～MEMORIAL WONDER LAND～",
+   "desc": "映画『超かぐや姫！』とのコラボ企画。アトラクションの特別演出、スタンプラリー、ライトショー、限定グッズなどが楽しめる。12/16から内容が変わる。",
    "start": "2026-11-27",
-   "time": "11/27 19:00開演、11/29 17:00開演（11/28は開催なし）",
-   "venue": "EX THEATER ROPPONGI",
-   "area": "港区（六本木）",
+   "end": "2027-01-03",
+   "time": "アトラクションズの営業時間に準ずる",
+   "venue": "東京ドームシティ アトラクションズ",
+   "area": "文京区",
+   "price": "アトラクション券 Memorial 1=2,300円、Memorial 3=4,600円ほか",
    "free": false,
    "train": {
     "kodaira": {
      "min": 55,
-     "note": "西武新宿線で高田馬場→大江戸線等で六本木"
+     "note": "国分寺→中央線で水道橋＋徒歩1分"
     },
     "hitotsubashi": {
      "min": 50,
-     "note": "中央線で新宿→大江戸線で六本木"
+     "note": "同左"
     }
    },
    "car": {
-    "min": 55
+    "min": 60,
+    "parking": "周辺有料駐車場（公共交通推奨）"
    },
    "tags": [
-    "ロック",
-    "ライブ"
+    "アニメ",
+    "コラボ",
+    "遊園地"
    ],
-   "url": "https://eplus.jp/sf/detail/4627210001-P0030001",
-   "src": "イープラス"
-  },
-  {
-   "id": "2026-11-fuchu-kyodo-matsuri",
-   "cat": "fest",
-   "title": "第12回府中市民協働まつり",
-   "desc": "市民活動団体が100団体以上集まり、ブース出展、ステージ発表、パネル展示、スタンプラリーなどを行う市民まつり。",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "time": "10:00〜16:00",
-   "venue": "府中市市民活動センター プラッツ（ル・シーニュ5・6階）ほか",
-   "area": "府中市",
-   "price": "入場無料（一部有料プログラムあり）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "国分寺経由、武蔵野線・京王線で府中方面"
-    },
-    "hitotsubashi": {
-     "min": 22,
-     "note": "国分寺経由で府中駅方面"
-    }
-   },
-   "car": {
-    "min": 28,
-    "parking": "周辺に有料駐車場あり"
-   },
-   "tags": [
-    "市民まつり",
-    "屋内",
-    "ステージ"
-   ],
-   "url": "https://fuchu-planet.jp/organizations/520/activities/2062",
-   "src": "府中プラネット",
-   "img": "https://s3-ap-northeast-1.amazonaws.com/planet-backet/images/activity_photo/2932/m.png?1793750887"
+   "url": "https://www.tokyo-dome.co.jp/at-raku/event/cpk_mwl/",
+   "src": "東京ドームシティ公式",
+   "img": "https://www.tokyo-dome.co.jp/files/facilities/atraku/event/CPK/4-3KV.jpg"
   },
   {
    "id": "2026-11-kakibugyo-fujimino",
@@ -1389,135 +823,6 @@
    "src": "ところざわサクラタウン"
   },
   {
-   "id": "2026-11-higashimurayama-marusuzuen",
-   "cat": "family",
-   "title": "冬の丸鈴園をまるごと体験（みかん狩り・干し柿・輪飾り作り）",
-   "desc": "東村山の農園で、みかん狩り、旬の野菜の収穫、干し柿作り、地場のわらでの正月用輪飾り作りを体験できる2日間。予約制。",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "time": "9:00〜11:30",
-   "venue": "丸鈴園 庭先販売所（東村山市野口町4-23-1）",
-   "area": "東村山市",
-   "price": "不明（公式サイトから予約、1セット最大4名）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 15,
-     "note": "西武新宿線で東村山、徒歩約8分"
-    },
-    "hitotsubashi": {
-     "min": 25,
-     "note": "バス等で西武新宿線沿線へ、東村山から徒歩約8分"
-    }
-   },
-   "car": {
-    "min": 20
-   },
-   "tags": [
-    "農業体験",
-    "収穫",
-    "親子"
-   ],
-   "url": "https://marusuzuen.tokyo/",
-   "src": "丸鈴園（いこーよ掲載）"
-  },
-  {
-   "id": "2026-11-shinjuku-edo-wave-2026",
-   "cat": "music",
-   "title": "Tokyo International Music Festival EDO WAVE 2026 ええじゃないか!江戸国際音楽祭",
-   "desc": "海外ゲストと国内バンドが出る国際音楽祭。新宿LOFTで開催。",
-   "start": "2026-11-29",
-   "time": "15:30開演（14:30開場）",
-   "venue": "新宿 LOFT",
-   "area": "新宿区",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "西武新宿線で西武新宿、徒歩"
-    },
-    "hitotsubashi": {
-     "min": 35,
-     "note": "中央線で新宿、徒歩"
-    }
-   },
-   "car": {
-    "min": 50
-   },
-   "tags": [
-    "フェス",
-    "ロック"
-   ],
-   "url": "https://eplus.jp/sf/detail/4580500001-P0030001",
-   "src": "イープラス"
-  },
-  {
-   "id": "2026-12-kawaguchi-nabe-matsuri",
-   "cat": "food",
-   "title": "川口×絶品グルメ鍋祭り2026",
-   "desc": "川口駅東口の広場で全国各地の鍋料理20種類以上や串焼き、からあげなどを味わえる冬のグルメ祭り。食べ歩きスタンプラリーもある。",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": "12/4 17:00〜20:30、12/5 10:00〜20:30、12/6 10:00〜18:00",
-   "venue": "キュポ・ラ広場（川口駅東口）",
-   "area": "川口市",
-   "train": {
-    "kodaira": {
-     "min": 70,
-     "note": "西武新宿線/JR経由で赤羽→京浜東北線で川口"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "国分寺からJR経由で川口"
-    }
-   },
-   "car": {
-    "min": 65,
-    "parking": "なし（公共交通推奨）"
-   },
-   "tags": [
-    "鍋",
-    "屋外",
-    "食べ歩き"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0311e621711/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/11/l2/621711.jpg"
-  },
-  {
-   "id": "2026-12-sakana-japan-odaiba",
-   "cat": "food",
-   "title": "SAKANA&JAPAN FESTIVAL 2026 in お台場",
-   "desc": "魚介をテーマにした約80ブース（予定）の食イベント。海鮮ラーメンなどの出店もある。",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": "10:00〜18:00（予定）",
-   "venue": "お台場青海地区 特設会場",
-   "area": "江東区",
-   "price": "入場無料（飲食代別途）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "JR新木場/東京経由、りんかい線・ゆりかもめ乗継"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺→中央線→東京経由"
-    }
-   },
-   "car": {
-    "min": 70,
-    "parking": "少ない（公共交通推奨）"
-   },
-   "tags": [
-    "海鮮",
-    "屋外"
-   ],
-   "url": "https://metropolisjapan.com/events/sakana-japan-festival-2026/",
-   "src": "METROPOLIS"
-  },
-  {
    "id": "2026-12-shiba-xmas-market",
    "cat": "fest",
    "title": "東京クリスマスマーケット2026 in 芝公園",
@@ -1582,6 +887,39 @@
    ],
    "url": "https://www.westa-kawagoe.jp/event/detail.html?id=3900",
    "src": "ウェスタ川越"
+  },
+  {
+   "id": "2026-12-belgian-beer-weekend-shinjuku",
+   "cat": "food",
+   "title": "ベルギービールウィークエンド2026新宿",
+   "desc": "ベルギービール73種類と冬限定ビールを、フリッツや肉料理と一緒に楽しめる屋外ビールイベント。",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "time": "土11:00〜21:00／日11:00〜20:00",
+   "venue": "新宿住友ビル 三角広場",
+   "area": "新宿区",
+   "price": "スターターセット3,990円／ちょい飲みセット2,840円",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武新宿線で西武新宿→徒歩"
+    },
+    "hitotsubashi": {
+     "min": 40,
+     "note": "国分寺→中央線で新宿"
+    }
+   },
+   "car": {
+    "min": 50,
+    "parking": "周辺有料駐車場"
+   },
+   "tags": [
+    "クラフトビール"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0313e623929/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/29/l2/623929.jpg"
   },
   {
    "id": "2026-12-showa-sippo",
@@ -1649,40 +987,6 @@
    "src": "所沢ミューズ公式"
   },
   {
-   "id": "2026-12-odaiba-rainbow-hanabi",
-   "cat": "fest",
-   "title": "お台場レインボー花火2026",
-   "desc": "12月の毎週土曜にお台場海浜公園の夜空へ打ち上がる冬の花火。1回約5分で、12/19は音楽に合わせたミュージック花火。",
-   "start": "2026-12-05",
-   "end": "2026-12-26",
-   "time": "19:00頃〜（各回約5分、12/5・12・19・26の土曜）",
-   "venue": "お台場海浜公園",
-   "area": "港区",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "西武新宿線で高田馬場、山手線・ゆりかもめ等で台場"
-    },
-    "hitotsubashi": {
-     "min": "70",
-     "note": "西武国分寺線・中央線で国分寺経由、りんかい線で東京テレポート"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "花火",
-    "冬花火",
-    "お台場",
-    "無料"
-   ],
-   "url": "https://www.gotokyo.org/jp/spot/ev278/index.html",
-   "src": "GO TOKYO"
-  },
-  {
    "id": "2026-12-kawagoe-coffee-fes",
    "cat": "food",
    "title": "川越コーヒーフェスティバル2026",
@@ -1718,6 +1022,105 @@
    "img": "https://storage.googleapis.com/production-os-assets/assets/1f0d2fe8-b926-48a9-9c35-a506d795a237"
   },
   {
+   "id": "2026-12-tachikawa-kotophil-xmas-family",
+   "cat": "music",
+   "title": "江東フィルハーモニー管弦楽団 クリスマス・ファミリーコンサート2026",
+   "desc": "ビゼーやチャイコフスキーの名曲、ヘンデル《メサイア》などを聴かせる、全席無料のクリスマス向けファミリーコンサート。未就学児も入場できる。",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "14:00開演",
+   "venue": "たましんRISURUホール（立川市市民会館）大ホール",
+   "area": "立川市",
+   "price": "全席無料（teketでの事前手続きあり）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 30,
+     "note": "西武線・JR中央線で立川"
+    },
+    "hitotsubashi": {
+     "min": 20,
+     "note": "多摩湖線→国分寺→中央線で立川"
+    }
+   },
+   "car": {
+    "min": 25
+   },
+   "tags": [
+    "クリスマス",
+    "オーケストラ",
+    "無料"
+   ],
+   "url": "https://www.concertsquare.jp/blog/2026/202610072460133.html",
+   "src": "コンサートスクウェア"
+  },
+  {
+   "id": "2026-12-imokoi-festa-kawagoe",
+   "cat": "food",
+   "title": "いも恋フェスタ2026",
+   "desc": "川越の和菓子店「右門」が年に一度開く感謝祭。出来立て和菓子やつきたて餅、芋おこわの実演販売、和菓子教室などが並ぶ。",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "10:00〜15:00（雨天決行）",
+   "venue": "菓匠右門 本店・工場",
+   "area": "川越市",
+   "price": "入場無料（飲食・体験は有料）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 60,
+     "note": "西武新宿線で本川越＋バス/徒歩"
+    },
+    "hitotsubashi": {
+     "min": 65,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 40
+   },
+   "tags": [
+    "和菓子",
+    "餅"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0311e626178/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/78/l2/626178.jpg"
+  },
+  {
+   "id": "2026-12-hanno-hidaka-pan-festa",
+   "cat": "food",
+   "title": "はんのう・ひだかパンフェスタ2026",
+   "desc": "埼玉県内外の人気ベーカリーが巾着田に集まるパンの祭典。同時開催の「日高あおぞら市」でグルメや買い物も楽しめる。",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "10:00〜15:00",
+   "venue": "巾着田曼珠沙華公園",
+   "area": "日高市",
+   "price": "入場無料（飲食は実費）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 80,
+     "note": "所沢乗換→西武秩父線高麗駅から徒歩（目安）"
+    },
+    "hitotsubashi": {
+     "min": 85,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 55
+   },
+   "tags": [
+    "パン",
+    "マルシェ"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0311e626264/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/64/l2/626264.jpg"
+  },
+  {
    "id": "2026-12-kawagoe-daiku",
    "cat": "music",
    "title": "小江戸川越第九の会演奏会",
@@ -1750,36 +1153,6 @@
    ],
    "url": "https://www.westa-kawagoe.jp/event/detail.html?id=3847",
    "src": "ウェスタ川越"
-  },
-  {
-   "id": "2026-12-odaiba-fish1-gp",
-   "cat": "food",
-   "title": "第12回 Fish-1グランプリ",
-   "desc": "全国漁連主催の国産水産物料理コンテスト。8グループがキッチンカーで料理を販売し、投票で賞が決まる。ステージやタッチ体験も。",
-   "start": "2026-12-06",
-   "time": "10:00-17:00",
-   "venue": "お台場青海地区P区画特設会場",
-   "area": "江東区",
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "新宿等経由→りんかい線／ゆりかもめでお台場"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "国分寺→中央線等経由でお台場"
-    }
-   },
-   "car": {
-    "min": 70,
-    "parking": "少ない（公共交通推奨）"
-   },
-   "tags": [
-    "魚",
-    "グルメ"
-   ],
-   "url": "https://www.pride-fish.jp/F1GP/",
-   "src": "Fish-1グランプリ公式"
   },
   {
    "id": "2026-12-tokorozawa-celtic-christmas",
@@ -1880,6 +1253,39 @@
    "car": {
     "min": 25
    }
+  },
+  {
+   "id": "2026-12-koganei-hajimete-piano-xmas",
+   "cat": "music",
+   "title": "0歳からの うたとピアノ、リトミックで贈るクリスマスコンサート",
+   "desc": "うた・ピアノ・リトミックで楽しむ、0歳から参加できる親子向けのクリスマスコンサート。昨年は満席になった人気公演で早めの予約が推奨。",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:30開演（10:10開場）",
+   "venue": "小金井宮地楽器ホール 小ホール",
+   "area": "小金井市",
+   "price": "子ども2,000円／親子1組2,000円／大人のみ1,500円（要予約）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 25,
+     "note": "国分寺→中央線で武蔵小金井＋徒歩3分"
+    },
+    "hitotsubashi": {
+     "min": 15,
+     "note": "多摩湖線→国分寺→中央線で武蔵小金井"
+    }
+   },
+   "car": {
+    "min": 20
+   },
+   "tags": [
+    "クリスマス",
+    "親子",
+    "ピアノ"
+   ],
+   "url": "https://www.hajimetepiano.org/",
+   "src": "主催者サイト"
   },
   {
    "id": "2026-12-daikanyama-enjoy-craft-nenmatsu",
@@ -2010,74 +1416,6 @@
    ],
    "url": "https://lit.link/nishitokyokendama",
    "src": "西東京けん玉クラブ（いこーよ掲載）"
-  },
-  {
-   "id": "2026-12-saitama-keyaki-xmas-market",
-   "cat": "food",
-   "title": "けやきひろば クリスマスマーケット2026 ～WHITE SNOW CHRISTMAS～",
-   "desc": "さいたま新都心のけやきひろばで開く第12回のクリスマスマーケット。雪をイメージした装飾とグルメ、ドイツ系の雑貨が並び、一部日はワークショップもある。",
-   "start": "2026-12-11",
-   "end": "2026-12-25",
-   "time": "12:00〜21:00（初日16:00〜、最終日〜20:00）",
-   "venue": "さいたま新都心 けやきひろば",
-   "area": "さいたま市",
-   "price": "入場無料（飲食代別途）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "西武新宿線・JR埼京線等を乗り継ぎさいたま新都心駅から徒歩1分"
-    },
-    "hitotsubashi": {
-     "min": 65,
-     "note": "一橋学園から国分寺・武蔵浦和経由などでさいたま新都心"
-    }
-   },
-   "car": {
-    "min": 55,
-    "parking": "少ない（周辺有料駐車場）"
-   },
-   "tags": [
-    "クリスマスマーケット",
-    "グルメ",
-    "イルミネーション"
-   ],
-   "url": "https://tamaari-xmas.com/",
-   "src": "けやきひろばクリスマスマーケット公式",
-   "img": "https://tamaari-xmas.com/ogp.png"
-  },
-  {
-   "id": "2026-12-sumida-atatakagourmet-fes",
-   "cat": "food",
-   "title": "すみだあったかグルメフェス 2026 WINTER",
-   "desc": "隅田公園のそよ風ひろばに約44のフードテントやキッチンカーが並ぶ冬のグルメフェス。鍋や汁物、串焼き、世界のグルメとステージがあり、初日は鏡開きもある。",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "time": "12/11・12 10:00〜20:00、12/13 10:00〜18:00",
-   "venue": "墨田区立隅田公園 そよ風ひろば",
-   "area": "墨田区",
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "西武新宿線・都営線等で浅草・押上方面へ、隅田公園まで徒歩"
-    },
-    "hitotsubashi": {
-     "min": 80,
-     "note": "一橋学園から国分寺・新宿経由で浅草方面"
-    }
-   },
-   "car": {
-    "min": 65,
-    "parking": "なし"
-   },
-   "tags": [
-    "グルメフェス",
-    "鍋",
-    "屋台"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0313e623715/",
-   "src": "ウォーカープラス",
-   "img": "https://image.walkerplus.com/wpimg/walkertouch/wtd/event/15/n/623715_1.jpg"
   },
   {
    "id": "2026-12-nihonshu-hitomeguri-shimbashi",
@@ -2312,6 +1650,138 @@
    "img": "https://www.showakinen-koen.jp/wp-content/uploads/2026/11/bfd95e58-0f8e-434c-8326-bca16112e8b0.jpg"
   },
   {
+   "id": "2026-12-fuchu-promenade-255",
+   "cat": "music",
+   "title": "プロムナードコンサートVol.255 〜パイプオルガンとサックスのハーモニー〜",
+   "desc": "府中の森芸術劇場のパイプオルガンとサクソフォンが共演する昼のコンサート。午前は0歳から入れる親子向け、午後は小学生以上の一般向け。",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "10:30（親子向）／14:00（一般向）",
+   "venue": "府中の森芸術劇場 ウィーンホール",
+   "area": "府中市",
+   "price": "親子向：無料（当日先着）／一般向：500円",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "パイプオルガン",
+    "親子",
+    "安価"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1007988.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
+   "id": "2026-12-yokohama-night-flowers",
+   "cat": "fest",
+   "title": "横浜ナイトフラワーズ（冬の打上日：12/12・12/24・12/31ほか）",
+   "desc": "横浜港で実施される約5分間の短時間花火。冬は12/12、12/24、12/31、2027年は1/30〜2/20の土曜に打ち上げ（19:00〜19:05）。",
+   "start": "2026-12-12",
+   "end": "2027-02-20",
+   "time": "19:00〜19:05（各打上日）",
+   "venue": "新港ふ頭／大さん橋（横浜港）",
+   "area": "横浜市",
+   "price": "無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 85,
+     "note": "新宿→横浜→みなとみらい線"
+    },
+    "hitotsubashi": {
+     "min": 80,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 80,
+    "parking": "みなとみらい周辺の有料駐車場"
+   },
+   "tags": [
+    "花火",
+    "冬花火"
+   ],
+   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11005",
+   "src": "横浜市観光情報",
+   "img": "https://ycvb.yokohama/img_data/yw10951_1.jpg"
+  },
+  {
+   "id": "2026-12-stayful-christmas-market-musashino",
+   "cat": "food",
+   "title": "STAYFUL CHRISTMAS MARKET 2026",
+   "desc": "三鷹駅近くで開かれる1日限りのクリスマスマーケット。焼き菓子・ドーナツ・おにぎり・クラフトビールの屋台や雑貨が並ぶ。",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "10:00〜19:00",
+   "venue": "STAYFUL LIFE STORE",
+   "area": "武蔵野市",
+   "price": "入場無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 33,
+     "note": "国分寺→中央線で三鷹"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→中央線で三鷹"
+    }
+   },
+   "car": {
+    "min": 33,
+    "parking": "なし"
+   },
+   "tags": [
+    "マルシェ",
+    "クリスマス"
+   ],
+   "url": "https://www.enjoytokyo.jp/event/2094735/",
+   "src": "レッツエンジョイ東京"
+  },
+  {
+   "id": "2026-12-wako-koujien-marche",
+   "cat": "food",
+   "title": "わっ！こうじえん・マルシェ",
+   "desc": "和光市の公園で開かれる、約10ブースのマルシェと約32ブースのフリーマーケット。温かい麹鍋の販売もある。",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "11:00〜14:30",
+   "venue": "広沢原児童公園",
+   "area": "和光市",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 75,
+     "note": "西武池袋線方面→和光市方面（目安）"
+    },
+    "hitotsubashi": {
+     "min": 80,
+     "note": "同左（目安）"
+    }
+   },
+   "car": {
+    "min": 55
+   },
+   "tags": [
+    "マルシェ",
+    "フリマ"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0311e623542/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/42/l2/623542.jpg"
+  },
+  {
    "id": "2026-12-kawagoe-steelpan",
    "cat": "music",
    "title": "スティールパン・コンサート～音で旅するカリブの世界～",
@@ -2445,6 +1915,40 @@
    "src": "GO TOKYO"
   },
   {
+   "id": "2026-12-tama-zoo-eto-exhibit",
+   "cat": "family",
+   "title": "多摩動物公園 干支の企画展「フムフム、ムフロン！！ ～ヒツジのルーツをたどってみ羊～」",
+   "desc": "来年の干支「未」にちなみ、ヒツジの祖先とされるムフロンの生態を解説パネルと標本で紹介する企画展。",
+   "start": "2026-12-17",
+   "end": "2027-02-23",
+   "time": "9:30〜16:30（動物園の開園日）",
+   "venue": "多摩動物公園 ウォッチングセンター",
+   "area": "日野市",
+   "price": "入園料に含まれる",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 65,
+     "note": "国分寺・立川経由、多摩モノレール多摩動物公園駅"
+    },
+    "hitotsubashi": {
+     "min": 60,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 50,
+    "parking": "あり（有料）"
+   },
+   "tags": [
+    "動物園",
+    "干支"
+   ],
+   "url": "https://www.tokyo-zoo.net/tama/eto-hitsuji/2027/index.html",
+   "src": "東京ズーネット",
+   "img": "https://www.tokyo-zoo.net/image/14064_03.png"
+  },
+  {
    "id": "2026-12-koganei-elisabeth",
    "cat": "music",
    "title": "クリスマス/アヴェ・マリア ～エリザベート弦楽アンサンブル～",
@@ -2476,36 +1980,6 @@
    ],
    "url": "https://zaseki.music-mdata.com/event/jfqyh4",
    "src": "座席表ドットコム"
-  },
-  {
-   "id": "2026-12-sumida-njp-daiku",
-   "cat": "music",
-   "title": "新日本フィル「第九」特別演奏会（すみだ）",
-   "desc": "新日本フィルが12月に行う第九公演シリーズの墨田公演。",
-   "start": "2026-12-18",
-   "time": "18:30開演",
-   "venue": "すみだトリフォニーホール",
-   "area": "墨田区",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "国分寺→中央線・総武線で錦糸町"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺→中央線・総武線で錦糸町"
-    }
-   },
-   "car": {
-    "min": 65
-   },
-   "tags": [
-    "第九",
-    "年末"
-   ],
-   "url": "https://www.njp.or.jp/en/news/2026nenmatsu",
-   "src": "公式サイト"
   },
   {
    "id": "2026-12-tachikawa-winter-market",
@@ -2574,34 +2048,38 @@
    "img": "https://tachikawa-sozosha.jp/cms/wp-content/uploads/2026/09/snowqween_main.webp"
   },
   {
-   "id": "2026-12-minato-sado-daiku-suntory",
-   "cat": "music",
-   "title": "佐渡裕×新日本フィル「第九」特別演奏会（サントリーホール）",
-   "desc": "佐渡裕指揮による新日本フィルの第九。合唱は栗友会合唱団。",
-   "start": "2026-12-19",
-   "time": "14:00開演",
-   "venue": "サントリーホール 大ホール",
-   "area": "港区",
+   "id": "2026-12-sunshine-aquarium-winter",
+   "cat": "family",
+   "title": "サンシャイン水族館の冬休み（サンタダイバー・干支の生き物紹介）",
+   "desc": "クリスマス期はサンタ衣装のダイバーが大水槽に登場し、12/24・25は延長営業とマーメイドショーも。年末年始は干支にちなむ生き物紹介がある。",
+   "start": "2026-12-18",
+   "end": "2027-01-04",
+   "time": "10:00〜18:00（土日9:30〜、12/24・25は〜20:00）",
+   "venue": "サンシャイン水族館",
+   "area": "豊島区",
+   "price": "水族館入場料のみ",
    "free": false,
    "train": {
     "kodaira": {
-     "min": 65,
-     "note": "国分寺→中央線→四ツ谷→南北線で溜池山王"
+     "min": 50,
+     "note": "西武線で池袋＋徒歩約10分"
     },
     "hitotsubashi": {
      "min": 55,
-     "note": "国分寺→中央線→四ツ谷→南北線で溜池山王"
+     "note": "国分寺経由で池袋"
     }
    },
    "car": {
-    "min": 65
+    "min": 55,
+    "parking": "サンシャインシティ駐車場（有料）"
    },
    "tags": [
-    "第九",
-    "年末"
+    "水族館",
+    "クリスマス"
    ],
-   "url": "https://www.suntory.co.jp/suntoryhall/schedule/detail/20261219_M_2.html",
-   "src": "公式サイト"
+   "url": "https://sunshinecity.jp/aquarium%20/event_performance/event/entry-39407.html",
+   "src": "サンシャインシティ公式",
+   "img": "https://sunshinecity.jp/archives/002/202611/3bde20c71d8181f9fb7a510ec7e48c892d631258b02def4f6597b729418d4b31.jpg"
   },
   {
    "id": "2026-12-tama-christmas-night-market",
@@ -2698,70 +2176,6 @@
    ],
    "url": "https://acosta.jp/event/ikebukuro/2026_12/",
    "src": "acosta!公式"
-  },
-  {
-   "id": "2026-12-machida-city-garden",
-   "cat": "music",
-   "title": "CITY GARDEN in MACHIDA",
-   "desc": "RHYMESTER、般若、梅田サイファー、KEN THE 390らが集まるヒップホップ系イベント。町田市民ホール開催。先着一般発売は枚数終了表示。",
-   "start": "2026-12-19",
-   "time": "15:00開演（14:00開場）",
-   "venue": "町田市民ホール",
-   "area": "町田市",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "西武線・JR等で町田駅、徒歩"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "中央線・横浜線等で町田駅、徒歩"
-    }
-   },
-   "car": {
-    "min": 60
-   },
-   "tags": [
-    "フェス",
-    "ヒップホップ"
-   ],
-   "url": "https://eplus.jp/sf/detail/3689620001-P0030005",
-   "src": "イープラス"
-  },
-  {
-   "id": "2026-12-hinode-ohguno-hanabi",
-   "cat": "fest",
-   "title": "大久野イルミネーション・冬花火（12/19）",
-   "desc": "日の出町大久野の沿道や小学校前を光で飾る地元のイルミネーション。12/19は大久野小学校校庭から18:30に花火が上がる。",
-   "start": "2026-12-19",
-   "time": "花火18:30（イルミ点灯17:00〜22:00、期間は11/22〜1/16）",
-   "venue": "大久野小学校校庭ほか（日の出町大久野）",
-   "area": "日の出町",
-   "price": "無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 85,
-     "note": "国分寺・立川・拝島経由で武蔵五日市、そこからバスなど"
-    },
-    "hitotsubashi": {
-     "min": "90",
-     "note": "立川経由で武蔵五日市、バス"
-    }
-   },
-   "car": {
-    "min": 55,
-    "parking": "あり（大久野中学校駐車場 約20台、花火当日16:30〜）"
-   },
-   "tags": [
-    "花火",
-    "イルミネーション",
-    "無料"
-   ],
-   "url": "https://www.ohgunoillumi.com/",
-   "src": "大久野を明るくする会",
-   "img": "https://image.jimcdn.com/app/cms/image/transf/none/path/sd5ef1f96a4c8cccc/backgroundarea/i87f171c2e72bb541/version/1728462526/image.jpg"
   },
   {
    "id": "2026-12-musashikoganei-socola-xmas-marche",
@@ -2897,6 +2311,39 @@
    "img": "https://kodaira-tourism.com/wp-content/uploads/2026/11/20f4aeefa892de3246343e6d9e726fec.jpg"
   },
   {
+   "id": "2026-12-koenji-picnic-marche-8",
+   "cat": "food",
+   "title": "高円寺ピクニックマルシェ（第8回・12月）",
+   "desc": "毎月第3土曜に開かれる、パン・スイーツ・コーヒー・雑貨のマルシェ。",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "11:00〜17:00",
+   "venue": "ふらっとすぎはち",
+   "area": "杉並区",
+   "price": "入場無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "国分寺→中央線で高円寺"
+    },
+    "hitotsubashi": {
+     "min": 35,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 45
+   },
+   "tags": [
+    "マルシェ",
+    "パン"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0313e625286/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/86/l2/625286.jpg"
+  },
+  {
    "id": "2026-12-kokubunji-yokubari-concert",
    "cat": "family",
    "title": "よくばりアソートコンサートvol.10（フルート×ピアノの参加型コンサート）",
@@ -2927,6 +2374,71 @@
    ],
    "url": "https://e-constellation.jimdofree.com/",
    "src": "アンサンブル・コンステレーション（いこーよ掲載）"
+  },
+  {
+   "id": "2026-12-fuchu-junior-wind-40th",
+   "cat": "music",
+   "title": "府中ジュニアウィンドオーケストラ 第40回定期演奏会",
+   "desc": "府中の中高生中心の吹奏楽団による定期演奏会。パートごとのアンサンブルも楽しめる。入場無料、3歳以上入場可。",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "13:30開演",
+   "venue": "府中の森芸術劇場 どりーむホール",
+   "area": "府中市",
+   "price": "入場無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "吹奏楽",
+    "無料"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008212.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
+   "id": "2026-12-natukuraichi-tokorozawa",
+   "cat": "food",
+   "title": "第11回 ナチュ・くら・市 〜ナチュラルな暮らしの市場〜",
+   "desc": "所沢市民文化センターミューズで開かれる屋内の手づくり市。ハンドメイド雑貨や花、手作りスイーツ、パン、ワークショップが集まる。",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "11:00〜16:30",
+   "venue": "所沢市民文化センター ミューズ",
+   "area": "所沢市",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 20,
+     "note": "西武線で所沢→航空公園駅徒歩"
+    },
+    "hitotsubashi": {
+     "min": 30,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 20,
+    "parking": "ミューズ駐車場（有料）"
+   },
+   "tags": [
+    "マルシェ",
+    "手づくり"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0311e625234/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/34/l2/625234.jpg"
   },
   {
    "id": "2026-12-tokorozawa-sado-daiku",
@@ -2989,38 +2501,104 @@
    "src": "ルネこだいら"
   },
   {
-   "id": "2026-12-hayashi-yuki-forum",
-   "cat": "music",
-   "title": "林ゆうき ゲキバン食堂-4",
-   "desc": "林ゆうきと特別バンドオーケストラが代表的なサウンドトラック作品を生演奏。アニメ映像付きの曲もある。",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "約2時間（休憩なし）",
-   "venue": "東京国際フォーラム ホールC",
-   "area": "千代田区",
-   "price": "12,000円（全席指定）",
+   "id": "2026-12-tokyodome-ultra-heroes-expo",
+   "cat": "family",
+   "title": "ウルトラヒーローズEXPO 2027 ニューイヤーフェスティバル IN 東京ドームシティ",
+   "desc": "年末年始恒例のウルトラマンのライブステージ。記念撮影やグッズ売り場もある。ステージは指定席制。",
+   "start": "2026-12-25",
+   "end": "2027-01-03",
+   "time": "1日4回公演（10:00・12:00・14:00・16:00）",
+   "venue": "東京ドームシティ プリズムホール",
+   "area": "文京区",
+   "price": "子ども2,800円／大人3,600円／親子ペア7,000円ほか",
    "free": false,
    "train": {
     "kodaira": {
-     "min": 60,
-     "note": "国分寺→中央線快速で東京→有楽町、徒歩約5分"
+     "min": 55,
+     "note": "国分寺→中央線で水道橋＋徒歩1分"
     },
     "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺→東京→有楽町"
+     "min": 50,
+     "note": "同左"
     }
    },
    "car": {
-    "min": 65,
-    "parking": "なし"
+    "min": 60,
+    "parking": "周辺有料駐車場（公共交通推奨）"
    },
    "tags": [
-    "アニメ音楽",
-    "コンサート",
-    "屋内"
+    "ウルトラマン",
+    "ステージ"
    ],
-   "url": "http://kyodotokyo.com/yukihayashi26-en/",
-   "src": "キョードー東京"
+   "url": "https://www.ultra-expo.com/prism2027/",
+   "src": "公式サイト",
+   "img": "https://rstatic.enjoytokyo.jp/assets/images/event/2e/664920/img_1.jpg?1793863630&p=t&w=1200"
+  },
+  {
+   "id": "2026-12-showa-komorebi-shogatsukazari",
+   "cat": "fest",
+   "title": "こもれびの里 年中行事「正月飾り」（国営昭和記念公園）",
+   "desc": "古民家が並ぶ園内エリアで、昔ながらの正月飾りを味わえる年末年始の行事。12/31・1/1は休園、12/28と1/4はメンテナンス日で入場不可。",
+   "start": "2026-12-26",
+   "end": "2027-01-07",
+   "time": "10:00〜15:30",
+   "venue": "国営昭和記念公園 こもれびの里",
+   "area": "立川市",
+   "price": "公園入園料",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 30,
+     "note": "西武拝島線ほか→立川→西立川＋徒歩2分"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→立川→西立川＋徒歩2分"
+    }
+   },
+   "car": {
+    "min": 25,
+    "parking": "あり（普通車1日900円）"
+   },
+   "tags": [
+    "お正月",
+    "古民家"
+   ],
+   "url": "https://www.showakinen-koen.jp/event/77016/",
+   "src": "国営昭和記念公園",
+   "img": "https://www.showakinen-koen.jp/wp-content/uploads/2026/11/1227-22-12.jpg"
+  },
+  {
+   "id": "2026-12-cocktail-tasting-kokubunji",
+   "cat": "food",
+   "title": "ひとくちカクテル飲み比べ＆カクテル作り体験会（12月）",
+   "desc": "国分寺のバーで、カクテル作り体験（14時〜）と半量サイズ約15種のカクテル試飲会（15時〜）を楽しめる。",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "14:00〜18:00",
+   "venue": "カクテルフリークス",
+   "area": "国分寺市",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 15,
+     "note": "西武線で国分寺"
+    },
+    "hitotsubashi": {
+     "min": 8,
+     "note": "多摩湖線で国分寺"
+    }
+   },
+   "car": {
+    "min": 15
+   },
+   "tags": [
+    "カクテル",
+    "体験"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0313e624995/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/95/l2/624995.jpg"
   },
   {
    "id": "2026-12-tachikawa-daiku",
@@ -3053,37 +2631,6 @@
    ],
    "url": "https://san-tatsu.jp/pressrelease/494350/",
    "src": "主催者プレスリリース"
-  },
-  {
-   "id": "2026-12-toyota-arena-new-horizon-fest",
-   "cat": "music",
-   "title": "Sammy presents NEW HORIZON FEST 2026",
-   "desc": "04 Limited Sazabys、Dragon Ash、coldrain、ROTTENGRAFFTYなど約20組が出るバンド系フェス。年末のTOYOTA ARENA TOKYOで開催。",
-   "start": "2026-12-28",
-   "time": "11:00開演（9:30開場）",
-   "venue": "TOYOTA ARENA TOKYO",
-   "area": "江東区（青海）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "西武新宿線・中央線等で新橋→ゆりかもめで青海方面"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "中央線で新宿・東京方面→ゆりかもめ"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "フェス",
-    "ロック",
-    "年末"
-   ],
-   "url": "https://eplus.jp/sf/detail/4362000001-P0030002",
-   "src": "イープラス"
   },
   {
    "id": "2026-12-dq-wind-orchestra",
@@ -3278,6 +2825,139 @@
    "src": "イープラス"
   },
   {
+   "id": "2026-12-odaiba-new-years-eve",
+   "cat": "fest",
+   "title": "TOKYO NEW YEAR'S EVE '26/27（お台場カウントダウン）",
+   "desc": "お台場海浜公園でのカウントダウンで、ドローンショー・花火・噴水ショー・ライブがある。無料だが事前応募の抽選制（応募は12/10まで）。",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "22:15〜24:10",
+   "venue": "お台場海浜公園",
+   "area": "港区",
+   "price": "無料（事前応募・抽選）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 80,
+     "note": "国分寺→新宿→りんかい線で東京テレポート。終電に注意"
+    },
+    "hitotsubashi": {
+     "min": 75,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 70,
+    "parking": "混雑・規制の可能性あり。公共交通推奨"
+   },
+   "tags": [
+    "カウントダウン",
+    "花火",
+    "抽選"
+   ],
+   "url": "https://tokyo-nighttime-project.jp",
+   "src": "TOKYO NIGHTTIME PROJECT",
+   "img": "https://tokyo-nighttime-project.jp/OG.jpg"
+  },
+  {
+   "id": "2026-12-shirayama-jinja-hatsumode",
+   "cat": "fest",
+   "title": "白山神社 年末年始（初詣）多摩センター",
+   "desc": "大晦日22時から元日2時まで授与を行い、元日2〜8時は参拝のみ。1/11は厄除け祈願が行われる。",
+   "start": "2026-12-31",
+   "end": "2027-01-06",
+   "time": "大晦日22:00〜2:00／元日〜3日8:00〜18:00",
+   "venue": "白山神社",
+   "area": "多摩市",
+   "price": "参拝無料（授与品・祈祷は別）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 50,
+     "note": "国分寺→立川→多摩モノレール多摩センター＋徒歩約15分"
+    },
+    "hitotsubashi": {
+     "min": 45,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 40,
+    "parking": "要確認（初詣期間は混雑）"
+   },
+   "tags": [
+    "初詣",
+    "神社"
+   ],
+   "url": "https://www.hakusan-jinja.or.jp/events/newyear/",
+   "src": "白山神社公式"
+  },
+  {
+   "id": "2026-12-kawasaki-daishi-omisoka",
+   "cat": "fest",
+   "title": "川崎大師 大晦日の結願大護摩供・除夜法楽（除夜の鐘）",
+   "desc": "大晦日に1年最後の護摩祈祷（結願大護摩供）が行われ、その後に鐘楼堂での法楽と除夜の鐘で新年を迎える。",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "結願大護摩供 15:30〜",
+   "venue": "川崎大師平間寺",
+   "area": "川崎市",
+   "price": "参拝無料（護摩祈祷は別）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 85,
+     "note": "新宿→川崎→京急大師線川崎大師＋徒歩8分"
+    },
+    "hitotsubashi": {
+     "min": 80,
+     "note": "立川→南武線川崎→京急大師線"
+    }
+   },
+   "car": {
+    "min": 75,
+    "parking": "周辺は大混雑。公共交通推奨"
+   },
+   "tags": [
+    "除夜の鐘",
+    "大晦日"
+   ],
+   "url": "https://www.kawasakidaishi.com/event/dec/",
+   "src": "川崎大師公式"
+  },
+  {
+   "id": "2027-01-tokyotower-hatsuhinokai",
+   "cat": "fest",
+   "title": "東京タワー初日の会（2027年元旦）",
+   "desc": "営業時間前の展望台を貸切にして、元日の初日の出を眺める有料イベント。雨天決行。一部の席は完売。",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "開場5:50〜8:30（日の出6:50頃）",
+   "venue": "東京タワー メインデッキ／トップデッキ",
+   "area": "港区",
+   "price": "12,000〜40,000円（席種別・事前購入制）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 65,
+     "note": "国分寺→新宿→大江戸線赤羽橋＋徒歩5分"
+    },
+    "hitotsubashi": {
+     "min": 60,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 65
+   },
+   "tags": [
+    "初日の出",
+    "要予約"
+   ],
+   "url": "https://www.tokyotower.co.jp/event/hatsuhinokai2027/",
+   "src": "東京タワー公式"
+  },
+  {
    "id": "2027-01-tatemonoen-shogatsu",
    "cat": "family",
    "title": "たてもの園でお正月",
@@ -3310,6 +2990,39 @@
    "car": {
     "min": 20
    }
+  },
+  {
+   "id": "2027-01-inokashira-shinnen",
+   "cat": "family",
+   "title": "井の頭自然文化園 新年イベント（祝福芸能・どうぶつおみくじ・園長のお出迎え）",
+   "desc": "お正月の2〜3日に開かれる園の新春企画。祝福芸能（1/2）、先着300名のどうぶつおみくじ、園長と着ぐるみのお出迎えがある。",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "time": "お出迎え9:30〜／祝福芸能1/2 11:00〜15:00／おみくじ12:00〜",
+   "venue": "井の頭自然文化園 動物園",
+   "area": "武蔵野市",
+   "price": "入園料が必要",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 45,
+     "note": "国分寺→中央線で吉祥寺＋徒歩約10分"
+    },
+    "hitotsubashi": {
+     "min": 35,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 35,
+    "parking": "周辺に有料駐車場（公共交通推奨）"
+   },
+   "tags": [
+    "動物園",
+    "お正月"
+   ],
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112607",
+   "src": "東京都報道発表"
   },
   {
    "id": "2027-01-tachikawa-little-feat",
@@ -3407,37 +3120,6 @@
    "src": "イープラス"
   },
   {
-   "id": "2027-01-ariake-rockin-on-sonic",
-   "cat": "music",
-   "title": "rockin'on sonic 2027",
-   "desc": "Bloc Party、Dinosaur Jr.（9日）、Suede、Kula Shaker（10日）など海外勢が揃う2日間の洋楽ロックイベント。",
-   "start": "2027-01-09",
-   "end": "2027-01-10",
-   "time": "両日 13:00開演（12:00開場）",
-   "venue": "SGC HALL ARIAKE",
-   "area": "江東区（有明）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "西武新宿線・中央線等で新木場/豊洲経由、ゆりかもめ"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "中央線・山手線経由でゆりかもめ有明"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "フェス",
-    "洋楽ロック"
-   ],
-   "url": "https://eplus.jp/sf/detail/4163470001-P0030005",
-   "src": "イープラス"
-  },
-  {
    "id": "2027-01-kawagoe-piano-meikyoku",
    "cat": "music",
    "title": "ピアノ名曲コンサート2027 in 川越",
@@ -3467,6 +3149,72 @@
    ],
    "url": "https://www.westa-kawagoe.jp/event/detail.html?id=3929",
    "src": "ウェスタ川越"
+  },
+  {
+   "id": "2027-01-tama-zoo-eto-lecture",
+   "cat": "family",
+   "title": "多摩動物公園 干支の講演会（ヒツジとムフロンのおはなし）",
+   "desc": "ヒツジの品種や飼育の話、ムフロンとの違いを、クイズや写真・動画で学べる講演会。事前申込制（締切12/19、定員100名）。",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "13:30〜15:15頃",
+   "venue": "多摩動物公園 ウォッチングセンター 動物ホール",
+   "area": "日野市",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 65,
+     "note": "国分寺・立川経由、多摩モノレール多摩動物公園駅"
+    },
+    "hitotsubashi": {
+     "min": 60,
+     "note": "同左"
+    }
+   },
+   "car": {
+    "min": 50,
+    "parking": "あり（有料）"
+   },
+   "tags": [
+    "動物園",
+    "講演会",
+    "事前申込"
+   ],
+   "url": "https://www.tokyo-zoo.net/tama/eto-hitsuji/2027/index.html",
+   "src": "東京ズーネット",
+   "img": "https://www.tokyo-zoo.net/image/14064_03.png"
+  },
+  {
+   "id": "2027-01-furusato-gourmet-terrace-okachimachi",
+   "cat": "food",
+   "title": "全国16酒蔵の新酒・燗酒 ふるさとグルメてらす〜新春まつり〜",
+   "desc": "御徒町駅前の広場に全国16蔵の新酒・燗酒が集まり、飲み比べできる。きりたんぽ鍋や芋煮など冬の郷土料理も味わえる。",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "time": "11:00〜19:00",
+   "venue": "御徒町 パンダ広場",
+   "area": "台東区",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 60,
+     "note": "高田馬場→山手線で御徒町"
+    },
+    "hitotsubashi": {
+     "min": 55,
+     "note": "国分寺→中央線→御徒町"
+    }
+   },
+   "car": {
+    "min": 70
+   },
+   "tags": [
+    "日本酒",
+    "新春"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0313e626096/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/96/l2/626096.jpg"
   },
   {
    "id": "2027-01-tokorozawa-tso-new-year",
@@ -3565,6 +3313,72 @@
    "src": "TACHIKAWA STAGE GARDEN"
   },
   {
+   "id": "2027-01-fuchu-youth-wind-newyear",
+   "cat": "music",
+   "title": "府中市青少年吹奏楽団 ニューイヤーコンサート2027",
+   "desc": "《富嶽》《さくらさくら》《美しく青きドナウ》などを演奏する新春の吹奏楽コンサート。入場無料で未就学児も入場可。",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "time": "18:30開演",
+   "venue": "府中の森芸術劇場 ウィーンホール",
+   "area": "府中市",
+   "price": "入場無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "ニューイヤー",
+    "吹奏楽",
+    "無料"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008213.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
+   "id": "2027-01-ome-daruma-ichi",
+   "cat": "fest",
+   "title": "青梅だるま市",
+   "desc": "旧青梅街道に露店とだるまが並ぶ、青梅の新春恒例の市。当日13:00〜21:00は周辺が車両通行止めで、車は避けるよう案内されている。",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "time": "13:30〜20:00",
+   "venue": "旧青梅街道（青梅駅前）",
+   "area": "青梅市",
+   "price": "入場無料（購入は別）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 65,
+     "note": "国分寺→立川→青梅線で青梅＋徒歩4分"
+    },
+    "hitotsubashi": {
+     "min": 60,
+     "note": "国分寺→立川→青梅線で青梅"
+    }
+   },
+   "car": {
+    "min": 60,
+    "parking": "交通規制あり・車は非推奨"
+   },
+   "tags": [
+    "だるま市",
+    "新春"
+   ],
+   "url": "https://www.city.ome.tokyo.jp/site/omekanko/16651.html",
+   "src": "青梅市"
+  },
+  {
    "id": "2027-01-koganei-osawa-senri",
    "cat": "music",
    "title": "大江千里 コンサート",
@@ -3593,40 +3407,6 @@
    ],
    "url": "https://eplus.jp/sf/detail/0009770001-P0030155P021001?P1=0817",
    "src": "イープラス"
-  },
-  {
-   "id": "2027-01-setagaya-boroichi",
-   "cat": "fest",
-   "title": "世田谷ボロ市（2027年1月）",
-   "desc": "ボロ市通り周辺に古道具・植木・食べ物などの露店が並ぶ、年2回の歴史ある市の1月開催。",
-   "start": "2027-01-15",
-   "end": "2027-01-16",
-   "time": "9:00〜20:00",
-   "venue": "ボロ市通り周辺（世田谷1丁目）",
-   "area": "世田谷区",
-   "price": "入場無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 75,
-     "note": "新宿・下北沢経由、小田急・世田谷線で世田谷駅"
-    },
-    "hitotsubashi": {
-     "min": 70,
-     "note": "国分寺・新宿経由で世田谷線方面"
-    }
-   },
-   "car": {
-    "min": 60,
-    "parking": "なし（交通規制）"
-   },
-   "tags": [
-    "ボロ市",
-    "露店",
-    "屋外"
-   ],
-   "url": "https://www.city.setagaya.lg.jp/02072/10108.html",
-   "src": "世田谷区"
   },
   {
    "id": "2027-01-nihonbashi-premium-washu-fes",
@@ -3662,6 +3442,38 @@
    "src": "プレミアム和酒フェス公式"
   },
   {
+   "id": "2027-01-kodaira-dollsfrontline-concert",
+   "cat": "music",
+   "title": "「人形たちのホワイト・ノクターン」ドールズフロントライン2 2周年記念コンサート",
+   "desc": "ゲーム『ドールズフロントライン2』の2周年記念オーケストラコンサート。新日本フィルと合唱団に、AKINO with bless4らゲスト歌手が加わる。",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "17:30開演（15:00開場）",
+   "venue": "ルネこだいら 大ホール",
+   "area": "小平市",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 5,
+     "note": "小平駅南口から徒歩3分"
+    },
+    "hitotsubashi": {
+     "min": 15,
+     "note": "多摩湖線→小平駅→徒歩3分"
+    }
+   },
+   "car": {
+    "min": 10
+   },
+   "tags": [
+    "ゲーム音楽",
+    "オーケストラ",
+    "小平"
+   ],
+   "url": "https://eplus.jp/sf/detail/4615780001",
+   "src": "イープラス"
+  },
+  {
    "id": "2027-01-shinjuku-saruhage-rock-fes",
    "cat": "music",
    "title": "しりあがり寿presents 新春！(有)さるハゲロックフェスティバル'27",
@@ -3691,6 +3503,73 @@
    ],
    "url": "https://eplus.jp/sf/detail/4629230001-P0030001",
    "src": "イープラス"
+  },
+  {
+   "id": "2027-01-kodaira-first-orchestra-newyear",
+   "cat": "music",
+   "title": "0歳からのはじめてのオーケストラ ニューイヤーコンサート（ルネこだいら）",
+   "desc": "0歳から入場できる親子向けの30分強のオーケストラ公演で、開演前には楽器体験の時間もある。小平駅南口から徒歩3分で、近所で気軽に新年の音楽を楽しめる。",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "10:40開演（10:10開場・楽器体験）〜11:20",
+   "venue": "ルネこだいら（小平市民文化会館）レセプションホール",
+   "area": "小平市",
+   "price": "0歳〜未就学児1,000円／小学生以上2,000円（全席自由・要予約）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 5,
+     "note": "小平駅南口から徒歩3分"
+    },
+    "hitotsubashi": {
+     "min": 15,
+     "note": "多摩湖線→小平駅→徒歩3分"
+    }
+   },
+   "car": {
+    "min": 10
+   },
+   "tags": [
+    "コンサート",
+    "親子",
+    "オーケストラ",
+    "小平"
+   ],
+   "url": "https://salonconcert.com/concert-event/270116kodaira/",
+   "src": "日本サロンコンサート協会"
+  },
+  {
+   "id": "2027-01-fuyumatsuri-jizake-yoyogi",
+   "cat": "food",
+   "title": "冬祭！地酒＆地肴2027 in 代々木（ご当地「鍋」フェスティバル同時開催）",
+   "desc": "代々木公園の野外会場で、全国のご当地グルメと地酒、ご当地鍋を楽しむ冬のフードフェス。ライブステージもある。",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "time": "10:00〜19:00（最終日は18:00まで）",
+   "venue": "代々木公園B地区 イベントヒロバ",
+   "area": "渋谷区",
+   "price": "入場無料（飲食は実費）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 50,
+     "note": "新宿経由で原宿／代々木八幡"
+    },
+    "hitotsubashi": {
+     "min": 42,
+     "note": "国分寺→新宿→原宿"
+    }
+   },
+   "car": {
+    "min": 55
+   },
+   "tags": [
+    "地酒",
+    "鍋"
+   ],
+   "url": "https://www.walkerplus.com/event/ar0313e625502/",
+   "src": "ウォーカープラス",
+   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/02/l2/625502.jpg"
   },
   {
    "id": "2027-01-kawagoe-regional-wind",
@@ -3753,6 +3632,39 @@
    ],
    "url": "https://www.t-sg.jp/events/2027/01/00001517.php",
    "src": "TACHIKAWA STAGE GARDEN"
+  },
+  {
+   "id": "2027-01-takahata-hatsufudo",
+   "cat": "fest",
+   "title": "高幡不動尊 初不動大祭・稚児行列",
+   "desc": "日野・高幡不動尊の新年最初の大縁日。護摩修行と稚児行列が行われる。",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "time": "護摩修行 5:00〜16:30",
+   "venue": "高幡不動尊金剛寺",
+   "area": "日野市",
+   "price": "参拝無料（祈祷等は別）",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 55,
+     "note": "国分寺→立川→多摩モノレール高幡不動＋徒歩5分"
+    },
+    "hitotsubashi": {
+     "min": 45,
+     "note": "国分寺→立川→高幡不動＋徒歩5分"
+    }
+   },
+   "car": {
+    "min": 40,
+    "parking": "周辺有料駐車場"
+   },
+   "tags": [
+    "初不動",
+    "縁日"
+   ],
+   "url": "https://www.takahatafudoson.or.jp/?page_id=122",
+   "src": "高幡不動尊金剛寺"
   },
   {
    "id": "2027-01-hibiya-furusato-nabe-gp",
@@ -3852,6 +3764,102 @@
    "src": "ウェスタ川越"
   },
   {
+   "id": "2027-02-fuchu-mebae-60",
+   "cat": "music",
+   "title": "府中の森めばえコンサートVol.60 〜オーボエ×ヴァイオリン ジョイント・リサイタル〜",
+   "desc": "オーボエとヴァイオリンの奏者が、それぞれピアニストと共演するジョイント・リサイタル。2,000円で気軽に聴ける。",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "time": "14:00開演",
+   "venue": "府中の森芸術劇場 ウィーンホール",
+   "area": "府中市",
+   "price": "2,000円（全席自由）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "クラシック",
+    "室内楽"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008109.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
+   "id": "2027-02-fuchu-takekawa-valentine",
+   "cat": "music",
+   "title": "タケカワユキヒデ ヴァレンタイン コンサート",
+   "desc": "ゴダイゴのボーカル、タケカワユキヒデさんによるバレンタインデー当日のコンサート。",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "time": "15:00開演",
+   "venue": "府中の森芸術劇場 ふるさとホール",
+   "area": "府中市",
+   "price": "7,000円（全席指定）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "ポップス",
+    "バレンタイン"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008190.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
+   "id": "2027-02-fuchu-takashima-12violins",
+   "cat": "music",
+   "title": "高嶋ちさ子 12人のヴァイオリニスト コンサートツアー 2026〜2027（府中）",
+   "desc": "結成20周年を記念した、12人のヴァイオリニストによるコンサートツアーの府中公演。",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "time": "14:00",
+   "venue": "府中の森芸術劇場 どりーむホール",
+   "area": "府中市",
+   "price": "8,000円（全席指定）",
+   "free": false,
+   "train": {
+    "kodaira": {
+     "min": 40,
+     "note": "西武線・京王線等で府中方面"
+    },
+    "hitotsubashi": {
+     "min": 25,
+     "note": "国分寺→府中方面"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "ヴァイオリン",
+    "クラシック"
+   ],
+   "url": "https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008104.html",
+   "src": "府中の森芸術劇場"
+  },
+  {
    "id": "2026-11-kadokawa-nazotoki",
    "cat": "family",
    "title": "ところざわサクラタウン リアル謎解きゲーム「謎めくミュージアムと記憶の欠片」",
@@ -3919,39 +3927,45 @@
   }
  ],
  "lastRun": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "added": [
-   "2026-11-tokorozawa-sakuratown-lightup",
-   "2026-11-seibuen-nostalgic-xmas",
-   "2026-11-fuchu-mannaka-illumi",
-   "2026-11-kichijoji-illumi",
-   "2026-11-musashisakai-illumi",
-   "2026-11-mitaka-kita-illumi",
-   "2026-12-hinode-ohguno-hanabi",
-   "2026-12-kawagoe-coffee-fes",
-   "2026-12-tokorozawa-sakuratown-xmas-marche",
-   "2026-12-musashikoganei-socola-xmas-marche",
-   "2026-12-koganei-konnyaku-jodoe",
-   "2026-12-hachioji-k8-xmas-market",
-   "2026-12-saitama-keyaki-xmas-market",
-   "2026-12-sumida-atatakagourmet-fes",
-   "2026-12-tachikawa-sound-of-xmas",
-   "2026-12-tachikawa-kunioncert-daiku",
-   "2027-01-tachikawa-little-feat",
-   "2027-01-tachikawa-fripside",
-   "2027-01-tachikawa-sakurashimeji",
-   "2026-12-kawagoe-citizen-xmas-charity",
-   "2027-01-kawagoe-piano-meikyoku",
-   "2027-01-kawagoe-regional-wind",
-   "2027-01-kawagoe-idol-hit-stage",
-   "2026-12-showa-oyako-wreath",
-   "2026-12-showa-craft-oshogatsu",
-   "2026-12-tachikawa-snowqueen",
-   "2026-12-kokubunji-yokubari-concert",
-   "2026-12-kodaira-xmas-marche",
-   "2026-12-nishitokyo-kendama-free",
-   "2026-11-higashimurayama-marusuzuen"
+   "2026-11-hibiya-magic-time-illumi",
+   "2026-12-belgian-beer-weekend-shinjuku",
+   "2026-12-cocktail-tasting-kokubunji",
+   "2026-12-fuchu-junior-wind-40th",
+   "2026-12-fuchu-promenade-255",
+   "2026-12-hanno-hidaka-pan-festa",
+   "2026-12-imokoi-festa-kawagoe",
+   "2026-12-kanda-curry-stamp-rally",
+   "2026-12-kawasaki-daishi-omisoka",
+   "2026-12-koenji-picnic-marche-8",
+   "2026-12-koganei-hajimete-piano-xmas",
+   "2026-12-natukuraichi-tokorozawa",
+   "2026-12-odaiba-new-years-eve",
+   "2026-12-shirayama-jinja-hatsumode",
+   "2026-12-showa-komorebi-shogatsukazari",
+   "2026-12-stayful-christmas-market-musashino",
+   "2026-12-sunshine-aquarium-winter",
+   "2026-12-tachikawa-kotophil-xmas-family",
+   "2026-12-tama-zoo-eto-exhibit",
+   "2026-12-tokyodome-chokaguya",
+   "2026-12-tokyodome-ultra-heroes-expo",
+   "2026-12-wako-koujien-marche",
+   "2026-12-yokohama-night-flowers",
+   "2027-01-fuchu-youth-wind-newyear",
+   "2027-01-furusato-gourmet-terrace-okachimachi",
+   "2027-01-fuyumatsuri-jizake-yoyogi",
+   "2027-01-inokashira-shinnen",
+   "2027-01-kodaira-dollsfrontline-concert",
+   "2027-01-kodaira-first-orchestra-newyear",
+   "2027-01-ome-daruma-ichi",
+   "2027-01-takahata-hatsufudo",
+   "2027-01-tama-zoo-eto-lecture",
+   "2027-01-tokyotower-hatsuhinokai",
+   "2027-02-fuchu-mebae-60",
+   "2027-02-fuchu-takashima-12violins",
+   "2027-02-fuchu-takekawa-valentine"
   ],
-  "summary": "終了イベント12件と長期・遠方の6件を削除し、新規30件（所沢・武蔵境・吉祥寺・府中のイルミ、立川・川越のホール公演、各地のクリスマスマルシェ、昭和記念公園の親子ワークショップなど）を追加しました。"
+  "summary": "終了済み9件と遠方・長期の27件を削除し、新規36件（府中・立川・小平の公演、初詣・だるま市・カウントダウンなど年末年始行事、動物園やドームシティの家族向け、各地のマルシェ・日本酒フェス）を追加しました。"
  }
 }
