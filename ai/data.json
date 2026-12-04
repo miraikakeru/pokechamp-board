@@ -1,53 +1,49 @@
 {
- "updatedAt": "2026-11-27T01:10:00+09:00",
+ "updatedAt": "2026-12-04T16:30:00+09:00",
  "lastRun": {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "added": [
-   "u-code-2-1-332",
-   "u-2026-11-24-claude-recap-artifact-app",
-   "u-2026-11-20-computer-use-team",
-   "u-2026-11-23-opus45-deprecation",
-   "u-2026-11-23-frontier-safeguards",
-   "t-code-review",
-   "t-install-artifact-app",
-   "m-gpt-6-2-astra",
-   "m-gpt-6-2-sol",
-   "m-gpt-live-1-1",
-   "o-2026-11-17-gpt-6-2",
-   "o-2026-11-17-api-background",
-   "o-2026-11-20-chatgpt-space",
-   "o-2026-11-18-live-dictation",
-   "o-2026-11-19-mobile-health",
-   "o-2026-11-23-shirudo",
-   "m-gemini-decision-1",
-   "o-2026-11-19-gemini-api-tool-retrieval",
-   "o-2026-11-20-search-connected-apps",
-   "o-2026-11-23-ai-mode-personal-intelligence",
-   "o-2026-11-23-gemini-api-file-slicing",
-   "o-2026-11-24-humanitys-first-exam",
-   "o-2026-11-17-gemini-3-5-transcribe-voice-editing",
-   "o-2026-11-05-omni-1-1-redirect",
-   "o-2026-11-06-muse-spaces-models",
-   "o-2026-11-18-muse-loblaw",
-   "o-2026-11-23-muse-uk",
-   "o-2026-11-16-qwen4-max-ga",
-   "m-qwen4-max",
-   "o-2026-11-09-seedream-5-5",
-   "m-seedream-5-5",
-   "o-2026-11-17-kling-image-4",
-   "m-kling-image-4",
-   "o-2026-11-17-suno-visuals",
-   "o-2026-11-12-seedance-2-5-flash"
+   "o-2026-12-03-flux-3-1-image",
+   "m-flux-3-1-image",
+   "o-2026-12-02-dots-expansion",
+   "o-2026-12-02-salesforce-plugin",
+   "o-2026-12-03-tax-checkup",
+   "o-2026-12-01-chatgpt-shopping-events",
+   "m-gemini-4-live",
+   "m-gemini-4-live-translate",
+   "o-2026-12-02-gemini-4-live",
+   "o-2026-12-01-gemini-4-argon-redirect",
+   "o-2026-12-01-gemini-4-standard-pricing",
+   "o-2026-12-03-gemini-api-system-input",
+   "o-2026-12-04-gemini-4-durable-cache",
+   "o-2026-12-03-muse-charm",
+   "m-minimax-m4",
+   "m-glm-5-4",
+   "u-code-2-1-336",
+   "u-2026-12-03-terraform-provider",
+   "u-2026-12-01-managed-agents-bedrock",
+   "u-2026-11-30-sonnet45-retired",
+   "u-2026-11-30-opus48-fast-removed",
+   "u-2026-12-01-design-science-into-claude",
+   "u-2026-12-01-apple-watch",
+   "u-2026-11-30-projects-team-enterprise",
+   "u-2026-12-02-org-admin-controls",
+   "u-2026-11-24-mcp-skills-background-elicitation",
+   "u-2026-11-24-sonnet46-selector",
+   "t-review-md"
   ],
   "changed": [
-   "m-claude-opus-4-5",
-   "g-api-pricing",
-   "t-routines",
-   "g-claude-artifacts",
-   "m-grok-build-0-1(削除)",
-   "m-qwen4-max-preview(削除)"
+   "m-gemini-4-carbon",
+   "m-gemini-4-argon",
+   "m-claude-opus-4-8",
+   "m-claude-sonnet-4-6",
+   "g-claude-plans",
+   "g-claude-team-enterprise",
+   "g-claude-apps",
+   "g-code-quickstart",
+   "m-claude-sonnet-4-5(削除)"
   ],
-  "summary": "GPT-6.2 Astra／Sol、Claude Code 2.1.332・月次リキャップ・Opus 4.5 提供終了予定、Gemini Decision 1、Meta Muse の英国・カナダ展開、Qwen4-Max 正式版、Seedream 5.5・Kling Image 4.0 などを追加。"
+  "summary": "Gemini 4 Live、FLUX 3.1 Image、MiniMax M4、Meta Muse Charm、ChatGPT dots拡大、Claude Code 2.1.336・Claude Design統合・Sonnet 4.5提供終了などを追加。"
  },
  "items": [
   {
@@ -1084,12 +1080,12 @@
    "title": "Claude のプランと料金の全体像",
    "desc": "Claude には個人向けの Free・Pro・Max・Ultra と、組織向けの Team・Enterprise があります。上位プランほど使える量と機能が増えます。",
    "points": [
-    "Free：無料。5時間ごと・週ごとの上限あり。Web検索・ファイル作成・メモリ・アーティファクトは使えるが Opus は対象外",
-    "Pro：月20ドル（年払いなら月17ドル相当・200ドル一括）。Claude Code・プロジェクト・リサーチ・Opus が使える",
-    "Max：月100ドル。Pro の5倍の利用量と毎月100ドル分の API クレジット",
-    "Ultra：月200ドル（月払いのみ）。週の利用量が Pro の10倍、毎月200ドル分の API クレジット",
+    "Free：無料。5時間ごと・週ごとの上限あり。Web検索・ファイル作成・メモリ・アーティファクト・Claude Design／スライド／ドキュメントは使えるが、モデルは Sonnet と Haiku のみ",
+    "Pro：月20ドル（年払いなら月17ドル相当）。Claude Code・プロジェクト・リサーチ・Opus が使え、Fable は使用量クレジットで利用",
+    "Max：月100ドル。Pro の5倍の利用量、Fable は週の上限の半分まで、毎月100ドル分の API クレジット",
+    "Ultra：月200ドル。週の利用量が Pro の10倍で、確認済みアカウントは5時間上限なし。毎月200ドル分の API クレジット",
     "Team：2〜150席。標準席は年払い月20ドル／月払い25ドル、プレミアム席は年払い月100ドル／月払い125ドル（1席あたり）",
-    "Enterprise：20席から。年払いで1席月20ドル＋API料金ベースの利用料",
+    "Enterprise：20席から。年払いで1席月20ドル＋API料金ベースの利用料。Claude Security（ベータ）も利用可",
     "価格は税抜きの米ドル表示で、変更されることがある"
    ],
    "url": "https://claude.com/pricing",
@@ -1127,10 +1123,12 @@
    "points": [
     "Team は最低2人・最大150席。標準席とプレミアム席を混ぜて契約できる",
     "標準席は Pro の1.25倍、プレミアム席は Pro の6.25倍のセッション利用量（上限は1人ごとで、席の間で融通できない）",
-    "Team 標準席でも Claude Code・Cowork・プロジェクト・共有機能が使える",
-    "SSO・ドメイン管理・役割ごとの権限・支出上限などの管理機能がある",
+    "Team 標準席でも Claude Code・Cowork・プロジェクト・共有機能が使える。Projects は Team・Enterprise でベータ",
+    "SSO・ドメイン管理・役割ごとの権限・支出上限などの管理機能がある。モバイルアプリのアクセス制限も可能",
     "Team は席数に応じた API クレジット（標準席20ドル、プレミアム席100ドル、合計で月500ドルまで）が付く",
-    "Enterprise は20席から。SCIM・監査ログ・Compliance API・データ保持設定・IP 許可リスト・HIPAA 対応オプションなどを追加"
+    "Enterprise は20席から。SCIM・監査ログ・Compliance API・データ保持設定・IP 許可リスト・HIPAA 対応オプションなどを追加",
+    "Enterprise は Claude Security（ベータ）や Enterprise Frontier Safeguards（ベータ）も使える",
+    "プラグインを管理する専用ページが Team から順次展開中（Enterprise は後続）"
    ],
    "url": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
    "src": "Anthropic ヘルプセンター",
@@ -1168,9 +1166,10 @@
     "Web：ブラウザで claude.ai を開くだけ",
     "Claude Desktop：macOS 13 以降、Windows 10 以降、Linux（ベータ：Ubuntu 22.04 以降・Debian 12 以降）。claude.ai/download から入手",
     "デスクトップ版だけの機能：クイック入力、ローカルフォルダの読み書き、デスクトップ拡張、コンピューター操作など",
-    "スマホ：iOS・Android アプリ",
+    "スマホ：iOS・Android アプリ。Apple Watch からも話しかけられる（全プラン）",
     "Claude in Chrome：Chrome 拡張で Web ページの操作を任せられる（有料プラン）",
     "Claude Tag：Slack で @Claude と呼んで仕事を頼める（Team・Enterprise、ベータ）",
+    "アーティファクトは Mac・Windows にアプリとしてインストール可能（ベータ）",
     "利用には18歳以上で、対応地域にいることが必要"
    ],
    "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
@@ -1453,7 +1452,9 @@
    "desc": "インストールして、プロジェクトのフォルダで claude と打つだけで始められます。初回はブラウザでログインします。",
    "points": [
     "macOS・Linux・WSL：curl -fsSL https://claude.ai/install.sh | bash",
-    "Windows PowerShell：irm https://claude.ai/install.ps1 | iex（Homebrew・WinGet でも可）",
+    "Windows PowerShell：irm https://claude.ai/install.ps1 | iex（CMD 用の install.cmd、WinGet でも可）",
+    "Homebrew は2種類：claude-code（安定版、約1週間遅れ）と claude-code@latest（最新）。Homebrew・WinGet は自動更新されない",
+    "Debian・Fedora・RHEL・Alpine では apt・dnf・apk でも入れられる",
     "claude --version でバージョンが出ればインストール成功",
     "ログインは Pro・Max・Ultra・Team・Enterprise（推奨）、Console、クラウド提供先のいずれか",
     "まず「このプロジェクトは何をする？」と聞いてみるのがおすすめ",
@@ -2197,7 +2198,7 @@
    "desc": "Claude 4 世代最後の Opus。",
    "points": [
     "コンテキスト 100万トークン・最大出力 12.8万トークン",
-    "高速モードは 2026-11-30 に廃止予定"
+    "高速モードは 2026-11-30 に廃止済み（標準速度は引き続き利用可）"
    ],
    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
    "src": "Claude Docs（モデル概要）",
@@ -2272,7 +2273,8 @@
    "desc": "Claude 4.6 世代の Sonnet。",
    "points": [
     "コンテキスト 100万トークン・最大出力 12.8万トークン",
-    "提供終了は 2027-02-17 以降の予定"
+    "API の提供終了は 2027-02-17 以降の予定",
+    "Claude アプリでは 2026-12-08 にモデル選択から削除（Free・Pro・Max・Ultra）"
    ],
    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
    "src": "Claude Docs（モデル概要）",
@@ -2312,31 +2314,6 @@
    "avail": "Claude API",
    "price": "入力 $5／出力 $25（100万トークンあたり）",
    "status": "提供終了予定 2027-01-22"
-  },
-  {
-   "id": "m-claude-sonnet-4-5",
-   "cat": "model",
-   "maker": "Anthropic",
-   "brand": "Claude",
-   "title": "Claude Sonnet 4.5",
-   "desc": "Claude 4.5 世代の Sonnet。提供終了が決まっており、Sonnet 5.5 への移行が推奨されている。",
-   "points": [
-    "コンテキスト 20万トークン・最大出力 6.4万トークン",
-    "後継の推奨は Claude Sonnet 5.5"
-   ],
-   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "src": "Claude Docs（モデルの提供終了）",
-   "addedAt": "2026-11-14",
-   "date": "2025-09-29",
-   "kind": [
-    "テキスト",
-    "推論",
-    "画像入力",
-    "コード"
-   ],
-   "avail": "Claude API",
-   "price": "入力 $3／出力 $15（100万トークンあたり）",
-   "status": "提供終了予定 2026-11-30"
   },
   {
    "id": "m-claude-haiku-4-5",
@@ -3814,7 +3791,7 @@
     "コード"
    ],
    "avail": "Gemini アプリ（Ultra）・検索の AI モード（Ultra）・Antigravity・API",
-   "price": "入力 $2／出力 $10（100万トークンあたり、2026-11-30まで。12月1日から入力 $4／出力 $20）",
+   "price": "入力 $4／出力 $20（100万トークンあたり、思考トークン込み。キャッシュ入力 $0.20）",
    "status": "提供中",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
    "src": "Google 公式ブログ",
@@ -3840,8 +3817,8 @@
     "コード"
    ],
    "avail": "Gemini アプリ（Pro以上）・検索の AI モード・Antigravity・API",
-   "price": "入力 $2／出力 $10（100万トークンあたり、2026-11-30まで。12月1日から入力 $4／出力 $20）",
-   "status": "提供中",
+   "price": "入力 $4／出力 $20（100万トークンあたり、思考トークン込み。キャッシュ入力 $0.20）",
+   "status": "提供終了予定 2026-12-15",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
    "src": "Google 公式ブログ",
    "addedAt": "2026-11-14"
@@ -7123,6 +7100,488 @@
    "url": "https://runway.com/changelog",
    "src": "Runway 更新履歴",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "o-2026-12-03-flux-3-1-image",
+   "cat": "other",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "Black Forest Labs が「FLUX 3.1 Image」を公開",
+   "desc": "BFL が画像生成・編集モデル FLUX 3.1 Image を公開した。1MP を約3秒、最大4K（16MP）まで高速に生成できるとしている。",
+   "points": [
+    "マスク編集、複数参照での一貫性、文字編集、スタイル転送に対応",
+    "1MP あたり fast $0.015、quality $0.030（入力画像込み）",
+    "Image Studio と BFL API で提供中"
+   ],
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "src": "Black Forest Labs",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "m-flux-3-1-image",
+   "cat": "model",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "FLUX 3.1 Image",
+   "desc": "BFL の高速な画像生成・編集モデル。1MP を約3秒、最大4K（16MP）まで生成する。",
+   "points": [
+    "マスク編集や複数参照でも一貫性を保つ",
+    "文字編集・スタイル転送に対応",
+    "4K（16MP）出力でも約15〜20秒"
+   ],
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "src": "Black Forest Labs",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03",
+   "kind": [
+    "画像生成",
+    "画像入力"
+   ],
+   "avail": "Image Studio、BFL API",
+   "price": "1MP あたり fast $0.015／quality $0.030（入力画像込み）",
+   "status": "提供中"
+  },
+  {
+   "id": "o-2026-12-02-dots-expansion",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT の「dots」が Plus や欧州の Pro にも拡大",
+   "desc": "常駐エージェント dots が対応地域の Plus と、EEA・英国・スイスの Pro で使えるようになった。",
+   "points": [
+    "Activity 画面、クラウドPCの様子を見守る機能、保存パスワードでのサイトログインを追加",
+    "1Password の保存ログインでサイトに入れる（パスワードはAIに渡らない）",
+    "米国の Plus・Pro は dot があれば ChatGPT Wallet も使える"
+   ],
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "src": "OpenAI",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "o-2026-12-02-salesforce-plugin",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "Salesforce プラグインが拡充（ベータ）、OpenAI と提携拡大",
+   "desc": "ChatGPT の Salesforce プラグインに営業・マーケ・収益管理の業務が加わった。OpenAI と Salesforce は提携の拡大も発表した。",
+   "points": [
+    "Sales Cloud、Marketing Cloud、Revenue Cloud の案件レビュー、キャンペーン案、見積作成に対応",
+    "利用の可否はワークスペース管理者が管理"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "OpenAI ヘルプ",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "o-2026-12-03-tax-checkup",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT に「Tax Checkup」（米国）",
+   "desc": "税情報を集めて納税額や還付額の目安を出し、使える控除を探す機能。米国の Free・Go・Plus・Pro 向けに順次提供。",
+   "points": [
+    "確定申告の提出や支払いは行わない",
+    "プラグインを会話を始めずに ChatGPT 上で編集できる機能も同日追加"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "OpenAI ヘルプ",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "o-2026-12-01-chatgpt-shopping-events",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT で映画・イベント検索とギフトカード購入（米国）",
+   "desc": "近くの映画の上映時間やコンサート等のイベントを探し、チケット販売先へのリンクを出せるようになった。米国ではギフトカードの購入もできる。",
+   "points": [
+    "映画は12/1、イベント検索は11/30から順次提供。チケットの確保や購入は ChatGPT 内ではしない（映画は Fandango で購入）",
+    "米国のウェブ・デスクトップで、デジタルギフトカードを購入できる"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "OpenAI ヘルプ",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "m-gemini-4-live",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 Live",
+   "desc": "Live API 向けの音声対話モデル。素早い応答と深い推論を1つのモデルで切り替えられます。",
+   "points": [
+    "thinking_level を省略か MINIMAL にすると、最初の音声までが Gemini 3.8 Live の3倍以上速い",
+    "2,000以上のプリセット音声、Proactive Video、会話中の send_context_update に対応",
+    "Tier 3 では自分の声の複製も使える"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02",
+   "kind": [
+    "音声",
+    "推論"
+   ],
+   "avail": "Gemini API（Live API）",
+   "price": "Gemini 3.8 Live と同じ",
+   "status": "提供中"
+  },
+  {
+   "id": "m-gemini-4-live-translate",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 Live Translate",
+   "desc": "70以上の言語（4,900以上の組み合わせ）で音声をそのまま通訳するモデルです。",
+   "points": [
+    "最初に待つ時間が Gemini 3.5 Live Translate のおよそ半分",
+    "speechConfig で拡張ボイスを選べる（Voices API で作った声は不可）"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02",
+   "kind": [
+    "音声"
+   ],
+   "avail": "Gemini API（Live API）",
+   "price": "Gemini 3.5 Live Translate と同じ",
+   "status": "提供中"
+  },
+  {
+   "id": "o-2026-12-02-gemini-4-live",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 Live と Gemini 4 Live Translate が API に登場",
+   "desc": "Live API に、素早さと深い推論を両立する Gemini 4 Live と、同時通訳向けの Gemini 4 Live Translate が加わりました。",
+   "points": [
+    "Gemini 4 Live は最初の音声が Gemini 3.8 Live の3倍以上速い",
+    "Live Translate は70以上の言語に対応し、待ち時間は約半分",
+    "料金はそれぞれ従来モデル（3.8 Live、3.5 Live Translate）と同じ"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "o-2026-12-01-gemini-4-argon-redirect",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 Argon は12月15日から Carbon へ自動転送",
+   "desc": "2026年12月15日から、gemini-4-argon へのリクエストは gemini-4-carbon に転送され、Carbon の料金で処理されます。",
+   "points": [
+    "スキーマとレート制限は同じ。ただし Carbon は思考トークンが増えることがあるため、thinking_level や max_output_tokens、タイムアウトの見直しが必要",
+    "速さと安さを重視するなら Neon が候補"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "o-2026-12-01-gemini-4-standard-pricing",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 Carbon・Argon が通常料金に",
+   "desc": "導入価格の期間が11月30日で終わり、Carbon と Argon は通常料金になりました。",
+   "points": [
+    "入力 $4／出力 $20（思考トークン込み）／キャッシュ入力 $0.20（100万トークンあたり）",
+    "導入価格は入力 $2／出力 $10 だった"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "o-2026-12-03-gemini-api-system-input",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Interactions API で会話の途中でも指示やツールを変更可能に",
+   "desc": "Interactions API（v1beta）に system_input ステップが加わり、会話の途中で新しいシステム指示を送ったり、関数ツールを足したり外したりできます。パブリックプレビューです。",
+   "points": [
+    "プロンプトキャッシュが無効にならない",
+    "Gemini 4 の Carbon・Neon・Hydrogen で利用可能"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "o-2026-12-04-gemini-4-durable-cache",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 の暗黙キャッシュが最大12時間保持に",
+   "desc": "追い出されたキャッシュ接頭辞を、暗号化した永続ストレージに最大12時間残せるようになり、キャッシュが効きやすくなります。",
+   "points": [
+    "保管の追加料金なし",
+    "ゼロデータ保持の例外が承認されたプロジェクトは従来のメモリ内キャッシュのまま"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "o-2026-12-03-muse-charm",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Meta が Muse 専用デバイス「Muse Charm」を発売",
+   "desc": "Meta がMuse専用のポケットサイズ端末「Muse Charm」を発表。12月3日から米国のMeta Labストアで数量限定販売される。",
+   "points": [
+    "価格は $299。米国の18歳以上が対象で、セルラー通信も米国内のみ",
+    "ボタンを押して話しかける／見せるとMuseが作業を代行。2インチOLED、前面5MP・背面9MPカメラ、最大24時間駆動",
+    "Verizon 5G・Wi-Fi・Bluetooth対応で、12か月分の通信サービス付き（以降は有料プラン）",
+    "ケースとストラップの同梱セットは来年初めに別売りで登場予定"
+   ],
+   "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+   "src": "Meta Newsroom",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "m-minimax-m4",
+   "cat": "model",
+   "maker": "MiniMax",
+   "brand": "MiniMax",
+   "title": "MiniMax M4",
+   "desc": "MiniMax の最新フラッグシップ。100万トークンのコンテキストを持つネイティブのマルチモーダルモデル。",
+   "points": [
+    "総パラメータ約2.74兆（アクティブ約660億）の大規模モデル",
+    "100万トークンの長いコンテキスト",
+    "重みは安全性評価の後に公開予定で、現時点では未公開"
+   ],
+   "url": "https://www.minimax.io/blog/m4",
+   "src": "MiniMax 公式ブログ",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03",
+   "kind": [
+    "テキスト",
+    "推論",
+    "画像入力",
+    "コード"
+   ],
+   "avail": "MiniMax API、M Plan サブスクリプション、MiniMax Code",
+   "price": "入力 $0.80／出力 $3.10（100万トークンあたり）",
+   "status": "提供中"
+  },
+  {
+   "id": "m-glm-5-4",
+   "cat": "model",
+   "maker": "Zhipu AI (Z.ai)",
+   "brand": "GLM",
+   "title": "GLM-5.4",
+   "desc": "Zhipu AI（Z.ai）の最新GLMモデル。公式料金表に掲載されている。",
+   "points": [
+    "GLM-5.3 と同じ料金で提供",
+    "キャッシュ入力は $0.26（100万トークンあたり）"
+   ],
+   "url": "https://docs.z.ai/guides/overview/pricing",
+   "src": "Z.ai 公式ドキュメント",
+   "addedAt": "2026-12-04",
+   "date": "2026-12",
+   "kind": [
+    "テキスト",
+    "推論",
+    "コード"
+   ],
+   "avail": "Z.ai API",
+   "price": "入力 $1.40／出力 $4.40（100万トークンあたり）",
+   "status": "提供中"
+  },
+  {
+   "id": "u-code-2-1-336",
+   "cat": "update",
+   "prod": "code",
+   "title": "Claude Code 2.1.333〜2.1.336 のまとめ",
+   "desc": "/code-review が REVIEW.md に対応し、claude mcp add --web や Interrupt フックが加わりました。Enterprise Admin Console 組織向けの設定も拡充されています。",
+   "points": [
+    "2.1.333：/code-review がリポジトリの REVIEW.md を読むように。mods（プラグイン拡張）の API も大幅に追加",
+    "2.1.334：/model で一覧が25件超のとき検索ボックスを表示。/config に Auto-compact window を追加し、1M系モデルの既定は約40万トークンに",
+    "2.1.335：claude mcp add --web で claude.ai のコネクタとして追加（有料プラン）。Interrupt フックと /access コマンドを追加",
+    "2.1.336：Enterprise Admin Console 組織でフック・ステータスラインを適用でき、/model は提供終了モデルを非表示に。巨大な差分での固まりなども修正"
+   ],
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "src": "Claude Code 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12"
+  },
+  {
+   "id": "u-2026-12-03-terraform-provider",
+   "cat": "update",
+   "prod": "api",
+   "title": "Terraform プロバイダ（ベータ）で組織と Managed Agents をコード管理",
+   "desc": "anthropics/anthropic の Terraform プロバイダがベータで公開されました。",
+   "points": [
+    "組織のリソースと Claude Managed Agents のリソースを Terraform で管理できる"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "u-2026-12-01-managed-agents-bedrock",
+   "cat": "update",
+   "prod": "api",
+   "title": "Claude Managed Agents が Amazon Bedrock でベータ提供",
+   "desc": "Bedrock の対応リージョンの顧客が Claude Managed Agents を使えるようになりました。",
+   "points": [
+    "AWS がサービスを運用し、利用料の請求も AWS が行う",
+    "アクセス制御は IAM で行う"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "u-2026-11-30-sonnet45-retired",
+   "cat": "update",
+   "prod": "api",
+   "title": "Claude Sonnet 4.5 が API で提供終了",
+   "desc": "Claude API の Sonnet 4.5 は提供が終了し、リクエストはエラーになります。移行先は Sonnet 5.5 です。",
+   "points": [
+    "対象 ID：claude-sonnet-4-5-20250929 と claude-sonnet-4-5",
+    "Amazon Bedrock の bedrock-runtime では引き続き利用可"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-04",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "u-2026-11-30-opus48-fast-removed",
+   "cat": "update",
+   "prod": "api",
+   "title": "Opus 4.8 の高速モードを削除",
+   "desc": "Opus 4.8 で speed: \"fast\" を指定するとエラーになります。標準速度では引き続き使えます。",
+   "points": [
+    "Managed Agents で Opus 4.8 に fast を指定している場合は設定の見直しが必要",
+    "高速モードのフォールバック設定も確認する"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-04",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "u-2026-12-01-design-science-into-claude",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Design と Claude Science が Claude 本体に統合",
+   "desc": "単独サイトで提供されていた Claude Design が Claude の中に移りました。Claude Science も Claude に移行中です。",
+   "points": [
+    "Claude Design の単独サイトは12月14日に閉鎖。それまでにプロジェクトを移すかダウンロードする",
+    "Claude Science のベータは Web・デスクトップ版の Claude で順次提供（12月2日）。単独アプリのアクセスは終了"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "u-2026-12-01-apple-watch",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude が Apple Watch に対応",
+   "desc": "すべてのプランで、Apple Watch から Claude と話せるようになりました。",
+   "points": [
+    "対象は全プラン"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "u-2026-11-30-projects-team-enterprise",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Team・Enterprise で Projects（ベータ）、Team にプラグインページ",
+   "desc": "関連する作業を並列のスレッドで進める Projects が Team・Enterprise でベータになりました。プラグインを管理する専用ページも Team から順次展開されます。",
+   "points": [
+    "Projects：Team・Enterprise でベータ",
+    "プラグインページ：Team で展開開始、Enterprise は後続"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "u-2026-12-02-org-admin-controls",
+   "cat": "update",
+   "prod": "claude",
+   "title": "モバイルアプリ制限・Purview ラベル・auto-connect など管理機能",
+   "desc": "Team・Enterprise 向けに管理機能が追加・正式提供になりました。",
+   "points": [
+    "モバイルアプリ：Team・Enterprise のオーナーが組織のアクセスを制限・遮断できる（12/2）",
+    "Microsoft Purview の秘匿ラベルによるファイル・メールのブロックが正式提供（Microsoft 365 コネクタと Claude for Office、ベストエフォート）",
+    "Claude auto-connect が正式提供：管理者が有効にすると、対応アプリへ初回利用時にサインイン画面なしで接続（12/1）"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "u-2026-11-24-mcp-skills-background-elicitation",
+   "cat": "update",
+   "prod": "claude",
+   "title": "MCP がスキル提供・バックグラウンド実行に対応、elicitation が正式提供",
+   "desc": "MCP サーバー連携が強化されました。",
+   "points": [
+    "MCP サーバーが自前のスキルを提供可能（ベータ）。Team・Enterprise の /login 利用者は管理者が有効にするまでオフ",
+    "MCP ツールの呼び出しでバックグラウンドタスクを開始でき、完了後に Claude が結果を受け取る",
+    "MCP elicitation（フォームやリンクで入力を求める）が Pro・Max・Ultra で正式提供"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "u-2026-11-24-sonnet46-selector",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Sonnet 4.6 を12月8日にモデル選択から削除",
+   "desc": "Free・Pro・Max・Ultra の Claude で、Sonnet 4.6 が12月8日にモデル選択画面から外れます。",
+   "points": [
+    "同日、Claude Security プラグイン（Claude Code、ベータ）が既存の検出結果の仕分けや PR レビューに対応"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-04",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "t-review-md",
+   "cat": "tips",
+   "prod": "code",
+   "title": "REVIEW.md で /code-review の観点を指定",
+   "desc": "リポジトリに REVIEW.md を置くと、/code-review がそれを読んで見直しの観点に反映します。",
+   "points": [
+    "2.1.333 で REVIEW.md 対応、2.1.334 でフォルダ単位の REVIEW.md にも対応",
+    "チーム共通の「必ず見る点」「無視してよい点」を書いておくと、レビューのブレが減る"
+   ],
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "src": "Claude Code 変更履歴",
+   "addedAt": "2026-12-04",
+   "level": "中級"
   }
  ]
 }
