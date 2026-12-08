@@ -7171,24 +7171,69 @@
    "src": "はてなブログ",
    "sets": [
     {
-     "item": "キラフロルナイト"
+     "item": "キラフロルナイト",
+     "nature": "ひかえめ",
+     "moves": [
+      "パワージェム",
+      "ヘドロばくだん",
+      "だいちのちから",
+      "みがわり"
+     ],
+     "memo": "火力優先で控えめ。大地の力は鋼を確定で殴る。最後は交代読みの身代わり"
     },
     {
-     "item": "ゴツゴツメット"
+     "item": "ゴツゴツメット",
+     "nature": "わんぱく",
+     "moves": [
+      "こおりのキバ"
+     ],
+     "memo": "HB振り。HDはメタグロス・グソクムシャに負けて不採用。氷の牙は身代わりボーマンダ・ガブZ対策"
     },
     {
-     "item": "こだわりスカーフ"
+     "item": "こだわりスカーフ",
+     "ability": "いかく",
+     "nature": "ひかえめ",
+     "moves": [
+      "りゅうのはどう",
+      "りゅうせいぐん",
+      "エアスラッシュ"
+     ],
+     "memo": "特殊型。物理技は使いこなせないため見送り。4つ目は記事から特定できず"
     },
     {
-     "item": "ふうせん"
+     "item": "ふうせん",
+     "nature": "ようき",
+     "moves": [
+      "デカハンマー",
+      "アンコール",
+      "ステルスロック",
+      "岩石封じ"
+     ],
+     "memo": "ASぶっぱ。風船でドラゴン・地面技を無効化しつつ動く。最終日は岩石封じをウッドハンマーに変更"
     },
     {
-     "item": "ラムのみ"
+     "item": "ラムのみ",
+     "moves": [
+      "千重波",
+      "アクアカッター",
+      "アンコール",
+      "まもる"
+     ],
+     "memo": "不意打ちを外しまもるを採用し読ませる。千重波は確定技。準速ガルドより速い調整"
     },
     {
-     "item": "スコヴィラナイト"
+     "item": "スコヴィラナイト",
+     "moves": [
+      "放射",
+      "ギガドレイン",
+      "やどりぎのタネ",
+      "みがわり"
+     ],
+     "memo": "H→C特化、C→特化、S→2振り。ブリジュラス流星群の確定耐え。放射とギガドレインは確定"
     }
-   ]
+   ],
+   "detail": "ok",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "s-m8-291",
@@ -7230,7 +7275,9 @@
     {
      "item": "ピクシナイト"
     }
-   ]
+   ],
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "s-m8-292",
@@ -7272,7 +7319,9 @@
     {
      "item": "ハバンのみ"
     }
-   ]
+   ],
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "s-m8-296",
@@ -7297,24 +7346,52 @@
    "src": "はてなブログ",
    "sets": [
     {
-     "item": "きあいのタスキ"
+     "item": "きあいのタスキ",
+     "moves": [
+      "どくびし",
+      "マッドショット",
+      "れいとうビーム",
+      "ヘドロウェーブ"
+     ],
+     "memo": "初手で投げて毒びしを撒く。CSぶっぱ、Hは余り。ブリジュラス・キラフロル等への対策を技で分担"
     },
     {
-     "item": "カイリュナイト"
+     "item": "カイリュナイト",
+     "ability": "マルチスケイル",
+     "moves": [
+      "はねやすめ",
+      "かえんほうしゃ",
+      "りゅうせいぐん",
+      "10まんボルト"
+     ],
+     "memo": "HB特化でイダイトウ♂のおかはまいりをマルスケ込み確3。S最速イエッサン♂抜き。Cは余り"
     },
     {
-     "item": "ハッサムナイト"
+     "item": "ハッサムナイト",
+     "nature": "わんぱく",
+     "memo": "HBD振り。非メガ時はブラッキーのイカサマ、メガ時はアシレーヌの泡沫のアリアを耐える振り。後攻とんぼ返り"
     },
     {
-     "item": "こだわりスカーフ"
+     "item": "こだわりスカーフ",
+     "moves": [
+      "じしん",
+      "ぎゃくりん",
+      "ステルスロック",
+      "ほのおのキバ"
+     ],
+     "memo": "ASぶっぱ、Hは余り。メガルカリオZの上から地震でワンパンできるスイープ性能を重視"
     },
     {
-     "item": "たべのこし"
+     "item": "たべのこし",
+     "memo": "Bぶっぱ、H奇数ぶっぱ、S余り（アシレーヌ意識）。カイリューと組むサイクル要員。積み対策・ストッパー"
     },
     {
-     "item": "いのちのたま"
+     "item": "いのちのたま",
+     "memo": "ASは最速ぶっぱ、Hは余り。メガフラエッテなどを崩す鋼枠。初手に合わせて相手を崩す火力"
     }
-   ]
+   ],
+   "detail": "partial",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-9",
@@ -7356,7 +7433,9 @@
     {
      "item": "たべのこし"
     }
-   ]
+   ],
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-34",
@@ -7966,7 +8045,9 @@
     "ウルガモス"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-2",
@@ -7988,7 +8069,9 @@
     "ブリジュラス"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-3",
@@ -8010,7 +8093,9 @@
     "オオニューラ"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-4",
@@ -8032,7 +8117,9 @@
     "グソクムシャ"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-5",
@@ -8054,7 +8141,9 @@
     "メタグロス"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-6",
@@ -8076,7 +8165,9 @@
     "リキキリン"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-7",
@@ -8098,7 +8189,9 @@
     "ヤバソチャ"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-8",
@@ -8120,7 +8213,9 @@
     "オオニューラ"
    ],
    "url": "https://liberty-note.com/2026/12/02/champions-seasonm8-top100/",
-   "src": "X（リバティノート掲載）"
+   "src": "X（リバティノート掲載）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-m8-10",
@@ -8868,7 +8963,9 @@
     "ゴリランダー"
    ],
    "url": "https://vrpastes.com/WkSFgQnZ",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-27-stuttgart-4",
@@ -8890,7 +8987,9 @@
     "ゴリランダー"
    ],
    "url": "https://vrpastes.com/qjujvJhb",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-27-stuttgart-5",
@@ -8912,7 +9011,9 @@
     "ドサイドン"
    ],
    "url": "https://vrpastes.com/CUowlpXa",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-27-stuttgart-6",
@@ -8934,7 +9035,9 @@
     "ゴリランダー"
    ],
    "url": "https://vrpastes.com/P4GwgJBj",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-27-stuttgart-7",
@@ -8956,7 +9059,9 @@
     "ゴリランダー"
    ],
    "url": "https://vrpastes.com/4H9VZivp",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "d-27-stuttgart-8",
@@ -8978,7 +9083,9 @@
     "バンバドロ"
    ],
    "url": "https://vrpastes.com/vC44n2vH",
-   "src": "Victory Road（海外大会）"
+   "src": "Victory Road（海外大会）",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "id": "s-mcs11-223",
@@ -9000,7 +9107,9 @@
     "*スターミー"
    ],
    "url": "https://pokesol.app/u/takamoon_1020/articles/b071f7c36a403032",
-   "src": "ポケノート"
+   "src": "ポケノート",
+   "detail": "none",
+   "detailAt": "2026-12-08"
   },
   {
    "fmt": "single",
