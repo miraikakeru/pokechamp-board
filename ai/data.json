@@ -1,49 +1,58 @@
 {
- "updatedAt": "2026-12-04T16:30:00+09:00",
+ "updatedAt": "2026-12-11T01:05:00+09:00",
  "lastRun": {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "added": [
-   "o-2026-12-03-flux-3-1-image",
-   "m-flux-3-1-image",
-   "o-2026-12-02-dots-expansion",
-   "o-2026-12-02-salesforce-plugin",
-   "o-2026-12-03-tax-checkup",
-   "o-2026-12-01-chatgpt-shopping-events",
-   "m-gemini-4-live",
-   "m-gemini-4-live-translate",
-   "o-2026-12-02-gemini-4-live",
-   "o-2026-12-01-gemini-4-argon-redirect",
-   "o-2026-12-01-gemini-4-standard-pricing",
-   "o-2026-12-03-gemini-api-system-input",
-   "o-2026-12-04-gemini-4-durable-cache",
-   "o-2026-12-03-muse-charm",
-   "m-minimax-m4",
-   "m-glm-5-4",
-   "u-code-2-1-336",
-   "u-2026-12-03-terraform-provider",
-   "u-2026-12-01-managed-agents-bedrock",
-   "u-2026-11-30-sonnet45-retired",
-   "u-2026-11-30-opus48-fast-removed",
-   "u-2026-12-01-design-science-into-claude",
-   "u-2026-12-01-apple-watch",
-   "u-2026-11-30-projects-team-enterprise",
-   "u-2026-12-02-org-admin-controls",
-   "u-2026-11-24-mcp-skills-background-elicitation",
-   "u-2026-11-24-sonnet46-selector",
-   "t-review-md"
+   "o-2026-12-10-images-merch",
+   "o-2026-12-09-health-labs",
+   "o-2026-12-09-mazda-astra",
+   "o-2026-12-08-email-dot",
+   "o-2026-12-08-real-estate-plugin",
+   "o-2026-12-04-composer-predictions",
+   "o-2026-12-03-edit-plugins",
+   "o-2026-12-02-1password",
+   "o-2026-11-24-healthcare-models",
+   "o-2026-12-08-nano-banana-3",
+   "o-2026-12-10-gemini-transcribe-1",
+   "o-2026-12-10-gemini-connected-apps-70",
+   "o-2026-12-09-gemini-notebook-gemini-4",
+   "o-2026-12-10-search-live-visual",
+   "o-2026-12-09-ai-ultra-coding-agents",
+   "o-2026-12-08-lyria-realtime-exp-shutdown",
+   "o-2026-12-11-gemini-4-cache-write-pricing",
+   "m-gemini-nano-banana-3",
+   "m-gemini-transcribe-1",
+   "m-gemini-transcribe-live-1",
+   "o-2026-12-09-flux-3-1-video",
+   "m-flux-3-1-video",
+   "o-2026-12-10-bfl-mimic",
+   "o-2026-11-13-suno-bridge",
+   "o-2026-12-02-suno-holiday-remix",
+   "o-2026-12-07-suno-human-artistry",
+   "o-2026-10-20-eleven-realtime",
+   "m-eleven-realtime-v1",
+   "o-2026-12-07-muse-eu",
+   "o-2026-12-10-muse-small-business-au",
+   "m-qwen4-35b-a3b",
+   "u-code-2-1-345",
+   "u-2026-12-10-duet-ga",
+   "u-2026-12-08-claude-tag-slack-ga",
+   "u-2026-12-09-explore-beta",
+   "u-2026-12-09-async-tools",
+   "u-2026-12-09-managed-agents-tool-policy",
+   "u-2026-12-09-admin-apis",
+   "u-2026-12-10-batch-tracing",
+   "u-2026-12-08-quickbooks-plugin",
+   "u-2026-12-08-cyber-safeguards"
   ],
   "changed": [
-   "m-gemini-4-carbon",
-   "m-gemini-4-argon",
-   "m-claude-opus-4-8",
-   "m-claude-sonnet-4-6",
-   "g-claude-plans",
-   "g-claude-team-enterprise",
+   "g-claude-duet",
    "g-claude-apps",
-   "g-code-quickstart",
-   "m-claude-sonnet-4-5(削除)"
+   "g-claude-team-enterprise",
+   "m-gemini-4-argon",
+   "o-2026-11-11-elevenlabs-summit"
   ],
-  "summary": "Gemini 4 Live、FLUX 3.1 Image、MiniMax M4、Meta Muse Charm、ChatGPT dots拡大、Claude Code 2.1.336・Claude Design統合・Sonnet 4.5提供終了などを追加。"
+  "summary": "Nano Banana 3・Gemini Transcribe 1・FLUX 3.1 Video・Muse EU提供・Claude Duet一般提供・Claude Tag正式提供・非同期ツールなどを追加。"
  },
  "items": [
   {
@@ -1128,7 +1137,8 @@
     "Team は席数に応じた API クレジット（標準席20ドル、プレミアム席100ドル、合計で月500ドルまで）が付く",
     "Enterprise は20席から。SCIM・監査ログ・Compliance API・データ保持設定・IP 許可リスト・HIPAA 対応オプションなどを追加",
     "Enterprise は Claude Security（ベータ）や Enterprise Frontier Safeguards（ベータ）も使える",
-    "プラグインを管理する専用ページが Team から順次展開中（Enterprise は後続）"
+    "プラグイン管理ページは Team と Enterprise で提供（Enterprise は12/7）",
+    "Security Center が Enterprise で正式提供（2026-12-09）"
    ],
    "url": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
    "src": "Anthropic ヘルプセンター",
@@ -1168,7 +1178,7 @@
     "デスクトップ版だけの機能：クイック入力、ローカルフォルダの読み書き、デスクトップ拡張、コンピューター操作など",
     "スマホ：iOS・Android アプリ。Apple Watch からも話しかけられる（全プラン）",
     "Claude in Chrome：Chrome 拡張で Web ページの操作を任せられる（有料プラン）",
-    "Claude Tag：Slack で @Claude と呼んで仕事を頼める（Team・Enterprise、ベータ）",
+    "Claude Tag：Slack で @Claude と呼んで仕事を頼める（Team・Enterprise）",
     "アーティファクトは Mac・Windows にアプリとしてインストール可能（ベータ）",
     "利用には18歳以上で、対応地域にいることが必要"
    ],
@@ -1367,14 +1377,14 @@
    "topic": "アプリ",
    "order": 160,
    "title": "Claude Duet：先回りして動くエージェントアプリ",
-   "desc": "Claude Duet は、メールや予定をチェックして必要なことを知らせ、頼んだ仕事をバックグラウンドで進めるスマホアプリです（研究プレビュー）。",
+   "desc": "Claude Duet は、メールや予定をチェックして必要なことを知らせ、頼んだ仕事をバックグラウンドで進めるスマホアプリです。",
    "points": [
-    "Pro・Max・Ultra 向け。研究プレビュー中は米国のみ、ウェイトリストから招待制",
+    "Pro・Max・Ultra・Team 向け（2026-12-10 に研究プレビュー終了）",
     "iPhone・Android のアプリ。Claude アカウントでサインインする",
     "毎朝メールや予定のまとめが届き、文字か音声で仕事を頼める",
     "Gmail・Slack・HubSpot などのコネクタや、自分専用のクラウドブラウザを使って作業する",
     "メッセージ送信・支払い・署名・削除の前には必ず承認を求める。株の売買や口座間の送金はしない",
-    "研究プレビュー中は無料だが、プランの5時間・週の上限を消費する。モデルは Opus 5.5 固定"
+    "プランの5時間・週の上限を消費する"
    ],
    "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
    "src": "Anthropic ヘルプセンター",
@@ -3808,7 +3818,8 @@
    "points": [
     "入出力あわせて100万トークン",
     "出力は最大100万トークン",
-    "ソフトウェア開発や法務・金融などの知的作業に強い"
+    "ソフトウェア開発や法務・金融などの知的作業に強い",
+    "2026-12-15 以降は AI Studio で選べなくなり、API は Gemini 4 Carbon に自動転送（Carbon の料金）"
    ],
    "kind": [
     "テキスト",
@@ -5769,7 +5780,7 @@
    "title": "ElevenLabs が会議メモアプリ「ElevenAI」など発表",
    "desc": "ニューヨークのイベントで、仕事用アプリ ElevenAI や企業向けのモデル調整サービスを発表。",
    "points": [
-    "ElevenAI は会議を聞いてメモとToDoを作る（無料の早期アクセス）",
+    "ElevenAI は会議を聞いてメモとToDoを作る（早期アクセス・申請制）",
     "顧客の会話データでモデルを調整するサービスを数か月内に開始",
     "エージェント向けにメモリとルーティン機能をプレビュー"
    ],
@@ -7582,6 +7593,703 @@
    "src": "Claude Code 変更履歴",
    "addedAt": "2026-12-04",
    "level": "中級"
+  },
+  {
+   "id": "o-2026-12-10-images-merch",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT Images の作品をグッズにして注文（米国）",
+   "desc": "ChatGPT Images で作ったデザインを、提携先の Fourthwall がプリントして届けてくれます。",
+   "points": [
+    "対象は米国のみ",
+    "オーダーメイドのギフトとして注文できる"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-09-health-labs",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "Health で検査結果の連携と受診予約検索（米国）",
+   "desc": "ChatGPT の Health に Labcorp と Quest Diagnostics の検査結果をつなげられるようになりました。",
+   "points": [
+    "医師の予約は Zocdoc、検査の予約は Labcorp か Quest 経由で探せる",
+    "対象は米国の Free・Go・Plus・Pro"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "o-2026-12-09-mazda-astra",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "OpenAI",
+   "title": "Mazda が Astra を自動車デザインに活用",
+   "desc": "OpenAI と Mazda が、Astra を使った自動車デザインの取り組みを公表しました。",
+   "points": [
+    "AI導入事例の紹介記事"
+   ],
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+   "src": "OpenAI ニュース",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "o-2026-12-08-email-dot",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "dot に専用メールアドレスを持たせる「Email your dot」",
+   "desc": "dot に専用のメールアドレスを付けられ、メールの転送や CC で渡せるようになりました。",
+   "points": [
+    "Pro と Business で全世界に提供",
+    "Enterprise は初期設定でオフ"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "o-2026-12-08-real-estate-plugin",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "不動産エージェント向けプラグイン",
+   "desc": "住宅系の不動産エージェントの業務を助けるプラグインが追加されました。",
+   "points": [
+    "物件資料の準備、物件比較、期限管理、顧客へのフォロー文面の下書きに対応"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "o-2026-12-04-composer-predictions",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "Composer predictions が Pro でベータ終了",
+   "desc": "返信のあとに次のメッセージ案を表示する機能が、Pro でベータを終了しました。",
+   "points": [
+    "Tab かスペースで採用でき、編集や差し替えも可能",
+    "案の生成はクレジットや利用上限に数えない"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "o-2026-12-03-edit-plugins",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT 上でプラグインを編集可能に",
+   "desc": "編集権限があれば、ビジュアルエディタでプラグインを直接編集できます。",
+   "points": [
+    "名前や説明の変更、スキルの追加・削除ができる"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "o-2026-12-02-1password",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT Work と dots で 1Password が利用可能に",
+   "desc": "サイトへのログイン時に、1Password に保存済みのログイン情報を承認して使えます。",
+   "points": [
+    "パスワード自体は AI モデルには見えない"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "o-2026-11-24-healthcare-models",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "API",
+   "title": "Responses API にヘルスケア向けモデル構成を追加",
+   "desc": "gpt-6.2-astra-healthcare など4つのヘルスケア向け構成が Responses API に加わりました。",
+   "points": [
+    "ほかに gpt-6.2-sol-healthcare、gpt-6-astra-healthcare、gpt-6.1-sol-healthcare",
+    "Web検索は医療専用の情報源インデックスを使う"
+   ],
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "src": "OpenAI API 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "o-2026-12-08-nano-banana-3",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Nano Banana",
+   "title": "画像モデル Nano Banana 3 を公開、レイヤー分解や8K拡大に対応",
+   "desc": "物体だけを選んで編集し、平らな画像を背景・物体・文字のレイヤーに分けられる画像モデル。Gemini アプリ、検索、Flow、Gemini API などで順次提供。",
+   "points": [
+    "透明背景、キャラクターの一貫性向上、4K・8Kへのアップスケールに対応",
+    "Gemini アプリは18歳以上で、利用上限は契約プランで異なる",
+    "生成・編集した画像には SynthID と C2PA コンテンツクレデンシャルが付く"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "o-2026-12-10-gemini-transcribe-1",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "文字起こしモデル Gemini Transcribe 1 / Live 1 を公開",
+   "desc": "録音向けの Transcribe 1 と、ストリーミング向けの Transcribe Live 1。Gemini API、AI Studio、Gemini アプリ、YouTube の自動字幕などで使える。",
+   "points": [
+    "Transcribe 1 は93言語、最長8時間の音声、話者8人の分離に対応",
+    "Live 1 は88言語で、8kHz の電話音声にも対応",
+    "どちらも最大1,000語のカスタム用語を登録できる"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-10-gemini-connected-apps-70",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini の連携アプリが70超に、Calm や Realtor.com などを追加",
+   "desc": "any.do、ReadAI、GoDaddy、Realtor.com、Calm、Cost Plus Drugs などが連携アプリに加わり、合計70以上になった。",
+   "points": [
+    "設定で連携するか、チャットで @ とアプリ名を入力して呼び出す",
+    "対象の国やプランは記事に記載なし"
+   ],
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-09-gemini-notebook-gemini-4",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini Notebook",
+   "title": "Gemini Notebook のチャットが Gemini 4 に、ハルシネーション93%減",
+   "desc": "チャットが Gemini 4 の推論モデルで動くようになり、Google AI の契約者向けに順次展開。",
+   "points": [
+    "自社評価でハルシネーションが93%減、引用の頻度が21%増",
+    "最大600ソースを扱え、応答は13%速い",
+    "チャットでウェブ検索をオフにする設定を全員に提供"
+   ],
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "o-2026-12-10-search-live-visual",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Google 検索",
+   "title": "Search Live の音声会話に視覚的な回答が追加",
+   "desc": "Search Live で声で会話しながら、画面にも視覚的な回答が表示されるようになった。Gemini 4 Live を使う。",
+   "points": [
+    "音声の返答と並べて視覚的な情報を表示"
+   ],
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-09-ai-ultra-coding-agents",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Google AI Ultra の契約で外部のコーディングエージェントでも Gemini 4 が使える",
+   "desc": "Google AI Ultra の契約者は、Amp、Hermes Agent、OpenClaw、OpenCode、Pi などの対応エージェントで Gemini 4 を利用できる。",
+   "points": [
+    "契約者向け。詳細条件は本文を参照"
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "o-2026-12-08-lyria-realtime-exp-shutdown",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Lyria",
+   "title": "lyria-realtime-exp が12月15日に終了",
+   "desc": "Gemini API の lyria-realtime-exp は2026-12-15に提供を終了する。Live Music API の呼び出しはそれまでに削除する必要がある。",
+   "points": [
+    "公式 changelog の2026-12-08付の告知",
+    "代替モデルは changelog に明記なし"
+   ],
+   "url": "https://aistudio.google.com/docs/changelog",
+   "src": "Gemini API changelog",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "o-2026-12-11-gemini-4-cache-write-pricing",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 4 のキャッシュ書き込みが2027年1月12日から有料化",
+   "desc": "2027-01-12 から、Gemini 4 モデルのキャッシュ書き込みは基本入力料金の1.25倍になる。読み取り95%割引には、標準で最低5分のTTLが付く。",
+   "points": [
+    "早期にオプトアウトする方法の案内あり",
+    "対象は Gemini 4 モデル"
+   ],
+   "url": "https://aistudio.google.com/docs/changelog",
+   "src": "Gemini API changelog",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "m-gemini-nano-banana-3",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Nano Banana",
+   "title": "Nano Banana 3",
+   "date": "2026-12-08",
+   "desc": "物体の選択編集、レイヤー分解、透明背景に対応した画像生成・編集モデル。1K〜8K解像度。",
+   "points": [
+    "モデルコードは gemini-nano-banana-3",
+    "Gemini API では有料枠で正式提供",
+    "画像出力は100万トークンあたり$30.00"
+   ],
+   "kind": [
+    "画像生成",
+    "画像入力"
+   ],
+   "avail": "Gemini API（有料枠）・Gemini アプリ・Google 検索・Flow など",
+   "price": "入力 $1.50／出力 $7.50（テキスト・思考）、画像出力 $30.00（100万トークンあたり）",
+   "status": "提供中",
+   "url": "https://aistudio.google.com/docs/models",
+   "src": "Gemini API ドキュメント",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "m-gemini-transcribe-1",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Transcribe 1",
+   "date": "2026-12-10",
+   "desc": "録音済み音声向けの文字起こしモデル。最長8時間、93言語に対応。",
+   "points": [
+    "モデルコードは gemini-transcribe-1",
+    "単語単位のタイムスタンプ、話者分離8人、1,000語のカスタム用語",
+    "Gemini 3.5 Transcribe より約30%速い（Google 発表）"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "Gemini API・Google AI Studio・Gemini for business",
+   "price": "入力 $1.25（音声）／出力 $7.50（テキスト）（100万トークンあたり）",
+   "status": "提供中",
+   "url": "https://aistudio.google.com/docs/models",
+   "src": "Gemini API ドキュメント",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "m-gemini-transcribe-live-1",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Transcribe Live 1",
+   "date": "2026-12-10",
+   "desc": "Live API で使う低遅延のストリーミング文字起こしモデル。88言語、8kHz の電話音声に対応。",
+   "points": [
+    "モデルコードは gemini-transcribe-live-1",
+    "最大1,000語のカスタム用語に対応",
+    "Google 発表のストリーミング WER は2.6%"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "Gemini API（Live API）・Google AI Studio・Gemini for business",
+   "price": "入力 $2.50（音声）／出力 $15.00（テキスト）（100万トークンあたり）",
+   "status": "提供中",
+   "url": "https://aistudio.google.com/docs/models",
+   "src": "Gemini API ドキュメント",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "o-2026-12-09-flux-3-1-video",
+   "cat": "other",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "Black Forest Labs が「FLUX 3.1 Video」を公開",
+   "desc": "画像・動画・音声をまとめて入力でき、音声つきの動画を作れる動画生成モデル。API と BFL Studio で使える。",
+   "points": [
+    "複数の参照画像を使っても、人物や商品の見た目を保つ",
+    "テキスト・画像から動画、動画編集にも対応",
+    "短いカットと参照1〜3枚が向く（長尺や多数参照は苦手と公式が記載）"
+   ],
+   "url": "https://bfl.ai/blog/flux-3-1-video",
+   "src": "Black Forest Labs",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "m-flux-3-1-video",
+   "cat": "model",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "FLUX 3.1 Video",
+   "date": "2026-12-09",
+   "desc": "BFL の動画生成モデル。複数の参照（画像・動画・音声）を一度に入れて、音声つきの動画を作る。",
+   "points": [
+    "テキスト→動画、画像→動画、動画編集に対応",
+    "fast と quality の設定を選べる"
+   ],
+   "kind": [
+    "動画生成",
+    "音声",
+    "画像入力"
+   ],
+   "avail": "BFL API・BFL Studio",
+   "status": "提供中",
+   "url": "https://bfl.ai/blog/flux-3-1-video",
+   "src": "Black Forest Labs",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "o-2026-12-10-bfl-mimic",
+   "cat": "other",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "Black Forest Labs がロボット学習の mimic robotics を買収",
+   "desc": "スイス・チューリッヒのロボット学習企業 mimic robotics を買収したと発表。画像・動画の生成から、現実世界での応用へ広げる。",
+   "points": [
+    "mimic robotics は「フルスタックのロボット学習企業」と公式が説明",
+    "チームを迎え、物理世界向けの取り組みを拡大するとしている"
+   ],
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "src": "Black Forest Labs",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-11-13-suno-bridge",
+   "cat": "other",
+   "maker": "Suno",
+   "brand": "Suno",
+   "title": "Suno が DAW 用アプリ「Bridge」をベータ公開",
+   "desc": "制作ソフト（DAW）の中で、プロンプトから楽器やボーカルのパートを作り、タイムラインに置ける。",
+   "points": [
+    "曲のテンポ・キー・コードなどに合わせて生成する",
+    "現在は Mac の Ableton Live 12 のみ対応",
+    "Premier プランに含まれる"
+   ],
+   "url": "https://suno.com/blog/introducing-bridge",
+   "src": "Suno",
+   "addedAt": "2026-12-11",
+   "date": "2026-11-13"
+  },
+  {
+   "id": "o-2026-12-02-suno-holiday-remix",
+   "cat": "other",
+   "maker": "Suno",
+   "brand": "Suno",
+   "title": "Suno でホリデー曲をリミックスできる特集",
+   "desc": "パブリックドメインのホリデー曲40曲以上を、スタイル変更・歌詞の書き換え・マッシュアップなどで作り変えられる。",
+   "points": [
+    "Jingle Bells や Silent Night など、複数言語の曲を用意",
+    "区間の延長・差し替え・切り取りなどの編集に対応"
+   ],
+   "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno",
+   "src": "Suno",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "o-2026-12-07-suno-human-artistry",
+   "cat": "other",
+   "maker": "Suno",
+   "brand": "Suno",
+   "title": "Suno が「人の創作」を示す仕組みを予告",
+   "desc": "人の関与の量で曲の扱いを決めるべきだと主張し、数週間内に新機能を出すと予告。",
+   "points": [
+    "Liner Notes：曲にどれだけ人の手が入ったかを示す非公開リンクを作れる",
+    "人の創作が一定水準を満たす曲に、希望すれば「人が作った」バッジをつける"
+   ],
+   "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "src": "Suno",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "o-2026-10-20-eleven-realtime",
+   "cat": "other",
+   "maker": "ElevenLabs",
+   "brand": "Eleven Realtime",
+   "title": "ElevenLabs が音声エージェント向け「Eleven Realtime」",
+   "desc": "音声を入れて音声を返す、会話エージェント用のモデル。Mini と Max の2種類。",
+   "points": [
+    "90以上の言語、17,000以上の声に対応",
+    "OpenAI の Realtime API と互換",
+    "Realtime API は WebSocket のみ"
+   ],
+   "url": "https://elevenlabs.io/blog/realtime",
+   "src": "ElevenLabs",
+   "addedAt": "2026-12-11",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "m-eleven-realtime-v1",
+   "cat": "model",
+   "maker": "ElevenLabs",
+   "brand": "Eleven Realtime",
+   "title": "Eleven Realtime v1 Mini / Max",
+   "date": "2026-10-20",
+   "desc": "音声対話向けの speech-to-speech モデル。Mini は低コストの会話向け、Max は複数手順やツール呼び出し向け。",
+   "points": [
+    "Big Bench Audio：Max 98.8%、Mini 75.9%（公式記載）",
+    "ElevenAgents では電話・Web・WhatsApp などのチャネルも使える"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "ElevenAgents・Realtime API",
+   "status": "提供中",
+   "url": "https://elevenlabs.io/blog/realtime",
+   "src": "ElevenLabs",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "o-2026-12-07-muse-eu",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse が EU で提供開始",
+   "desc": "Meta の個人向けAIエージェント「Muse」が、EUの18歳以上向けに iOS・Android・muse.ai で使えるようになりました。Meta AI グラスへの対応は数か月以内の予定です。",
+   "points": [
+    "メール送信・旅行の予約・フォーム入力などを代行し、アプリを閉じても作業を続ける",
+    "Instagram・メール・カレンダーなどと連携でき、WhatsApp でも会話できる",
+    "メール送信や購入など重要な操作はユーザーの承認が必要",
+    "ほとんどの用途は無料で、任意の有料プランがある（価格は記載なし）"
+   ],
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "src": "Meta 公式ニュース",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "o-2026-12-10-muse-small-business-au",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "「Muse for Small Business」がオーストラリアで開始",
+   "desc": "小規模事業者向けの Muse が、オーストラリアで提供開始。事業で使うツールや Meta アカウントとつないで日常業務を支援します。",
+   "points": [
+    "Xero・Adobe・Hootsuite・HubSpot・Gusto・Zendesk などと連携",
+    "コメント返信の下書き、投稿計画、広告成果の把握を支援",
+    "公開・送信・支出の前にユーザーの承認が必要"
+   ],
+   "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "src": "Meta 公式ニュース",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "m-qwen4-35b-a3b",
+   "cat": "model",
+   "maker": "Alibaba",
+   "brand": "Qwen",
+   "title": "Qwen4-35B-A3B",
+   "date": "2026-12",
+   "desc": "総パラメーター約35B・アクティブ3Bの、画像・動画も入力できるオープンウェイトモデルです。",
+   "points": [
+    "コンテキストは約100万トークンが標準",
+    "推論の強さを xhigh・high（既定）・low・off から選べる",
+    "Apache-2.0 ライセンス"
+   ],
+   "kind": [
+    "テキスト",
+    "推論",
+    "画像入力",
+    "コード",
+    "オープンウェイト",
+    "軽量"
+   ],
+   "avail": "Hugging Face",
+   "status": "提供中",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "src": "Hugging Face モデルカード（Qwen）",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "u-code-2-1-345",
+   "cat": "update",
+   "prod": "code",
+   "title": "Claude Code 2.1.337〜2.1.345 のまとめ",
+   "desc": "スキルのバックグラウンド実行、プラグインの git アドレス指定インストール、管理者向け effort 固定などが加わりました。",
+   "points": [
+    "2.1.337：/plugin install に git アドレスを指定可。スキルをバックグラウンドで実行できる",
+    "2.1.339：Bedrock・Vertex・Foundry の /model に Haiku 5.5 を追加",
+    "2.1.340：管理設定 lockedEffortLevel で effort を固定可",
+    "2.1.345：/workflows で p を押すと失敗・停止したワークフローを再開。/release-notes は /changelog に変更"
+   ],
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "src": "Claude Code 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12"
+  },
+  {
+   "id": "u-2026-12-10-duet-ga",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Duet が研究プレビューを終了",
+   "desc": "メールや予定などを見て先回りで動く Claude Duet が、一般提供になりました。",
+   "points": [
+    "Pro・Max・Ultra・Team プランで利用可能",
+    "接続したツールを確認し、頼まれなくても作業を始めるエージェント"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "u-2026-12-08-claude-tag-slack-ga",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Tag in Slack が正式提供に",
+   "desc": "Slack で Claude をタグ付けして仕事を任せる機能が、Team・Enterprise で正式提供になりました。",
+   "points": [
+    "Claude を追加したチャンネルでタグ付けして作業を依頼できる",
+    "Workload Authorization Grant（ベータ）：エージェントごとに短期の認証情報を発行"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "u-2026-12-09-explore-beta",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Explore（ベータ）：同僚が共有したアーティファクトを探せる",
+   "desc": "Web・デスクトップ版の Claude に Explore ページが追加されました。",
+   "points": [
+    "同僚が共有したアーティファクトを見つけ、それをもとに作れる",
+    "12/10：アーティファクトの招待を、別メールの手持ちの Claude アカウントでも承認可能に"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "u-2026-12-09-async-tools",
+   "cat": "update",
+   "prod": "api",
+   "title": "非同期ツール：遅いツール呼び出しの結果を後から返せる",
+   "desc": "Messages API で、時間のかかるツール呼び出しに先に応答し、結果を後から送れるようになりました。",
+   "points": [
+    "tool_result の status を \"running\" にして即応答し、結果は後で送る",
+    "対応状況は Models API の capabilities.async_tools.supported で確認",
+    "Managed Agents でも async_tools を有効にして利用（ベータ）"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "u-2026-12-09-managed-agents-tool-policy",
+   "cat": "update",
+   "prod": "api",
+   "title": "Managed Agents のカスタムツールに権限ポリシー",
+   "desc": "カスタムツールの呼び出しごとの承認方法を、auto か always_ask から選べるようになりました。",
+   "points": [
+    "auto：サーバー側が各呼び出しを確認／always_ask：呼び出しごとに自分で承認",
+    "ポリシー未設定のカスタムツールは always_allow と表示される"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "u-2026-12-09-admin-apis",
+   "cat": "update",
+   "prod": "api",
+   "title": "Admin API：IP許可リスト・プロジェクトタグ・コネクタ（ベータ）",
+   "desc": "管理系の Admin API が複数ベータで追加されました。",
+   "points": [
+    "IP 許可リスト：組織の許可リストを読み取り・置き換え",
+    "プロジェクトタグ：Enterprise の利用量・コストを分類",
+    "コネクタ：Compliance Access Key でコネクタと申請を読み取り",
+    "Centralized Management（12/8）と Security Center（12/9）が正式提供"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "u-2026-12-10-batch-tracing",
+   "cat": "update",
+   "prod": "api",
+   "title": "Message Batches のトレース（anthropic.messages.create スパン）",
+   "desc": "API が Message Batch のリクエストに対して anthropic.messages.create スパンを出力するようになりました。",
+   "points": [
+    "Full content にするとスパンにプロンプトと応答が含まれる",
+    "バッチごとに止めるには、作成リクエストの traceparent ヘッダーで sampled フラグをオフにする"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude Docs（リリースノート）",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "u-2026-12-08-quickbooks-plugin",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Intuit QuickBooks プラグインが登場",
+   "desc": "取引の分類、勘定の照合、請求書の管理を QuickBooks 上で行うプラグインが公開されました。",
+   "points": [
+    "旧 QuickBooks コネクタは2027年1月に使えなくなるため、新プラグインへの切り替えが必要"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "u-2026-12-08-cyber-safeguards",
+   "cat": "update",
+   "prod": "claude",
+   "title": "利用ポリシーとサイバー保護を更新（暗号解読への対策）",
+   "desc": "広く使われている暗号を破る新たな手法に対応するため、サイバー保護を拡充し利用ポリシーを更新しました。",
+   "points": [
+    "Claude Code 2.1.345 では、暗号解読と判定されたメッセージに対してモデルを自動で切り替える"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-11",
+   "date": "2026-12-08"
   }
  ]
 }
