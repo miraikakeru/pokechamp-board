@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T03:40:00+09:00",
+ "updatedAt": "2026-12-12T03:20:00+09:00",
  "home": "小平駅・一橋学園駅（各徒歩15分）",
  "items": [
   {
@@ -425,40 +425,6 @@
    "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/81/l2/623181.jpg"
   },
   {
-   "id": "2026-11-koishikawa-korakuen-momiji",
-   "cat": "fest",
-   "title": "小石川後楽園「深山紅葉を楽しむ」",
-   "desc": "都立庭園の紅葉にあわせ、茶会・能楽・雅楽公演や庭園ガイドが開かれる。11/22の茶会、11/28の能楽、12/5の雅楽などの催しあり。",
-   "start": "2026-11-21",
-   "end": "2026-12-06",
-   "time": "9:00〜17:00（最終入園16:30）",
-   "venue": "小石川後楽園",
-   "area": "文京区",
-   "price": "一般300円／65歳以上150円（小学生以下無料）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 55,
-     "note": "西武新宿線で高田馬場、東西線で飯田橋、徒歩"
-    },
-    "hitotsubashi": {
-     "min": "55",
-     "note": "西武国分寺線・中央線で中野経由、東西線で飯田橋、徒歩"
-    }
-   },
-   "car": {
-    "min": 55
-   },
-   "tags": [
-    "紅葉",
-    "庭園",
-    "能楽",
-    "雅楽"
-   ],
-   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026101407",
-   "src": "東京都"
-  },
-  {
    "id": "2026-11-lumine-pokemon-xmas-shinjuku",
    "cat": "family",
    "title": "LUMINE Pokémon Christmas 2026（ルミネ新宿）",
@@ -491,72 +457,6 @@
     "min": 50,
     "parking": "なし"
    }
-  },
-  {
-   "id": "2026-11-mappa-expo",
-   "cat": "family",
-   "title": "MAPPA EXPO 15th Anniversary",
-   "desc": "アニメ制作会社MAPPAの15年の歩みをたどる展覧会。12月7日まで。",
-   "start": "2026-11-21",
-   "end": "2026-12-07",
-   "venue": "YURAKUCHO MUSEUM（有楽町）",
-   "area": "千代田区",
-   "free": false,
-   "tags": [
-    "アニメ",
-    "展覧会",
-    "有楽町"
-   ],
-   "url": "https://expo.mappa.co.jp/",
-   "src": "MAPPA EXPO公式",
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "中央線で東京駅、有楽町へ徒歩"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "中央線で東京駅、有楽町へ徒歩"
-    }
-   },
-   "car": {
-    "min": 70,
-    "parking": "なし"
-   }
-  },
-  {
-   "id": "2026-11-rikugien-night-momiji",
-   "cat": "fest",
-   "title": "六義園 夜間特別観賞（庭紅葉）",
-   "desc": "通常17時閉園の後、18時から夜間に特別開園する紅葉ライトアップ。",
-   "start": "2026-11-25",
-   "end": "2026-12-06",
-   "time": "18:00〜20:30（最終入園19:30）",
-   "venue": "六義園",
-   "area": "文京区",
-   "price": "前売1,000円／当日1,200円（小学生以下無料）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 55,
-     "note": "西武新宿線で高田馬場、山手線で駒込"
-    },
-    "hitotsubashi": {
-     "min": "55",
-     "note": "西武国分寺線・中央線で国分寺経由、山手線で駒込"
-    }
-   },
-   "car": {
-    "min": 60
-   },
-   "tags": [
-    "紅葉",
-    "ライトアップ",
-    "庭園",
-    "夜"
-   ],
-   "url": "https://www.tokyo-park.or.jp/park/rikugien/",
-   "src": "東京都公園協会"
   },
   {
    "id": "2026-11-teamlab-hamarikyu",
@@ -856,499 +756,6 @@
    "url": "https://tokyochristmas.net/shiba/",
    "src": "東京クリスマスマーケット公式",
    "img": "https://tokyochristmas.net/wp/wp-content/themes/tokyochristmas_rwd/common/images/ogp2023.png"
-  },
-  {
-   "id": "2026-12-kawagoe-citizen-xmas-charity",
-   "cat": "music",
-   "title": "川越市民クリスマスチャリティーコンサート",
-   "desc": "川越市民による実行委員会が開く、ウェスタ川越ヤオコー大ホールでのチャリティー形式のクリスマスコンサート。",
-   "start": "2026-12-04",
-   "time": "19:00開演",
-   "venue": "ウェスタ川越 ヤオコー大ホール",
-   "area": "川越市",
-   "price": "1,000円（小学生以下無料・全席自由）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 45,
-     "note": "西武新宿線で本川越、バスまたは徒歩（ウェスタ川越は川越駅方面からも徒歩圏）"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "西武新宿線で本川越方面へ、バスまたは徒歩"
-    }
-   },
-   "car": {
-    "min": 40
-   },
-   "tags": [
-    "クリスマス",
-    "チャリティー"
-   ],
-   "url": "https://www.westa-kawagoe.jp/event/detail.html?id=3900",
-   "src": "ウェスタ川越"
-  },
-  {
-   "id": "2026-12-belgian-beer-weekend-shinjuku",
-   "cat": "food",
-   "title": "ベルギービールウィークエンド2026新宿",
-   "desc": "ベルギービール73種類と冬限定ビールを、フリッツや肉料理と一緒に楽しめる屋外ビールイベント。",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": "土11:00〜21:00／日11:00〜20:00",
-   "venue": "新宿住友ビル 三角広場",
-   "area": "新宿区",
-   "price": "スターターセット3,990円／ちょい飲みセット2,840円",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "西武新宿線で西武新宿→徒歩"
-    },
-    "hitotsubashi": {
-     "min": 40,
-     "note": "国分寺→中央線で新宿"
-    }
-   },
-   "car": {
-    "min": 50,
-    "parking": "周辺有料駐車場"
-   },
-   "tags": [
-    "クラフトビール"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0313e623929/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/29/l2/623929.jpg"
-  },
-  {
-   "id": "2026-12-showa-sippo",
-   "cat": "family",
-   "title": "Sippo Festa 2026 Winter（しっぽフェスタ）",
-   "desc": "愛犬と一緒に遊び・学べるペットイベント。ドッグ競技の決勝やビンゴ、物販ブースなどがあります。",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "10:00〜16:00",
-   "venue": "国営昭和記念公園 みどりの文化ゾーン・夢ひろば",
-   "area": "立川市",
-   "price": "入場無料（一部有料プログラムあり、駐車場は別料金）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 30,
-     "note": "国分寺線→国分寺→中央線で西立川"
-    },
-    "hitotsubashi": {
-     "min": 20,
-     "note": "多摩湖線→国分寺→中央線で西立川"
-    }
-   },
-   "car": {
-    "min": 25,
-    "parking": "あり（有料）"
-   },
-   "tags": [
-    "ペット",
-    "屋外"
-   ],
-   "url": "https://www.showakinen-koen.jp/event/76869/",
-   "src": "国営昭和記念公園",
-   "img": "https://www.showakinen-koen.jp/wp-content/uploads/2026/11/IMG_7981-2.jpg"
-  },
-  {
-   "id": "2026-12-tokorozawa-disney-on-classic",
-   "cat": "music",
-   "title": "ディズニー・オン・クラシック まほうの夜の音楽会 2026",
-   "desc": "ディズニー作品の名曲をオーケストラとヴォーカリストで届ける恒例コンサート。",
-   "start": "2026-12-05",
-   "time": "17:30開演",
-   "venue": "所沢市民文化センター ミューズ アークホール",
-   "area": "所沢市",
-   "price": "S9,800円／A8,500円／B7,500円ほか",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 20,
-     "note": "西武新宿線→所沢→池袋線で航空公園"
-    },
-    "hitotsubashi": {
-     "min": 30,
-     "note": "多摩湖線等で所沢→航空公園"
-    }
-   },
-   "car": {
-    "min": 20
-   },
-   "tags": [
-    "ディズニー",
-    "ファミリー"
-   ],
-   "url": "https://www.muse-tokorozawa.or.jp/event/detail/20261205/",
-   "src": "所沢ミューズ公式"
-  },
-  {
-   "id": "2026-12-kawagoe-coffee-fes",
-   "cat": "food",
-   "title": "川越コーヒーフェスティバル2026",
-   "desc": "蓮馨寺の境内に全国のロースターやフードの店が集まる、第11回のコーヒーの祭典。初日夕方にはライブもある。",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "10:00〜16:30（12/5はイブニングライブあり）",
-   "venue": "蓮馨寺",
-   "area": "川越市",
-   "price": "入場料1,100円（混雑時は入場制限あり）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 45,
-     "note": "西武新宿線で本川越、徒歩約7分"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "一橋学園から小平で西武新宿線に乗り換え、本川越から徒歩"
-    }
-   },
-   "car": {
-    "min": 40,
-    "parking": "少ない（公共交通推奨）"
-   },
-   "tags": [
-    "コーヒー",
-    "音楽",
-    "川越"
-   ],
-   "url": "https://kawagoecoffee.com",
-   "src": "川越コーヒーフェスティバル公式",
-   "img": "https://storage.googleapis.com/production-os-assets/assets/1f0d2fe8-b926-48a9-9c35-a506d795a237"
-  },
-  {
-   "id": "2026-12-tachikawa-kotophil-xmas-family",
-   "cat": "music",
-   "title": "江東フィルハーモニー管弦楽団 クリスマス・ファミリーコンサート2026",
-   "desc": "ビゼーやチャイコフスキーの名曲、ヘンデル《メサイア》などを聴かせる、全席無料のクリスマス向けファミリーコンサート。未就学児も入場できる。",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "14:00開演",
-   "venue": "たましんRISURUホール（立川市市民会館）大ホール",
-   "area": "立川市",
-   "price": "全席無料（teketでの事前手続きあり）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 30,
-     "note": "西武線・JR中央線で立川"
-    },
-    "hitotsubashi": {
-     "min": 20,
-     "note": "多摩湖線→国分寺→中央線で立川"
-    }
-   },
-   "car": {
-    "min": 25
-   },
-   "tags": [
-    "クリスマス",
-    "オーケストラ",
-    "無料"
-   ],
-   "url": "https://www.concertsquare.jp/blog/2026/202610072460133.html",
-   "src": "コンサートスクウェア"
-  },
-  {
-   "id": "2026-12-imokoi-festa-kawagoe",
-   "cat": "food",
-   "title": "いも恋フェスタ2026",
-   "desc": "川越の和菓子店「右門」が年に一度開く感謝祭。出来立て和菓子やつきたて餅、芋おこわの実演販売、和菓子教室などが並ぶ。",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00〜15:00（雨天決行）",
-   "venue": "菓匠右門 本店・工場",
-   "area": "川越市",
-   "price": "入場無料（飲食・体験は有料）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 60,
-     "note": "西武新宿線で本川越＋バス/徒歩"
-    },
-    "hitotsubashi": {
-     "min": 65,
-     "note": "同左"
-    }
-   },
-   "car": {
-    "min": 40
-   },
-   "tags": [
-    "和菓子",
-    "餅"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0311e626178/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/78/l2/626178.jpg"
-  },
-  {
-   "id": "2026-12-hanno-hidaka-pan-festa",
-   "cat": "food",
-   "title": "はんのう・ひだかパンフェスタ2026",
-   "desc": "埼玉県内外の人気ベーカリーが巾着田に集まるパンの祭典。同時開催の「日高あおぞら市」でグルメや買い物も楽しめる。",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "10:00〜15:00",
-   "venue": "巾着田曼珠沙華公園",
-   "area": "日高市",
-   "price": "入場無料（飲食は実費）",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "所沢乗換→西武秩父線高麗駅から徒歩（目安）"
-    },
-    "hitotsubashi": {
-     "min": 85,
-     "note": "同左"
-    }
-   },
-   "car": {
-    "min": 55
-   },
-   "tags": [
-    "パン",
-    "マルシェ"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0311e626264/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/64/l2/626264.jpg"
-  },
-  {
-   "id": "2026-12-kawagoe-daiku",
-   "cat": "music",
-   "title": "小江戸川越第九の会演奏会",
-   "desc": "公募の市民が集うベートーヴェン「第九」の演奏会。グラズノフ「ショピニアーナ」も演奏される。",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "開場12:30/開演13:30",
-   "venue": "ウェスタ川越 ヤオコー大ホール",
-   "area": "川越市",
-   "price": "S席2,500円/A席2,000円/B席1,500円（全席指定）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 45,
-     "note": "西武新宿線で本川越、徒歩約15分"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "小平で乗換→本川越→徒歩"
-    }
-   },
-   "car": {
-    "min": 40,
-    "parking": "あり"
-   },
-   "tags": [
-    "第九",
-    "コンサート",
-    "屋内"
-   ],
-   "url": "https://www.westa-kawagoe.jp/event/detail.html?id=3847",
-   "src": "ウェスタ川越"
-  },
-  {
-   "id": "2026-12-tokorozawa-celtic-christmas",
-   "cat": "music",
-   "title": "ケルティック・クリスマス2026 in 所沢",
-   "desc": "アイリッシュ音楽の名手が集う冬の恒例ケルト音楽公演。",
-   "start": "2026-12-06",
-   "time": "15:30開演",
-   "venue": "所沢市民文化センター ミューズ アークホール",
-   "area": "所沢市",
-   "price": "S6,300円／A5,500円",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 20,
-     "note": "西武新宿線→所沢→池袋線で航空公園"
-    },
-    "hitotsubashi": {
-     "min": 30,
-     "note": "多摩湖線等で所沢→航空公園"
-    }
-   },
-   "car": {
-    "min": 20
-   },
-   "tags": [
-    "ケルト",
-    "クリスマス"
-   ],
-   "url": "https://www.muse-tokorozawa.or.jp/event/detail/20261206/",
-   "src": "所沢ミューズ公式"
-  },
-  {
-   "id": "2026-12-kichijoji-parco-mottainai",
-   "cat": "family",
-   "title": "吉祥寺パルコ MOTTAINAIフリーマーケット（12月）",
-   "desc": "吉祥寺パルコ屋上で開かれる約100店のフリマ。洋服、雑貨、古本、子ども服などが並ぶ。雨天中止の場合あり。",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "9:30〜14:00",
-   "venue": "吉祥寺パルコ 屋上",
-   "area": "武蔵野市",
-   "price": "入場無料",
-   "free": true,
-   "tags": [
-    "フリーマーケット",
-    "古着",
-    "子ども服",
-    "雑貨"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0313e608810/",
-   "src": "ウォーカープラス",
-   "train": {
-    "kodaira": {
-     "min": 30,
-     "note": "西武新宿線・中央線で国分寺、中央線で吉祥寺"
-    },
-    "hitotsubashi": {
-     "min": 20,
-     "note": "西武国分寺線で国分寺、中央線で吉祥寺"
-    }
-   },
-   "car": {
-    "min": 30,
-    "parking": "なし"
-   }
-  },
-  {
-   "id": "2026-12-seibu-akaden-night",
-   "cat": "family",
-   "title": "西武多摩川線101系【赤電】夜間撮影会",
-   "desc": "終電後の武蔵境駅で、ヘッドマーク付きの赤電を撮影し車両の入換も見学できる。是政駅から臨時列車で移動。18歳以上対象、先着40名、申込は11/30まで（西武線アプリ）。",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "0:20〜4:30（12/5終電後）",
-   "venue": "西武鉄道 多摩川線 武蔵境駅（受付は是政駅）",
-   "area": "武蔵野市",
-   "price": "20,000円（税込）",
-   "free": false,
-   "tags": [
-    "鉄道",
-    "撮影会",
-    "西武",
-    "大人向け"
-   ],
-   "url": "https://www.seiburailway.jp/newsroom/news/",
-   "src": "西武鉄道",
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "終電後開催。受付の是政駅へは国分寺経由西武多摩川線などで（目安）"
-    },
-    "hitotsubashi": {
-     "min": 35,
-     "note": "国分寺経由で武蔵境・是政方面（目安）"
-    }
-   },
-   "car": {
-    "min": 25
-   }
-  },
-  {
-   "id": "2026-12-koganei-hajimete-piano-xmas",
-   "cat": "music",
-   "title": "0歳からの うたとピアノ、リトミックで贈るクリスマスコンサート",
-   "desc": "うた・ピアノ・リトミックで楽しむ、0歳から参加できる親子向けのクリスマスコンサート。昨年は満席になった人気公演で早めの予約が推奨。",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "10:30開演（10:10開場）",
-   "venue": "小金井宮地楽器ホール 小ホール",
-   "area": "小金井市",
-   "price": "子ども2,000円／親子1組2,000円／大人のみ1,500円（要予約）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 25,
-     "note": "国分寺→中央線で武蔵小金井＋徒歩3分"
-    },
-    "hitotsubashi": {
-     "min": 15,
-     "note": "多摩湖線→国分寺→中央線で武蔵小金井"
-    }
-   },
-   "car": {
-    "min": 20
-   },
-   "tags": [
-    "クリスマス",
-    "親子",
-    "ピアノ"
-   ],
-   "url": "https://www.hajimetepiano.org/",
-   "src": "主催者サイト"
-  },
-  {
-   "id": "2026-12-daikanyama-enjoy-craft-nenmatsu",
-   "cat": "food",
-   "title": "ENJOY! CRAFT 年末大感謝祭 2026（ブルワーズナイト）",
-   "desc": "スプリングバレーブルワリー東京で、醸造家やスタッフと交流しながら13種のビールを飲み放題で楽しむ一夜。アメリカンダイナー風ビュッフェとTボーンステーキつき。",
-   "start": "2026-12-08",
-   "time": "18:30開場、19:00〜21:30",
-   "venue": "SPRING VALLEY BREWERY TOKYO 2階",
-   "area": "渋谷区",
-   "price": "6,500円（税込、定員55名）",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 50,
-     "note": "西武新宿線・JR経由で渋谷、東急東横線で代官山駅"
-    },
-    "hitotsubashi": {
-     "min": 45,
-     "note": "JR中央線で新宿、山手線で渋谷、東急東横線で代官山駅"
-    }
-   },
-   "car": {
-    "min": 60
-   },
-   "tags": [
-    "クラフトビール",
-    "ステーキ",
-    "代官山"
-   ],
-   "url": "https://www.enjoytokyo.jp/event/2091258/",
-   "src": "レッツエンジョイ東京"
-  },
-  {
-   "id": "2026-12-koganei-konnyaku-jodoe",
-   "cat": "food",
-   "title": "成道会に蒟蒻料理を作る会",
-   "desc": "精進料理の寺・三光院で、成道会にちなんで蒟蒻料理を作って味わう会。料理は江戸の料理書『蒟蒻百珍』から選ばれる。",
-   "start": "2026-12-08",
-   "time": "16:00〜18:30",
-   "venue": "寺子屋三光院十月堂",
-   "area": "小金井市",
-   "train": {
-    "kodaira": {
-     "min": 30,
-     "note": "西武新宿線で花小金井、バス・徒歩で小金井市内の三光院へ"
-    },
-    "hitotsubashi": {
-     "min": 25,
-     "note": "一橋学園からバス・徒歩で小金井方面"
-    }
-   },
-   "car": {
-    "min": 20
-   },
-   "tags": [
-    "精進料理",
-    "体験",
-    "蒟蒻"
-   ],
-   "url": "https://www.walkerplus.com/event/ar0313e622385/",
-   "src": "ウォーカープラス",
-   "img": "https://ms-cache.walkerplus.com/walkertouch/wtd/event/85/l2/622385.jpg"
   },
   {
    "id": "2026-12-toshima-dr-stone-ten",
@@ -3924,48 +3331,78 @@
    ],
    "url": "https://farmersmarkets.jp/",
    "src": "Farmers Market＠UNU公式"
+  },
+  {
+   "id": "2027-01-haijima-daishi-daruma",
+   "cat": "fest",
+   "title": "拝島大師 初縁日だるま市",
+   "desc": "全国でも早い時期に開かれるだるま市。新年の縁起物のだるまを買い、初詣とあわせて楽しめます。",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "time": "日中",
+   "venue": "拝島大師",
+   "area": "昭島市",
+   "price": "入場無料",
+   "free": true,
+   "train": {
+    "kodaira": {
+     "min": 30,
+     "note": "西武拝島線で拝島→臨時直通バス15分"
+    },
+    "hitotsubashi": {
+     "min": 40,
+     "note": "多摩湖線→萩山→拝島線で拝島→臨時バス"
+    }
+   },
+   "car": {
+    "min": 30
+   },
+   "tags": [
+    "だるま市",
+    "初詣"
+   ],
+   "url": "https://rurubu.jp/andmore/spot/20000923",
+   "src": "るるぶ&more"
+  },
+  {
+   "id": "2026-11-cocoon-city-xmas-market",
+   "cat": "fest",
+   "title": "COCOON CITY Christmas Market 2026",
+   "desc": "大型アーチやヒュッテが並ぶクリスマスマーケット。60種類以上のフードやドリンク、イルミネーションが楽しめます。",
+   "start": "2026-11-07",
+   "end": "2026-12-25",
+   "time": "12:00〜22:00（L.O.21:30）",
+   "venue": "コクーンシティ・コクーンひろば",
+   "area": "さいたま市",
+   "price": "入場料の記載なし（公式で要確認）",
+   "train": {
+    "kodaira": {
+     "min": 60,
+     "note": "西武新宿線で高田馬場→JR山手線・京浜東北線でさいたま新都心"
+    },
+    "hitotsubashi": {
+     "min": 55,
+     "note": "多摩湖線→国分寺→西国分寺→武蔵野線→京浜東北線でさいたま新都心"
+    }
+   },
+   "car": {
+    "min": 55
+   },
+   "tags": [
+    "クリスマスマーケット",
+    "イルミネーション"
+   ],
+   "url": "https://christmasmarket.jp/202611-cocooncity/",
+   "src": "公式サイト",
+   "img": "https://christmasmarket.jp/202611-cocooncity/img/kv.jpg?v=20261007"
   }
  ],
  "lastRun": {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "added": [
-   "2026-11-hibiya-magic-time-illumi",
-   "2026-12-belgian-beer-weekend-shinjuku",
-   "2026-12-cocktail-tasting-kokubunji",
-   "2026-12-fuchu-junior-wind-40th",
-   "2026-12-fuchu-promenade-255",
-   "2026-12-hanno-hidaka-pan-festa",
-   "2026-12-imokoi-festa-kawagoe",
-   "2026-12-kanda-curry-stamp-rally",
-   "2026-12-kawasaki-daishi-omisoka",
-   "2026-12-koenji-picnic-marche-8",
-   "2026-12-koganei-hajimete-piano-xmas",
-   "2026-12-natukuraichi-tokorozawa",
-   "2026-12-odaiba-new-years-eve",
-   "2026-12-shirayama-jinja-hatsumode",
-   "2026-12-showa-komorebi-shogatsukazari",
-   "2026-12-stayful-christmas-market-musashino",
-   "2026-12-sunshine-aquarium-winter",
-   "2026-12-tachikawa-kotophil-xmas-family",
-   "2026-12-tama-zoo-eto-exhibit",
-   "2026-12-tokyodome-chokaguya",
-   "2026-12-tokyodome-ultra-heroes-expo",
-   "2026-12-wako-koujien-marche",
-   "2026-12-yokohama-night-flowers",
-   "2027-01-fuchu-youth-wind-newyear",
-   "2027-01-furusato-gourmet-terrace-okachimachi",
-   "2027-01-fuyumatsuri-jizake-yoyogi",
-   "2027-01-inokashira-shinnen",
-   "2027-01-kodaira-dollsfrontline-concert",
-   "2027-01-kodaira-first-orchestra-newyear",
-   "2027-01-ome-daruma-ichi",
-   "2027-01-takahata-hatsufudo",
-   "2027-01-tama-zoo-eto-lecture",
-   "2027-01-tokyotower-hatsuhinokai",
-   "2027-02-fuchu-mebae-60",
-   "2027-02-fuchu-takashima-12violins",
-   "2027-02-fuchu-takekawa-valentine"
+   "2027-01-haijima-daishi-daruma",
+   "2026-11-cocoon-city-xmas-market"
   ],
-  "summary": "終了済み9件と遠方・長期の27件を削除し、新規36件（府中・立川・小平の公演、初詣・だるま市・カウントダウンなど年末年始行事、動物園やドームシティの家族向け、各地のマルシェ・日本酒フェス）を追加しました。"
+  "summary": "終了済みイベント18件を削除し、拝島大師だるま市とコクーンシティのクリスマスマーケットの2件を追加しました。"
  }
 }
