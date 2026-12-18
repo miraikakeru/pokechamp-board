@@ -1,58 +1,56 @@
 {
- "updatedAt": "2026-12-11T01:05:00+09:00",
+ "updatedAt": "2026-12-19T01:05:00+09:00",
  "lastRun": {
-  "date": "2026-12-11",
+  "date": "2026-12-19",
   "added": [
-   "o-2026-12-10-images-merch",
-   "o-2026-12-09-health-labs",
-   "o-2026-12-09-mazda-astra",
-   "o-2026-12-08-email-dot",
-   "o-2026-12-08-real-estate-plugin",
-   "o-2026-12-04-composer-predictions",
-   "o-2026-12-03-edit-plugins",
-   "o-2026-12-02-1password",
-   "o-2026-11-24-healthcare-models",
-   "o-2026-12-08-nano-banana-3",
-   "o-2026-12-10-gemini-transcribe-1",
-   "o-2026-12-10-gemini-connected-apps-70",
-   "o-2026-12-09-gemini-notebook-gemini-4",
-   "o-2026-12-10-search-live-visual",
-   "o-2026-12-09-ai-ultra-coding-agents",
-   "o-2026-12-08-lyria-realtime-exp-shutdown",
-   "o-2026-12-11-gemini-4-cache-write-pricing",
-   "m-gemini-nano-banana-3",
-   "m-gemini-transcribe-1",
-   "m-gemini-transcribe-live-1",
-   "o-2026-12-09-flux-3-1-video",
-   "m-flux-3-1-video",
-   "o-2026-12-10-bfl-mimic",
-   "o-2026-11-13-suno-bridge",
-   "o-2026-12-02-suno-holiday-remix",
-   "o-2026-12-07-suno-human-artistry",
-   "o-2026-10-20-eleven-realtime",
-   "m-eleven-realtime-v1",
-   "o-2026-12-07-muse-eu",
-   "o-2026-12-10-muse-small-business-au",
-   "m-qwen4-35b-a3b",
-   "u-code-2-1-345",
-   "u-2026-12-10-duet-ga",
-   "u-2026-12-08-claude-tag-slack-ga",
-   "u-2026-12-09-explore-beta",
-   "u-2026-12-09-async-tools",
-   "u-2026-12-09-managed-agents-tool-policy",
-   "u-2026-12-09-admin-apis",
-   "u-2026-12-10-batch-tracing",
-   "u-2026-12-08-quickbooks-plugin",
-   "u-2026-12-08-cyber-safeguards"
+   "u-code-2-1-352",
+   "u-2026-12-17-sheets-whiteboards-motion-ga",
+   "u-2026-12-17-dictate-quick-write",
+   "u-2026-12-16-google-accounts-plugin-signin",
+   "u-2026-12-16-m365-updates",
+   "u-2026-12-15-code-voice-max-profiles",
+   "u-2026-12-16-api-otel-rust-sdk",
+   "u-2026-12-14-plugins-api-ga",
+   "u-2026-12-15-terraform-sandbox-notice",
+   "u-2026-12-17-efs-zdr",
+   "m-gpt-6-3-astra",
+   "m-gpt-live-1-2",
+   "o-2026-12-11-gpt-6-3-astra",
+   "o-2026-12-11-voice-retired",
+   "o-2026-12-14-chat-work-merge",
+   "o-2026-12-14-skydive",
+   "o-2026-12-15-api-finetune-end",
+   "o-2026-12-14-agents-outcome",
+   "o-2026-12-17-iphone-dot-watch",
+   "o-2026-12-15-email-dot-plus",
+   "o-2026-12-15-kling-4-5-preview",
+   "m-kling-4-5-preview",
+   "o-2026-12-16-runway-ace-music-1",
+   "o-2026-12-15-runway-3d-sfx-swap",
+   "o-2026-12-16-muse-image-2-video-2",
+   "m-muse-image-2",
+   "m-muse-video-2",
+   "o-2026-12-15-muse-india",
+   "o-2026-12-18-gemini-helium",
+   "o-2026-12-16-gemini-live-1-duplex-1",
+   "o-2026-12-16-gemini-titanium",
+   "o-2026-12-15-gemini-decision-2",
+   "o-2026-12-15-lyria-4",
+   "o-2026-12-16-immersive-audio-overviews",
+   "o-2026-12-15-flow-agent-preview",
+   "o-2026-12-17-embeddinggemma-biomed",
+   "m-gemini-helium",
+   "m-gemini-live-1",
+   "m-gemini-live-duplex-1",
+   "m-gemini-decision-2",
+   "m-lyria-4",
+   "m-gemini-titanium",
+   "m-embeddinggemma-biomed"
   ],
   "changed": [
-   "g-claude-duet",
-   "g-claude-apps",
-   "g-claude-team-enterprise",
-   "m-gemini-4-argon",
-   "o-2026-11-11-elevenlabs-summit"
+   "g-claude-pro-max-ultra"
   ],
-  "summary": "Nano Banana 3・Gemini Transcribe 1・FLUX 3.1 Video・Muse EU提供・Claude Duet一般提供・Claude Tag正式提供・非同期ツールなどを追加。"
+  "summary": "GPT-6.3 Astra・Gemini Helium/Live/Titanium・Muse Image 2/Video 2・Kling 4.5 Preview・Claude Sheets/Whiteboards正式提供などを追加。Gemini 4 Argonを提供終了で削除。"
  },
  "items": [
   {
@@ -1115,7 +1113,8 @@
     "アカウントの確認は支払い履歴などをもとに自動で行われ、設定 > 使用量に「Current session」バーがなければ確認済み",
     "Fable モデル：Pro は使用量クレジットで従量課金、Max・Ultra は週の上限の50%まで追加料金なしで使える",
     "Max は毎月100ドル、Ultra は毎月200ドル分の Claude API クレジット付き（Claude アプリや Claude Code では使えない）",
-    "API クレジットは claude.ai の請求設定から Claude Console の組織を1つ連携して受け取り、翌月への繰り越しはない"
+    "API クレジットは claude.ai の請求設定から Claude Console の組織を1つ連携して受け取り、翌月への繰り越しはない",
+    "プロフィールとユーザー名（ベータ）は Max でも利用可（2026-12-15〜）"
    ],
    "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan",
    "src": "Anthropic ヘルプセンター",
@@ -3804,33 +3803,6 @@
    "price": "入力 $4／出力 $20（100万トークンあたり、思考トークン込み。キャッシュ入力 $0.20）",
    "status": "提供中",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "m-gemini-4-argon",
-   "cat": "model",
-   "maker": "Google",
-   "brand": "Gemini",
-   "title": "Gemini 4 Argon",
-   "date": "2026-09-30",
-   "desc": "Carbon より1回あたりのトークン消費が少ない、効率のよい最先端の推論モデルです。",
-   "points": [
-    "入出力あわせて100万トークン",
-    "出力は最大100万トークン",
-    "ソフトウェア開発や法務・金融などの知的作業に強い",
-    "2026-12-15 以降は AI Studio で選べなくなり、API は Gemini 4 Carbon に自動転送（Carbon の料金）"
-   ],
-   "kind": [
-    "テキスト",
-    "推論",
-    "画像入力",
-    "コード"
-   ],
-   "avail": "Gemini アプリ（Pro以上）・検索の AI モード・Antigravity・API",
-   "price": "入力 $4／出力 $20（100万トークンあたり、思考トークン込み。キャッシュ入力 $0.20）",
-   "status": "提供終了予定 2026-12-15",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
    "src": "Google 公式ブログ",
    "addedAt": "2026-11-14"
   },
@@ -8290,6 +8262,817 @@
    "src": "Claude 変更履歴",
    "addedAt": "2026-12-11",
    "date": "2026-12-08"
+  },
+  {
+   "id": "u-code-2-1-352",
+   "cat": "update",
+   "prod": "code",
+   "title": "Claude Code 2.1.346〜2.1.352 のまとめ",
+   "desc": "/code-review の評価ツールやスタックレビュー、MCP ツール引数単位の権限ルールなどが加わりました。",
+   "points": [
+    "2.1.347：/eval-builder（ベータ）で過去のプルリクを使って /code-review を検証。auto mode が止めた操作を許可する確認も追加",
+    "2.1.348：UserPromptSubmit フック入力に attachments を追加。Windows でも home の rm を拒否",
+    "2.1.349：MCP サーバーイベントの購読（ベータ）。/design-login など3コマンドを削除",
+    "2.1.352：/code-review --stack でスタックしたブランチを確認。MCP ツールの引数単位で deny／ask ルールを設定可"
+   ],
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "src": "Claude Code 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12"
+  },
+  {
+   "id": "u-2026-12-17-sheets-whiteboards-motion-ga",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Sheets・Whiteboards・Motion が正式提供に",
+   "desc": "アーティファクトの表計算とホワイトボード、アニメーション機能がベータを終了しました。",
+   "points": [
+    "Sheets：予算表や財務モデルなど、編集可能な表をチームと Claude で一緒に編集",
+    "Whiteboards：チームが Claude とブレストできる共有ボード",
+    "Motion：グラフ・文字・図形・画像を動かせる（Team・Enterprise）",
+    "Claude Data の認定クエリとライブ共有も正式提供に"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "u-2026-12-17-dictate-quick-write",
+   "cat": "update",
+   "prod": "claude",
+   "title": "クイックライトで他のアプリにも音声入力（ベータ）",
+   "desc": "デスクトップ版 Claude で、他のアプリのカーソル位置に音声入力した文字を入力できます。",
+   "points": [
+    "macOS・Windows・Linux（X11）に対応",
+    "Claude アプリ（デスクトップ）のベータ機能"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "u-2026-12-16-google-accounts-plugin-signin",
+   "cat": "update",
+   "prod": "claude",
+   "title": "複数の Google アカウント連携と、Claude アカウントでのプラグインサインイン（ベータ）",
+   "desc": "Gmail・カレンダー・ドライブを複数アカウント分つなげられるようになりました。",
+   "points": [
+    "Multiple Google accounts：個人アカウントで Gmail・Google カレンダー・Google ドライブを複数接続",
+    "対応プラグインへ Claude アカウントでサインアップ・サインイン可能（ベータ）",
+    "MCP トンネルが Enterprise で正式提供（社内ネットワーク内の MCP サーバーに接続）"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "u-2026-12-16-m365-updates",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude for Microsoft 365：PowerPoint 並列作成・Word の変更履歴一覧",
+   "desc": "PowerPoint ではスライドを並列で作り、Word では相手の修正を一か所で確認できます。",
+   "points": [
+    "PowerPoint：複数スライドを同時に作成し、デッキが早く仕上がる",
+    "Word：相手のマークアップへの編集を変更履歴として表示し、個別に承諾・却下",
+    "管理者向けセキュリティセンターが Excel・Word・PowerPoint・Outlook 版 Claude にも対応"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "u-2026-12-15-code-voice-max-profiles",
+   "cat": "update",
+   "prod": "code",
+   "title": "Claude Code で音声会話（ベータ）、Max でもプロフィール",
+   "desc": "Web・デスクトップの Claude Code で音声会話ができます。Max プランでもプロフィールとユーザー名を設定可能に。",
+   "points": [
+    "Claude Code の音声会話（ベータ）：Pro・Max・Ultra・Team が対象",
+    "プロフィール・ユーザー名（ベータ）：これまで Ultra 限定だったものが Max でも利用可",
+    "/buddy が復活：Claude Code・デスクトップで1月3日まで（Pro・Max・Ultra）"
+   ],
+   "url": "https://claude.com/changelog",
+   "src": "Claude 変更履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "u-2026-12-16-api-otel-rust-sdk",
+   "cat": "update",
+   "prod": "api",
+   "title": "OpenTelemetry が正式提供に、Rust SDK（公開ベータ）",
+   "desc": "テレメトリ出力のベータヘッダーが不要になり、Rust 向け SDK も公開ベータになりました。",
+   "points": [
+    "OpenTelemetry エクスポート：telemetry-destinations-2026-08-11 ベータヘッダー不要に",
+    "Rust SDK：cargo add anthropic。型付きリクエスト、ストリーミング、構造化出力に対応（1.0 前なので破壊的変更あり）",
+    "トレースが advisor ツール呼び出しと Managed Agents の圧縮にも対応",
+    "Sign in with Claude（ベータ）：自社アプリ・サイトから Claude アカウントでサインイン"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude API リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "u-2026-12-14-plugins-api-ga",
+   "cat": "update",
+   "prod": "api",
+   "title": "Plugins API が正式提供に（content_scan.reason の値が変更）",
+   "desc": "Plugins API はベータヘッダー ce-plugins-2026-09-01 が不要になりました。",
+   "points": [
+    "ヘッダーなしの場合は有効な anthropic-version ヘッダーが必要",
+    "破壊的変更：content_scan.reason の値がハイフンからアンダースコアに（例：credential_exposure）",
+    "SDK と ant CLI のヘッダー送信版はハイフン表記のまま。比較コードを確認"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude API リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "u-2026-12-15-terraform-sandbox-notice",
+   "cat": "update",
+   "prod": "api",
+   "title": "Terraform プロバイダの破壊的変更と、Managed Agents サンドボックスの制限強化",
+   "desc": "アップグレード前に確認が必要な変更が2件あります。",
+   "points": [
+    "Terraform プロバイダ：一部の引数・属性がオブジェクトに変更。文字列で設定すると terraform plan が止まる",
+    "文字列との比較はエラーにならず、リソースの変更・削除・作成につながるおそれあり",
+    "network が limited の Managed Agents サンドボックスでは、他組織の API キーなどを使った呼び出しが段階的に拒否される"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude API リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "u-2026-12-17-efs-zdr",
+   "cat": "update",
+   "prod": "api",
+   "title": "Enterprise Frontier Safeguards：ゼロデータ保持を顧客に提供可能に（ベータ）",
+   "desc": "承認された企業は、対象顧客に EFS とゼロデータ保持を提供できます。",
+   "points": [
+    "Claude Platform と Enterprise が対象のベータ",
+    "Smart Reports MCP（ベータ）：Enterprise 管理者がチャットで組織の Claude 利用状況を質問できる"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude API リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "m-gpt-6-3-astra",
+   "cat": "model",
+   "maker": "OpenAI",
+   "brand": "GPT",
+   "title": "GPT-6.3 Astra",
+   "date": "2026-12-11",
+   "desc": "OpenAI の最上位モデルの更新版で、複雑なコーディング・視覚デザイン・調査向けです。音声と動画を直接理解できるようになりました。",
+   "points": [
+    "コンテキスト 1,050,000 トークン、最大出力 128,000 トークン",
+    "音声・画像入力に対応し、Responses API は音声を直接受け付ける",
+    "Codex と Responses API に、1つの依頼に長時間取り組む「Persistent」モード（API は最大24時間のベータ）",
+    "長文脈（入力27.2万トークン超）は入力 $16／出力 $60"
+   ],
+   "kind": [
+    "テキスト",
+    "推論",
+    "画像入力",
+    "音声",
+    "コード"
+   ],
+   "avail": "ChatGPT（Plus・Pro・Business・Edu・Enterprise）・Codex・API",
+   "status": "提供中",
+   "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+   "src": "OpenAI API ドキュメント",
+   "addedAt": "2026-12-18",
+   "price": "入力 $8／出力 $40（100万トークンあたり）"
+  },
+  {
+   "id": "m-gpt-live-1-2",
+   "cat": "model",
+   "maker": "OpenAI",
+   "brand": "GPT-Live",
+   "title": "GPT-Live-1.2",
+   "date": "2026-12-18",
+   "desc": "聞く・話す・見るを同時にこなす全二重の音声モデルの更新版で、ライブ映像入力に対応しました。",
+   "points": [
+    "通話中にカメラ映像や画面共有を見ながら応答できる",
+    "API 用の新しい標準の声が10種類増え、計40種類",
+    "応答の速さを調整する speech_eagerness パラメータを追加",
+    "Responses の委任で通話音声を渡せるオプションも追加"
+   ],
+   "kind": [
+    "音声",
+    "画像入力"
+   ],
+   "avail": "API・ChatGPT・Codex・dots",
+   "status": "提供中",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "src": "OpenAI ニュース／API 更新履歴",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-11-gpt-6-3-astra",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "GPT",
+   "title": "GPT-6.3 Astra を ChatGPT・Codex・API に公開",
+   "desc": "GPT-6.3 Astra の提供が始まりました。コーディング・視覚デザイン・分析が強化され、音声や動画のファイルも分析できます。",
+   "points": [
+    "ChatGPT での利用上限は GPT-6.2 Astra の3倍（Plus・Pro・Business）",
+    "アップロードした動画・音声の分析に対応（プランやクライアントで差がある）",
+    "API は標準・高速モードが25%速くなったと OpenAI は説明",
+    "段階的に提供され、対象アカウントから順次"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "src": "OpenAI／ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "o-2026-12-11-voice-retired",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT の Advanced Voice と Standard Voice が終了",
+   "desc": "ChatGPT の音声は GPT-Live が標準になりました。ライブ映像と画面共有は、この時点では Advanced Voice のままでした。",
+   "points": [
+    "Advanced・Standard Voice を終了し、音声は GPT-Live が既定",
+    "ライブ映像と画面共有は 12/18 に GPT-Live-1.2 へ移行"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "o-2026-12-14-chat-work-merge",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT の Chat と Work のタブを統合",
+   "desc": "別々だった Chat と Work のタブをなくし、1つの会話で簡単な作業も複雑な作業も扱えるようにしました。",
+   "points": [
+    "タブの区別がなくなり、1つの場所に集約",
+    "簡単な作業も複雑な作業も同じ会話で扱える"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "o-2026-12-14-skydive",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "Mac の ChatGPT に「Skydive」、音声や文字でPC操作",
+   "desc": "ChatGPT デスクトップ版（macOS）の新機能で、画面を見ながらクリックや入力を代行します。OpenAI は従来のPC操作機能より10倍以上速いとしています。",
+   "points": [
+    "Pro は EEA・スイス・英国を除く地域、Business Premium は全世界が対象",
+    "Windows 版は予定のみで未提供",
+    "週あたりの上限は Pro 100 が5時間、Pro 200 が10時間、Pro 500 の標準速度が25時間",
+    "いつでも止められ、許可のもとで操作する"
+   ],
+   "url": "https://openai.com/index/meet-skydive/",
+   "src": "OpenAI／ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "o-2026-12-15-api-finetune-end",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "API",
+   "title": "API のセルフサービス ファインチューニングが終了",
+   "desc": "ファインチューニングのジョブを新規に作成できなくなり、ジョブ履歴も取得できません。",
+   "points": [
+    "作成済みのファインチューニング済みモデルは、元のモデルが終了するまで推論に使える",
+    "新規ジョブの作成は不可"
+   ],
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "src": "OpenAI API 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-14-agents-outcome",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "API",
+   "title": "Agents API に成果の自動評価（パブリックベータ）",
+   "desc": "別の評価役が、基準に照らしてエージェントの仕事を確認します。必要なら修正を繰り返させることもできます。",
+   "points": [
+    "評価基準は開発者が指定",
+    "修正ループは任意"
+   ],
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "src": "OpenAI API 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "o-2026-12-17-iphone-dot-watch",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "dot が Apple Watch に、iPhone の連絡先・リマインダー・ホーム・アラームも操作",
+   "desc": "ChatGPT の Apple Watch アプリで dot とやり取りできます。iPhone では連絡先・リマインダー・スマートホーム・アラームも ChatGPT に頼めます。",
+   "points": [
+    "Watch アプリは対象の Plus・Pro・Business ユーザー向け（メッセージ・返信・音声通話）",
+    "iPhone の各機能操作は Plus と Pro が対象"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "o-2026-12-15-email-dot-plus",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "Plus でも dot にメールアドレスを持たせられる",
+   "desc": "Plus ユーザーも dot 専用のメールアドレスを使え、メールで頼みごとを送ったり更新を受け取ったりできます。",
+   "points": [
+    "12/8 に Pro と Business 向けで始まった機能が Plus に拡大",
+    "メールで依頼や更新の受け取りができる"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "src": "ChatGPT リリースノート",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-15-kling-4-5-preview",
+   "cat": "other",
+   "maker": "Kuaishou",
+   "brand": "Kling",
+   "title": "Kling AI が「Kling 4.5 Preview」を公開、最長45秒の動画を一度に生成",
+   "desc": "最長45秒の動画を音付きで生成できる新モデルのプレビュー版です。まず480pの下書きで試し、気に入れば1080pで仕上げる使い方ができます。",
+   "points": [
+    "API は限定ベータで、企業ユーザー向けに先行提供",
+    "下書きは480p、仕上げは1080p。API の料金は480pが1秒0.4元、1080pが1秒1.5元（期間限定の割引あり）",
+    "テキストからも画像からも動画を作れる",
+    "Runway でも12月15日から有料プランで利用可能"
+   ],
+   "url": "https://klingai.com/dev/model-release/kling-4-5-preview",
+   "src": "Kling AI 開発者ページ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "m-kling-4-5-preview",
+   "cat": "model",
+   "maker": "Kuaishou",
+   "brand": "Kling",
+   "title": "Kling 4.5 Preview",
+   "date": "2026-12-15",
+   "desc": "最長45秒の動画を音付きで生成できる動画生成モデルのプレビュー版。480pの下書きから1080pの仕上げへ進める。",
+   "points": [
+    "最長45秒を一度に生成、プロンプトは最大16,000トークン（報道による）",
+    "対話音声は26言語（報道による）",
+    "API は企業ユーザー向けの限定ベータ"
+   ],
+   "kind": [
+    "動画生成",
+    "音声"
+   ],
+   "avail": "Kling の有料プラン、Runway の有料プラン、API（企業向け限定ベータ）",
+   "status": "プレビュー",
+   "url": "https://klingai.com/dev/model-release/kling-4-5-preview",
+   "src": "Kling AI 開発者ページ",
+   "addedAt": "2026-12-18",
+   "price": "API：480pが1秒0.4元、1080pが1秒1.5元（期間限定の割引あり）"
+  },
+  {
+   "id": "o-2026-12-16-runway-ace-music-1",
+   "cat": "other",
+   "maker": "Runway",
+   "brand": "Runway",
+   "title": "Runway が音楽生成「ACE Music 1.0」を追加、コード譜やMIDIも出力",
+   "desc": "さまざまなジャンルの曲を作れる音楽生成機能が、Runway の有料プランで使えるようになりました。",
+   "points": [
+    "mp3・wav・flac で書き出せる",
+    "「Transcribe Music」ボタンでコード譜、楽譜、MIDIを1クリックで作成",
+    "有料プラン向け"
+   ],
+   "url": "https://runway.com/changelog",
+   "src": "Runway 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "o-2026-12-15-runway-3d-sfx-swap",
+   "cat": "other",
+   "maker": "Runway",
+   "brand": "Runway",
+   "title": "Runway Agent が3Dモデル作成に対応、効果音強化とキャラ入れ替えも",
+   "desc": "12月15日の更新で、Runway Agent が写真・スケッチ・テキストから3Dモデルを作れるようになりました。",
+   "points": [
+    "3Dモデルは参照画像として再利用でき、ゲームや3Dプリントなどにダウンロード可能",
+    "Mirelo SFX 2.1：動画に効果音を付け、BGMを除去。「Enhance Audio」でセリフを保ったまま音を追加",
+    "Runway MCP にキャラ入れ替え（動画と参照画像を渡す）",
+    "いずれも有料プラン向け"
+   ],
+   "url": "https://runway.com/changelog",
+   "src": "Runway 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-16-muse-image-2-video-2",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Meta が「Muse Image 2」「Muse Video 2」を公開、30秒の音声付き動画を生成",
+   "desc": "Meta が画像生成「Muse Image 2」と動画生成「Muse Video 2」を発表した。Muse や Meta AI で使えるほか、Meta Model API と Muse Code にも入る。",
+   "points": [
+    "Muse Video 2 は音声付きで最長30秒の1本を生成。既存クリップの延長や、1回の依頼での複数シーン動画にも対応",
+    "画像・動画を参照にして人物や雰囲気をそろえられる。Muse Image 2 は動画のキーフレームを選んで、その時点を編集できる",
+    "Instagram では写真をスタイル付き動画（ストーリーズ向け）にでき、Edits には新しい動画エフェクトが入る。広告では Advantage+ creative と Ads Creative Studio に搭載予定",
+    "出力には見えない透かし「Content Seal」を付けてAI生成と表示。料金・地域・利用上限は記事に記載なし"
+   ],
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "src": "Meta Newsroom",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "m-muse-image-2",
+   "cat": "model",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse Image 2",
+   "date": "2026-12-16",
+   "desc": "人物・商品・ポスター・場所・イラストの生成と編集を、リアルさを高めて行う画像モデル。動画のキーフレームを指定して、その時点の編集もできる。",
+   "points": [
+    "Muse・Meta AI で生成と編集、WhatsApp・Messenger・Instagram のダイレクトでも Meta AI チャット内で利用可能",
+    "Meta Model API と Muse Code から開発者も利用可",
+    "出力に見えない透かし「Content Seal」を付与"
+   ],
+   "kind": [
+    "画像生成"
+   ],
+   "avail": "Muse・Meta AI・Meta Model API・Muse Code",
+   "status": "提供中",
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "src": "Meta Newsroom",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "m-muse-video-2",
+   "cat": "model",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse Video 2",
+   "date": "2026-12-16",
+   "desc": "音声同期つきで最長30秒の動画を生成する動画モデル。既存クリップの延長や、複数シーンの動画づくりにも対応する。",
+   "points": [
+    "延長時は動き・照明・音声を引き継ぐ。画像や動画を参照して人物やスタイルを一貫させられる",
+    "Muse・Meta AI で作成でき、完成動画は Meta 各アプリのチャットやフィードに共有可能",
+    "Meta Model API と Muse Code から開発者も利用可。Instagram・Edits・広告制作ツールにも順次展開"
+   ],
+   "kind": [
+    "動画生成",
+    "音声"
+   ],
+   "avail": "Muse・Meta AI・Meta Model API・Muse Code",
+   "status": "提供中",
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "src": "Meta Newsroom",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-15-muse-india",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse がインドで提供開始、WhatsApp からも利用可能",
+   "desc": "Meta の個人向けAIエージェント「Muse」が12月15日からインドで始まった。18歳以上が iOS と WhatsApp で使え、Android は近日対応予定。",
+   "points": [
+    "メール送信や旅行予約などを代行し、送信や購入の前には承認を求める。アプリを閉じても作業を続け、変化があれば通知する",
+    "Zomato・Swiggy・BookMyShow・MakeMyTrip・Urban Company など約20ブランドと連携して開始",
+    "Spaces もインドで利用可能に。WhatsApp 内でそのまま登録して会話でき、Muse が見られるのはそのチャットで共有した内容のみ",
+    "ほとんどの用途は無料で、より多く使う人向けに有料プランがある（金額は記載なし）"
+   ],
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "src": "Meta Newsroom",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-18-gemini-helium",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Helium が正式提供、Hydrogen の後継",
+   "desc": "gemini-helium が無料・有料の両方で正式提供（GA）になりました。gemini-4-hydrogen の後継です。",
+   "points": [
+    "コンテキストは100万トークン（1リクエストの既定は6.4万）、思考レベルは5段階（既定 high）",
+    "PDF はページ画像の抽出が既定に。動画は短いと静的処理、長いとエージェント処理に自動で切り替わる（\"auto\"）",
+    "有料は入力 $1.50／出力 $7.50（100万トークンあたり）"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴・料金ページ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-16-gemini-live-1-duplex-1",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Live 1 と Live Duplex 1 を公開",
+   "desc": "リアルタイム会話モデルが2つ登場しました。Live 1 は本番向けの対話モデル、Live Duplex 1 は見て・聞いて・話すを同時にできる全二重モデルです。",
+   "points": [
+    "Live 1 は70以上の言語・2,000以上の音声に対応。Tau-Bench 3.0 Voice は 88.0%（従来 79.2%）。API と Gemini アプリ（モバイル）で順次提供",
+    "Live Duplex 1 は話しながら映像や画面を見て、相づちや割り込みもできる。Full-Duplex-Bench v1.5 は平均 88.4%。主に英語向けで、API（WebRTC・WebSocket）で利用できる",
+    "音声には SynthID の透かしが入る。Live Interactions API が WebRTC・WebSocket のストリーミングに対応"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "src": "Google 公式ブログ・Gemini API 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "o-2026-12-16-gemini-titanium",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "サイバー防御向けモデル Gemini Titanium を限定提供",
+   "desc": "Google のサイバーセキュリティ向け最上位モデルです。審査を通った防御側パートナーだけが使えます。",
+   "points": [
+    "Fairwind Program の上位枠「Fairwind Beacon」で、重要インフラ事業者・同盟国政府・認定された研究機関などに提供",
+    "Google の発表では、Chrome チームで検証済みの脆弱性を競合の同クラスの5倍検出（未知の140件を含む）",
+    "価格は入力 $6／出力 $30（100万トークンあたり）。対象の拡大は検討中で、時期は未定"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "o-2026-12-15-gemini-decision-2",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "判定専用モデル Gemini Decision 2 を公開",
+   "desc": "文章を作らず、決めた質問ごとの確率を返す Decisions API のモデルがバージョンアップしました。",
+   "points": [
+    "Artificial Analysis Decision Index で同率首位の 79 点。API の応答は 120〜170ミリ秒で、Decision 1 より速い",
+    "価格は入力 $0.10／出力 $0（100万トークンあたり）。AI Studio に無料枠あり",
+    "Gemini for business（Google Cloud）ではパブリックプレビュー"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-15-lyria-4",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Lyria",
+   "title": "音楽生成 Lyria 4 が API で正式提供",
+   "desc": "48kHz ステレオの曲を作れる音楽モデル lyria-4 が有料枠で一般提供になりました。",
+   "points": [
+    "1リクエスト $0.10（編集ターンも同額）。出力は MP3 が既定、WAV も選べる",
+    "楽器音源を参照にできる。曲を繰り返し編集でき、SynthID と C2PA が自動で付く",
+    "Lyria RealTime（lyria-realtime-exp）は12月15日に終了し、転送はなし"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-16-immersive-audio-overviews",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini Notebook",
+   "title": "Gemini Notebook に没入型の音声解説（ベータ）",
+   "desc": "Audio Overviews に新形式「Immersive Audio Overviews」が加わりました。音楽や効果音、複数の話者を使えます。",
+   "points": [
+    "言語や話し方も選べる。ソースに合わせた形式を Notebook が提案する",
+    "従来の Deep Dive と Brief も引き続き利用可能",
+    "ウェブとモバイルで数週間かけて順次提供。対象は個人・Workspace・教育アカウントの18歳以上"
+   ],
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "o-2026-12-15-flow-agent-preview",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Flow",
+   "title": "Flow のクリエイティブエージェントが試験提供",
+   "desc": "企画から複数ショットの動画づくりまでを、1つのチャットで任せられるエージェントです。",
+   "points": [
+    "最長60秒の動画を計画・生成・採点・編集。ナレーションや Lyria の BGM、ロゴなどのモーショングラフィックスも作れる",
+    "16:9・9:16・1:1 で書き出せる",
+    "早期アクセスは Google AI Ultra の対象者（flow.google.com、18歳以上）。広い提供は2027年初めの予定"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-17-embeddinggemma-biomed",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemma",
+   "title": "医療向け埋め込みモデル EmbeddingGemma for Biomedicine",
+   "desc": "医用画像・臨床テキスト・単一細胞の遺伝子発現を同じ空間に写せる、オープンな軽量埋め込みモデルです。",
+   "points": [
+    "270M（テキストのみ）と440M（テキスト＋画像）。音声エンコーダー付きの740Mも。768次元",
+    "端末内やオフラインで動かせる。Hugging Face・Model Garden・Kaggle で入手可",
+    "利用条件は HAI-DEF Terms of Use"
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "m-gemini-helium",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Helium",
+   "date": "2026-12-18",
+   "desc": "Gemini 4 Hydrogen の後継にあたるモデルです。Gemini API で無料・有料の両方で使えます。",
+   "points": [
+    "100万トークンのコンテキスト（1リクエストの既定は6.4万）",
+    "思考レベルは5段階（既定 high）",
+    "PDF のページ画像抽出と動画の自動処理（\"auto\"）に対応"
+   ],
+   "kind": [
+    "テキスト",
+    "推論",
+    "画像入力"
+   ],
+   "avail": "Gemini API（無料枠あり）",
+   "status": "提供中",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴・料金ページ",
+   "addedAt": "2026-12-18",
+   "price": "入力 $1.50／出力 $7.50（100万トークンあたり）"
+  },
+  {
+   "id": "m-gemini-live-1",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Live 1",
+   "date": "2026-12-16",
+   "desc": "本番利用向けのリアルタイム音声・映像対話モデルです。",
+   "points": [
+    "70以上の言語、2,000以上のプリセット音声",
+    "Tau-Bench 3.0 Voice は 88.0%（従来 79.2%）",
+    "暗黙キャッシュに対応し、キャッシュ入力は95%引き"
+   ],
+   "kind": [
+    "音声",
+    "推論"
+   ],
+   "avail": "Gemini API・Google AI Studio（無料枠あり）・Gemini アプリ（モバイル、順次）",
+   "status": "提供中",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "src": "Google 公式ブログ・料金ページ",
+   "addedAt": "2026-12-18",
+   "price": "入力 $0.75／出力 $4.50（100万トークンあたり、テキスト）。音声・映像は別料金"
+  },
+  {
+   "id": "m-gemini-live-duplex-1",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Live Duplex 1",
+   "date": "2026-12-16",
+   "desc": "聞く・見る・話すを同時にこなす全二重の会話モデルです。話の途中で割り込んだり、相づちを打ったりできます。",
+   "points": [
+    "Full-Duplex-Bench v1.5 は平均 88.4%。主に英語向けで、2,000以上の音声",
+    "WebRTC・WebSocket のみ（v1beta）で、非同期ツール呼び出しと Google 検索のグラウンディングに対応",
+    "同時セッション数に段階別の上限がある"
+   ],
+   "kind": [
+    "音声",
+    "画像入力"
+   ],
+   "avail": "Gemini API（Live Interactions API）・Google AI Studio",
+   "status": "プレビュー",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "src": "Google 公式ブログ・料金ページ",
+   "addedAt": "2026-12-18",
+   "price": "セッション時間課金：音声 $0.09／分、音声＋映像 $0.105／分"
+  },
+  {
+   "id": "m-gemini-decision-2",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Decision 2",
+   "date": "2026-12-15",
+   "desc": "文章は生成せず、決めた質問ごとにはい/いいえの確率と確信度を返す判定専用モデルです。Decision 1 の後継です。",
+   "points": [
+    "API の応答は 120〜170ミリ秒。Artificial Analysis Decision Index で同率首位の 79 点",
+    "共通の入力は1リクエストにつき1回だけ課金",
+    "文章・画像・音声・動画・PDF を入力できる"
+   ],
+   "kind": [
+    "画像入力",
+    "音声",
+    "軽量"
+   ],
+   "avail": "Gemini API（Decisions API）・Gemini for business（プレビュー）",
+   "status": "提供中",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "price": "入力 $0.10／出力 $0（100万トークンあたり）"
+  },
+  {
+   "id": "m-lyria-4",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Lyria",
+   "title": "Lyria 4",
+   "date": "2026-12-15",
+   "desc": "48kHz ステレオの曲を作れる音楽生成モデルです。有料枠のみで提供されます。",
+   "points": [
+    "MP3 が既定、WAV も選べる。楽器音源を参照にできる",
+    "生成した曲を繰り返し編集できる",
+    "SynthID と C2PA が自動で付く"
+   ],
+   "kind": [
+    "音楽生成"
+   ],
+   "avail": "Gemini API（有料枠のみ）",
+   "status": "提供中",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2026-12-18",
+   "price": "1リクエストあたり $0.10（編集ターンを含む）"
+  },
+  {
+   "id": "m-gemini-titanium",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini Titanium",
+   "date": "2026-12-16",
+   "desc": "サイバー防御向けの最上位モデルです。審査を通った Fairwind Beacon のパートナーだけが使えます。",
+   "points": [
+    "SEC-bench Pro は 92.2%（pass@1）。Google 発表の値",
+    "Chrome チームでは、未知の140件を含む脆弱性を競合の同クラスの5倍検出",
+    "対象の拡大は未定"
+   ],
+   "kind": [
+    "テキスト",
+    "推論",
+    "コード"
+   ],
+   "avail": "Fairwind Beacon の承認済みパートナー",
+   "status": "プレビュー",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "price": "入力 $6／出力 $30（100万トークンあたり）"
+  },
+  {
+   "id": "m-embeddinggemma-biomed",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemma",
+   "title": "EmbeddingGemma for Biomedicine",
+   "date": "2026-12-17",
+   "desc": "医用画像・臨床テキスト・単一細胞の遺伝子発現を同じ768次元の空間に写す、オープンな埋め込みモデルです。",
+   "points": [
+    "270M（テキストのみ）・440M（テキスト＋画像）・740M（音声エンコーダー付き）。コンテキストは8,192トークン",
+    "端末内やオフラインで動かせる",
+    "Hugging Face・Model Garden・Kaggle で入手可。利用条件は HAI-DEF Terms of Use"
+   ],
+   "kind": [
+    "埋め込み",
+    "オープンウェイト",
+    "軽量",
+    "画像入力"
+   ],
+   "avail": "Hugging Face・Model Garden・Kaggle",
+   "status": "提供中",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2026-12-18",
+   "price": "無料（重み公開）"
   }
  ]
 }
