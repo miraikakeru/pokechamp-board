@@ -1,30 +1,19 @@
 {
- "updatedAt": "2026-12-11T09:00:00+09:00",
+ "updatedAt": "2026-12-19T04:20:00+09:00",
  "notes": {},
  "lastRun": {
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "added": [
-   "pk-center-nocturne-2026-12",
-   "pk-center-windwave-plush-2026-12",
-   "pk-bandai-pokemonkids-30th-vol4-2026-12",
-   "pk-merry-chocolate-2027",
-   "pk-juchheim-valentine-2027",
-   "mv-popup-midtown-hibiya-2026-12",
-   "mv-popup-sapporo-parco-2026-12",
-   "mv-zozo-avdd-special-collection-2026-12",
-   "mv-lotte-bikkuriman-avdd-2026-12",
-   "mv-skater-avdd-acrylic-cup-2026-12",
-   "mv-skater-avdd-lunch-pouch-2026-12",
-   "mv-happykuji-mjolnir-omikuji-tcc-2026-12",
-   "sr-nendoroid-cyrene-2027-08",
-   "sr-mydei-yurayura-2027-09",
-   "sr-alter-phainon-2028-08",
-   "zz-apex-evelyn-2026-12"
+   "pk-casetify-pixel-2026-12",
+   "mv-popup-shibuya-tsutaya-avdd-2026-12",
+   "sr-myethos-cyrene-gift-2027-01"
   ],
   "changed": [
-   "gs-cafe-yurakucho-2027-01"
+   "pk-juchheim-valentine-2027",
+   "gs-event-yukiguni-fantasia-2026-12",
+   "mv-happykuji-avdd-2026-12"
   ],
-  "summary": "新着16件（ポケモン5・マーベル7・HoYoverse4）、変更1件、削除4件。"
+  "summary": "新着3件（ポケモン1・マーベル1・HoYoverse1）、変更3件、削除3件。"
  },
  "items": [
   {
@@ -96,7 +85,7 @@
    "release": "2026-12-19",
    "price": "各11,000円",
    "where": "全国の玩具店・家電量販店・通販サイト",
-   "desc": "『アベンジャーズ／ドゥームズデイ』のドクター・ドゥームとソーを立体化した可動フィギュア。2体とも12/19に一般店頭で発売。",
+   "desc": "『アベンジャーズ／ドゥームズデイ』のドクター・ドゥームを立体化した可動フィギュアが12/19に一般店頭で発売。ソーの発売日は未確認。",
    "url": "https://tamashiiweb.com/item/15953/",
    "src": "魂ウェブ",
    "addedAt": "2026-10-11",
@@ -130,22 +119,6 @@
    "url": "https://www.famitsu.com/article/202610/91192",
    "src": "ポケモン公式",
    "addedAt": "2026-10-16"
-  },
-  {
-   "id": "zz-animate-2026-10-16",
-   "cat": "hoyo",
-   "sub": "zzz",
-   "kind": "collab",
-   "grp": "アニメイト",
-   "title": "ゼンレスゾーンゼロ アニメイト新商品（クリアカード特典つき）",
-   "release": "2026-10-16",
-   "price": "—",
-   "where": "アニメイト",
-   "desc": "アニメイトでゼンゼロの新商品が発売。関連商品の購入でクリアカード（全13種）がランダムで1枚もらえ、SNSキャンペーンも実施。",
-   "url": "https://x.com/animateinfo/status/2107744251526152385",
-   "src": "アニメイト公式X",
-   "addedAt": "2026-10-16",
-   "img": "https://pbs.twimg.com/media/HUA2OXJWQAAtRCq?format=webp&name=large"
   },
   {
    "id": "sr-yokohama-2026-10",
@@ -313,8 +286,8 @@
    "title": "Happyくじ MARVEL『アベンジャーズ／ドゥームズデイ』",
    "release": "2026-12-18",
    "price": "950円（税込）",
-   "where": "Happyくじ取扱店舗",
-   "desc": "映画の公開日に合わせて発売されるくじ。景品の詳細は未確認。",
+   "where": "ファミリーマート・ローソン・ミニストップ・ホビーショップ・Happyくじ オンライン",
+   "desc": "映画公開日発売のハズレなしくじ。A賞はドクター・ドゥームのバストアップスタチュー、Last賞はスティーブ・ロジャース＆ソーのバストアップスタチュー。",
    "url": "https://www.h-kuji.com/goods/avdd/",
    "img": "https://www.h-kuji.com/wp-content/uploads/2026/11/AVDD_Teaser_1112-01.jpg",
    "src": "Happyくじ公式",
@@ -667,21 +640,6 @@
    "addedAt": "2026-12-02"
   },
   {
-   "id": "mv-blofffu-marvel-2026-10",
-   "cat": "marvel",
-   "kind": "official",
-   "grp": "フィギュア",
-   "title": "BLOFFFu（ブロッフ）マーベル",
-   "release": "2026-10-16",
-   "price": "2,420円〜8,980円",
-   "where": "BLOFFFu公式ECサイトほか",
-   "desc": "ぬいぐるみと成型ボディを組み合わせたセガ フェイブのハイブリッドトイ。スパイダーマン、アイアンマン、キャプテン・アメリカ、ハルクの4種。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000826.000016101.html",
-   "src": "PR TIMES（セガ フェイブ）",
-   "addedAt": "2026-12-02",
-   "img": "https://prcdn.freetls.fastly.net/release_image/16101/826/16101-826-2230e1c77b3d7f63aa878ccdc961496f-2216x704.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-  },
-  {
    "id": "mv-sega-luminasta-deadpool3-2026-12",
    "cat": "marvel",
    "kind": "collab",
@@ -756,20 +714,6 @@
    "src": "魂ウェブ",
    "addedAt": "2026-12-02",
    "img": "https://tamashiiweb.com/storage/images/products/thumbnail/2b26c353-3c82-4cdb-8f85-9000e1ac9bbb.webp"
-  },
-  {
-   "id": "mv-ml-cyclops-avdd-2026-10",
-   "cat": "marvel",
-   "kind": "official",
-   "grp": "フィギュア",
-   "title": "マーベルレジェンド・シリーズ サイクロップス（アベンジャーズ／ドゥームズデイ）",
-   "release": "2026-10-16",
-   "price": "オープン価格",
-   "where": "ハズブロジャパン取扱店・通販",
-   "desc": "映画のサイクロップスを6インチで立体化したハズブロのアクションフィギュア。オプティックブラストのエフェクトが付属します。",
-   "url": "https://dengekionline.com/article/202608/84429",
-   "src": "電撃オンライン",
-   "addedAt": "2026-12-02"
   },
   {
    "id": "mv-hottoys-avdd-2027-03",
@@ -908,8 +852,8 @@
    "release": "2026-12-16",
    "until": "2027-01-16",
    "releaseLabel": "横浜12/16〜、札幌12/22〜",
-   "price": "—",
-   "where": "横浜（赤レンガ倉庫ほか）・札幌（moyuk SAPPORO ほか）。物販は先着予約制（受付12/7 12時〜）",
+   "price": "サコッシュ付きみなとみらい線一日乗車券（全6種）2,500円。他は未公表",
+   "where": "物販POP UP：横浜ワールドポーターズ6F（12/16〜12/29）、札幌三越8F（12/22〜1/11）、みなとみらい駅「みらいチューブ」（1/3〜1/16）。物販は予約・整理券制（HoYoverse通行証が必要）",
    "desc": "Ver.7.3予告番組で発表のオフラインイベント。描きおろしグッズの物販とスタンプラリー、EC限定商品もある。",
    "url": "https://houzero-goods.com/gen-ver-7-3-yokoku",
    "img": "https://houzero-goods.com/wp-content/uploads/2026/12/gen-ver-7-3-yokoku33.png",
@@ -1001,7 +945,7 @@
    "title": "ユーハイム ポケモン バレンタイン2027（全9アイテム）",
    "release": "2027-01-01",
    "releaseLabel": "2027年1月上旬〜（12/21〜先行予約）",
-   "price": "—",
+   "price": "864円〜2,160円（スティックバウム4個入1,080円／モンスターボールバウム3個入1,944円ほか）",
    "where": "ユーハイム公式オンラインショップ（12/21先行予約開始）／店頭（1月上旬から順次）",
    "desc": "御三家の化粧缶入りミニチョコバウムや、ピカチュウ＆ゲンガーのバウムシュピッツなど、バレンタイン向けスイーツ9品。",
    "url": "https://realsound.jp/tech/2026/12/post-2607742.html",
@@ -1182,6 +1126,54 @@
    "url": "https://www.inside-games.jp/article/2026/04/11/179804.html",
    "src": "Inside Games",
    "addedAt": "2026-12-11"
+  },
+  {
+   "id": "pk-casetify-pixel-2026-12",
+   "cat": "pokemon",
+   "kind": "collab",
+   "grp": "アパレル・雑貨",
+   "title": "CASETiFY × ポケモン ピクセルアート新作コレクション",
+   "release": "2026-12-01",
+   "price": "スマホケース7,150円〜／テックアクセサリー5,610円〜",
+   "where": "CASETiFY公式オンラインストア・アプリ・国内実店舗10店",
+   "desc": "ピクセルアート調のポケモンデザインを使ったスマホケースやテックアクセサリーのコレクション。モンスターボール型イヤホンケースや、振るとポケモンが動くケースも並ぶ。",
+   "url": "http://www.casetify.com/ja_JP/co-lab/pokemon-2026",
+   "img": "https://cdn-stamplib.casetify.com/cms/image/a39c84ceae456a2777374594c28990a4.png",
+   "src": "CASETiFY",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "mv-popup-shibuya-tsutaya-avdd-2026-12",
+   "cat": "marvel",
+   "kind": "collab",
+   "grp": "POP UP",
+   "title": "『アベンジャーズ/ドゥームズデイ』公開記念 POP-UP EVENT BY SHIBUYA TSUTAYA",
+   "release": "2026-12-10",
+   "until": "2026-12-28",
+   "price": "約2,200〜6,300円ほか（ホットトイズ1/6フィギュアは45,000〜65,000円）",
+   "where": "SHIBUYA TSUTAYA 1F（〜12/28）・7Fカフェ（〜12/26）",
+   "desc": "1Fにドゥームの玉座をイメージした展示を設け、ホットトイズ商品やCosbi、ぬいぐるみなどを販売。7Fカフェでは過去作を振り返る展示も行う。",
+   "url": "https://collabo-cafe.com/events/collabo/avengers-doomsday-popup-event-shibuya-tsutaya-2026/",
+   "img": "https://collabo-cafe.com/wp-content/uploads/avengers-doomsday-popup-event-shibuya-tsutaya-2026-kv.jpg",
+   "src": "コラボカフェ",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "sr-myethos-cyrene-gift-2027-01",
+   "cat": "hoyo",
+   "sub": "starrail",
+   "kind": "official",
+   "grp": "フィギュア",
+   "title": "Gift+ キュレネ 素敵な休日 Ver. 1/8スケールフィギュア（崩壊：スターレイル）",
+   "release": "2027-01-01",
+   "releaseLabel": "2027年1月予定",
+   "price": "7,480円（参考価格）",
+   "where": "あみあみ（予約受付中）ほか",
+   "desc": "キュレネを私服の「素敵な休日」姿で立体化した1/8スケールフィギュア。全高約203mm、台座付き。",
+   "url": "https://premium.gamepedia.jp/hobby/archives/191660",
+   "img": "https://media.gamepedia.jp/premium/wp-content/uploads/sites/5/2026/06/26144730/Gift_Ver_1.jpg",
+   "src": "Gamepedia Premium",
+   "addedAt": "2026-12-18"
   }
  ]
 }
