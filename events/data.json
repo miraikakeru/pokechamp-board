@@ -1827,38 +1827,6 @@
    "img": "https://rstatic.enjoytokyo.jp/assets/images/event/2e/664920/img_1.jpg?1793863630&p=t&w=1200"
   },
   {
-   "id": "2026-12-chiikawa-park-greeting",
-   "cat": "family",
-   "title": "ちいかわパーク 期間限定グリーティング",
-   "desc": "池袋のちいかわパークで年末年始に実施される期間限定のグリーティング。日時指定チケットの事前購入が必要。1/1休館。",
-   "start": "2026-12-26",
-   "end": "2027-01-13",
-   "time": "10:00〜20:00（12/31・1/2・1/3は18:00まで）",
-   "venue": "ちいかわパーク（池袋）",
-   "area": "豊島区",
-   "price": "日時指定チケット制",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 40,
-     "note": "西武池袋線方面または高田馬場経由で池袋"
-    },
-    "hitotsubashi": {
-     "min": 50,
-     "note": "西武線経由で池袋"
-    }
-   },
-   "car": {
-    "min": 50
-   },
-   "tags": [
-    "キャラクター",
-    "要予約"
-   ],
-   "url": "https://report.iko-yo.net/articles/36438",
-   "src": "いこーよ"
-  },
-  {
    "id": "2026-12-cocktail-tasting-kokubunji",
    "cat": "food",
    "title": "ひとくちカクテル飲み比べ＆カクテル作り体験会（12月）",
@@ -1955,36 +1923,6 @@
    ],
    "url": "https://san-tatsu.jp/pressrelease/494350/",
    "src": "主催者プレスリリース"
-  },
-  {
-   "id": "2026-12-new-horizon-fest",
-   "cat": "music",
-   "title": "Sammy presents NEW HORIZON FEST 2026",
-   "desc": "04 Limited Sazabys、Dragon Ash、coldrain、ROTTENGRAFFTYら約20組が出演する年末のロックフェス。",
-   "start": "2026-12-28",
-   "time": "11:00開演（9:30開場）",
-   "venue": "TOYOTA ARENA TOKYO（青海）",
-   "area": "江東区",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "武蔵野線・京葉線またはりんかい線経由（ゆりかもめ併用）"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺・新宿経由で新宿・りんかい線"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "ロックフェス",
-    "年末"
-   ],
-   "url": "https://eplus.jp/sf/detail/4362000001-P0030002",
-   "src": "イープラス"
   },
   {
    "id": "2027-01-kanaeru-nihonbashi",
@@ -2792,37 +2730,6 @@
    "src": "イープラス"
   },
   {
-   "id": "2027-01-rockinon-sonic",
-   "cat": "music",
-   "title": "rockin'on sonic 2027（SGC HALL ARIAKE）",
-   "desc": "1/9はBloc Party、Dinosaur Jr.ら、1/10はSuede、Pale Waves、Kula Shakerらが出演する洋楽ロックの都市型フェス。",
-   "start": "2027-01-09",
-   "end": "2027-01-10",
-   "time": "13:00開演（12:00開場）",
-   "venue": "SGC HALL ARIAKE",
-   "area": "江東区",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "武蔵野線・京葉線またはりんかい線で有明方面"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺・新宿経由でりんかい線"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "フェス",
-    "洋楽"
-   ],
-   "url": "https://eplus.jp/sf/detail/4163470001-P0030005",
-   "src": "イープラス"
-  },
-  {
    "id": "2027-01-tama-zoo-eto-lecture",
    "cat": "family",
    "title": "多摩動物公園 干支の講演会（ヒツジとムフロンのおはなし）",
@@ -2855,36 +2762,6 @@
    "url": "https://www.tokyo-zoo.net/tama/eto-hitsuji/2027/index.html",
    "src": "東京ズーネット",
    "img": "https://www.tokyo-zoo.net/image/14064_03.png"
-  },
-  {
-   "id": "2027-01-nezumikun-azabudai",
-   "cat": "family",
-   "title": "ねずみくんのチョッキ あそべる！ミュージアム",
-   "desc": "絵本とアニメで人気のねずみくんの世界を体験して遊べる展覧会。会期は予定。",
-   "start": "2027-01-10",
-   "end": "2027-04-04",
-   "venue": "麻布台ヒルズ ギャラリー",
-   "area": "港区",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 70,
-     "note": "JR・日比谷線などで神谷町"
-    },
-    "hitotsubashi": {
-     "min": 65,
-     "note": "国分寺経由JR・地下鉄で神谷町"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "絵本",
-    "展示"
-   ],
-   "url": "https://report.iko-yo.net/articles/34198",
-   "src": "いこーよ"
   },
   {
    "id": "2027-01-fuchu-youth-wind-newyear",
@@ -3431,37 +3308,6 @@
    "src": "ウェスタ川越"
   },
   {
-   "id": "2027-01-zelda-40th-concert",
-   "cat": "music",
-   "title": "ゼルダの伝説 40周年コンサート（東京公演）",
-   "desc": "シリーズ40周年を記念したオーケストラコンサート。指揮は竹本泰蔵、演奏はHyrule Symphony Orchestra。",
-   "start": "2027-01-23",
-   "time": "13:00開演（12:00開場）",
-   "venue": "東京ガーデンシアター（有明）",
-   "area": "江東区",
-   "price": "S席14,300円／A席11,000円／マスターシート16,500円",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 80,
-     "note": "武蔵野線・京葉線またはりんかい線で有明方面"
-    },
-    "hitotsubashi": {
-     "min": 75,
-     "note": "国分寺・新宿経由でりんかい線"
-    }
-   },
-   "car": {
-    "min": 70
-   },
-   "tags": [
-    "ゲーム音楽",
-    "オーケストラ"
-   ],
-   "url": "https://saiganak.com/ja/event/the-legend-of-zelda-40th-concert-performers-ticket-info-announcement/",
-   "src": "サイガナク"
-  },
-  {
    "id": "2027-01-tachikawa-sakurashimeji",
    "cat": "music",
    "title": "Sakurashimeji Hall Tour 2027 \"soup\"",
@@ -3491,37 +3337,6 @@
    ],
    "url": "https://www.t-sg.jp/events/2027/01/00001517.php",
    "src": "TACHIKAWA STAGE GARDEN"
-  },
-  {
-   "id": "2027-01-onigiri-summit",
-   "cat": "food",
-   "title": "おにぎりサミット2027（東京ミッドタウン八重洲）",
-   "desc": "全国17自治体が参加し、地域の食材やおにぎり文化を紹介する1日限りのイベント。職人の実演や展示ブースがある。",
-   "start": "2027-01-26",
-   "venue": "東京ミッドタウン八重洲 カンファレンスフロア",
-   "area": "中央区",
-   "price": "入場無料",
-   "free": true,
-   "train": {
-    "kodaira": {
-     "min": 60,
-     "note": "西武線・JR中央線快速で東京駅"
-    },
-    "hitotsubashi": {
-     "min": 55,
-     "note": "国分寺・JR中央線快速で東京駅"
-    }
-   },
-   "car": {
-    "min": 65,
-    "parking": "なし"
-   },
-   "tags": [
-    "おにぎり",
-    "親子"
-   ],
-   "url": "https://summit.onigiri.or.jp/",
-   "src": "いこーよ"
   },
   {
    "id": "2027-01-takahata-hatsufudo",
@@ -3909,37 +3724,6 @@
    "src": "府中の森芸術劇場"
   },
   {
-   "id": "2027-02-nmodel-suitengumae",
-   "cat": "family",
-   "title": "みんなで鉄道模型を走らせよう！in 水天宮前（2月）",
-   "desc": "大きなレイアウトで子どもが鉄道模型を運転できる参加型イベント。未就学児も参加可。4回入替制。",
-   "start": "2027-02-14",
-   "time": "9:30〜15:40（9:30／11:10／12:50／14:20開始）",
-   "venue": "シェアスペースYURIKAGO日本橋",
-   "area": "中央区",
-   "price": "1組1,500円",
-   "free": false,
-   "train": {
-    "kodaira": {
-     "min": 65,
-     "note": "JR中央線で神田または東京、半蔵門線で水天宮前"
-    },
-    "hitotsubashi": {
-     "min": 60,
-     "note": "国分寺経由JR・地下鉄で水天宮前"
-    }
-   },
-   "car": {
-    "min": 65
-   },
-   "tags": [
-    "鉄道模型",
-    "体験"
-   ],
-   "url": "https://ntrainmodel20270214.peatix.com/",
-   "src": "Peatix"
-  },
-  {
    "id": "2027-02-fuchu-takashima-12violins",
    "cat": "music",
    "title": "高嶋ちさ子 12人のヴァイオリニスト コンサートツアー 2026〜2027（府中）",
@@ -4118,9 +3902,6 @@
    "2026-12-nutcracker-westa",
    "2027-01-swan-lake-fuchu",
    "2027-01-akfg-fuchu",
-   "2026-12-new-horizon-fest",
-   "2027-01-rockinon-sonic",
-   "2027-01-zelda-40th-concert",
    "2027-01-kco-newyear-kioi",
    "2027-01-xlamv-3rd-live",
    "2027-03-musashino-music-jam",
@@ -4130,7 +3911,6 @@
    "2027-01-sakuratown-brewers-fest",
    "2027-01-kanaeru-nihonbashi",
    "2027-01-salon-du-chocolat-isetan",
-   "2027-01-onigiri-summit",
    "2027-01-grand-marche-maison",
    "2027-01-sayama-tea-summit",
    "2027-02-tasting-japan",
@@ -4138,14 +3918,11 @@
    "2027-01-heroaca-ten-yaesu",
    "2026-11-maimai-shinko-animetokyo",
    "2026-12-toretanz-railwaymuseum",
-   "2027-02-nmodel-suitengumae",
    "2027-01-kodaira-dezomeshiki",
    "2027-02-kodaira-yosakoi-school",
    "2027-01-tonogayato-shogatsu",
-   "2026-12-chiikawa-park-greeting",
-   "2027-01-nezumikun-azabudai",
    "2026-10-kahaku-ikimono-no-sei"
   ],
-  "summary": "終了した17件を削除し、40件を新規追加しました（イルミネーション・年末年始・ホール公演・新春のフード催事など）。"
+  "summary": "終了した17件を削除し、33件を新規追加しました（イルミネーション・年末年始・ホール公演・新春のフード催事など）。"
  }
 }
