@@ -127,7 +127,7 @@ dialog::backdrop{background:rgba(10,12,30,.55)}
 
 <main class='wrap' id='main'>
   <div class='gate panel' id='gate'>
-    <p>合言葉を入れると、家計簿スプレッドシートの内容を表示します。</p>
+    <p>接続先が設定されていません。</p>
     <button class='btn primary' id='gateBtn' type='button'>合言葉を入力</button>
   </div>
   <div id='content' hidden>
@@ -218,7 +218,7 @@ async function api(body){
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2600); }
 
 async function load(ym){
-  if (!url() || !pass()) { showGate(); return; }
+  if (!url()) { showGate(); return; }
   if (busy) return; busy = true;
   document.body.classList.add('loading');
   try {
@@ -297,6 +297,7 @@ function renderList(){
 /* ---- 現金入力 ---- */
 let fPayer = '';
 function openAdd(){
+  if (!pass()) { openSettings('現金払いを記録するには合言葉を入れてください（見るだけなら不要です）'); return; }
   const m = state.master; if (!m) return;
   $('#fDate').value = today();
   $('#fDate').min = '2026-11-01';
@@ -337,6 +338,7 @@ $('#fab').onclick = openAdd;
 /* ---- 取消（現金の行だけ） ---- */
 $('#list').addEventListener('click', async e => {
   const b = e.target.closest('.del'); if (!b) return;
+  if (!pass()) { openSettings('取り消すには合言葉を入れてください'); return; }
   const r = state.month.rows.find(x => x.r === Number(b.dataset.r)); if (!r) return;
   if (!confirm(`この現金払いをスプレッドシートから消します。\n\n${r.date}　${r.detail}　${yen(r.amount)}（${r.payer}）\n\nよろしいですか？`)) return;
   b.disabled = true;
