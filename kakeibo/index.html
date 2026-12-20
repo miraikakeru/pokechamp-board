@@ -246,7 +246,7 @@ function render(){
   const saving = sum(rows.filter(r => r.big === SAVE));
   const spend = total - saving;
   const cash = sum(rows.filter(r => r.method === '現金'));
-  const incTotal = (M.income || []).reduce((s, x) => s + x.v[0] + x.v[1], 0);
+  const incTotal = (M.income || []).filter(x => !/計/.test(x.label)).reduce((s, x) => s + x.v[0] + x.v[1], 0);
   const stats = [
     ['支出（貯蓄・投資を除く）', yen(spend), `${rows.filter(r => r.big !== SAVE).length}件`, 'big'],
     ['収入', incTotal ? yen(incTotal) : '—', incTotal ? `収支 ${yen(incTotal - spend - saving)}` : 'シートに未入力', ''],
