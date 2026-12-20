@@ -254,7 +254,7 @@ function render(){
     ['うち現金払い', yen(cash), `${rows.filter(r => r.method === '現金').length}件`, ''],
   ];
   $('#stats').innerHTML = stats.map(([k, v, s, c]) => `<div class='stat ${c}'><div class='k'>${k}</div><div class='v'>${v}</div><div class='s'>${s}</div></div>`).join('');
-  $('#check').textContent = M.exists ? (M.check ? 'シートの入力チェック：' + M.check : '') : `${ymLabel(M.ym)}のシートはまだありません（現金払いを記録すると、ひな形から自動で作られます）`;
+  $('#check').textContent = M.exists ? (M.check ? 'シートの入力チェック：' + M.check : '') : `${ymLabel(M.ym)}のシートはまだありません（スプレッドシートの「家計簿」メニューで新しい月シートを作ると、ここに表示されます）`;
 
   // 大分類
   const by = (key, list = rows) => { const m = new Map(); list.forEach(r => m.set(r[key] || '（未設定）', (m.get(r[key] || '（未設定）') || 0) + r.amount)); return [...m].sort((a, b) => b[1] - a[1]); };
