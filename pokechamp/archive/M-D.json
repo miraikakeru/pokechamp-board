@@ -8,7 +8,7 @@
   },
   "double": {
    "rank": "M-9ダブル（12/2〜1/6）は開催中です。シーズン終了後に、最終300位以内の構築を追加します。M-8までの最終結果は、上のレギュ切り替えで「M-C」を選ぶと見られます。",
-   "tourney": "M-Dの大会は、シンガポールのプレミアボールリーグ（12/12、Jude Leeが優勝）と、Victory Road主催のオンライン大会2つを載せています。シンガポールは、結果ページで6体を確認できた4名だけです。グローバルチャレンジⅢ（12/25-28）は結果公開後に追加します。",
+   "tourney": "M-Dの大会は、シンガポールのプレミアボールリーグ（12/12、Jude Leeがメガフラエッテ＋メガガブリアスで優勝）、Victory Road主催のオンライン大会2つ、Maddo's Cup #14（12/12・282人、AdityaKSがメガサーナイト＋メガゲンガーにレジドラゴとテラキオンを合わせて優勝）を載せています。オンライン大会ではゴリランダーが多く、新しく解禁されたレジドラゴ・コバルオン・ヒードランも上位に入りました。シンガポールは、結果ページで6体を確認できた4名だけです。グローバルチャレンジⅢ（12/25-28）は結果公開後に追加します。",
    "offline": "M-Dのオフ会は、結果と構築が公開されたら追加します。"
   }
  },
@@ -1177,6 +1177,406 @@
     },
     {},
     {}
+   ]
+  },
+  {
+   "id": "d-27-maddo14-1",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "1位",
+   "sub": "13-1",
+   "title": "メガサーナイト＋メガゲンガー",
+   "who": "AdityaKS",
+   "mons": [
+    "レジドラゴ",
+    "イエッサン♀",
+    "*サーナイト",
+    "ファイアロー",
+    "テラキオン",
+    "*ゲンガー"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/adityaks/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-2",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "2位",
+   "sub": "11-3",
+   "title": "メガフラエッテ＋メガマフォクシー",
+   "who": "Paghy",
+   "mons": [
+    "*フラエッテ",
+    "ガオガエン",
+    "*マフォクシー",
+    "ヤバソチャ",
+    "イエッサン♀",
+    "ガブリアス"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/paghy/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-3",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "3位",
+   "sub": "10-3",
+   "title": "メガライチュウY＋メガバクーダ",
+   "who": "Hyera",
+   "mons": [
+    "*ライチュウY",
+    "ゴリランダー",
+    "リキキリン",
+    "ガオガエン",
+    "アシレーヌ",
+    "*バクーダ"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/hyera/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-4",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "4位",
+   "sub": "10-3",
+   "title": "メガライチュウY",
+   "who": "Cima93",
+   "mons": [
+    "ウルガモス",
+    "コバルオン",
+    "ゴリランダー",
+    "*ライチュウY",
+    "ガオガエン",
+    "アローラキュウコン"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/cima93/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-5",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "5位",
+   "sub": "10-2",
+   "title": "メガグソクムシャ＋メガリザードンY",
+   "who": "imstone",
+   "mons": [
+    "*グソクムシャ",
+    "*リザードンY",
+    "ブリジュラス",
+    "フシギバナ",
+    "ニョロトノ",
+    "リキキリン"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/imstone/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-6",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "6位",
+   "sub": "9-3",
+   "title": "メガサーナイト",
+   "who": "Magic_rana",
+   "mons": [
+    "イエッサン♀",
+    "コバルオン",
+    "*サーナイト",
+    "レジドラゴ",
+    "ヒスイウインディ",
+    "ドドゲザン"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/magic_rana/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-7",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "7位",
+   "sub": "9-3",
+   "title": "メガリザードンY",
+   "who": "Blaze1214",
+   "mons": [
+    "イダイトウ♂",
+    "*リザードンY",
+    "エルフーン",
+    "サーフゴー",
+    "レジドラゴ",
+    "ゴリランダー"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/blaze1214/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-maddo14-8",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Maddo's Cup #14（オンライン・282人・12/12）",
+   "date": "2026-12-12",
+   "place": "8位",
+   "sub": "8-4",
+   "title": "メガライチュウY＋メガガブリアスZ",
+   "who": "Scarybeppe",
+   "mons": [
+    "イルカマン",
+    "*ライチュウY",
+    "ゴリランダー",
+    "ドドゲザン",
+    "カラミンゴ",
+    "*ガブリアスZ"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/player/scarybeppe/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "s-mcs2612-67",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "67位",
+   "sub": "",
+   "title": "ピクシーバトン",
+   "who": "ゆかり",
+   "mons": [
+    "ピクシー",
+    "イエッサン♀",
+    "カラマネロ",
+    "ペンドラー",
+    "ブラッキー",
+    "アーマーガア"
+   ],
+   "url": "https://pokesol.app/u/yukari1988/articles/2d748d0b8423094a",
+   "src": "ポケノート",
+   "sets": [
+    {},
+    {},
+    {},
+    {},
+    {
+     "item": "ヒメリのみ"
+    },
+    {}
+   ]
+  },
+  {
+   "id": "s-mcs2612-144",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "144位",
+   "sub": "1761",
+   "title": "メタグロス軸1メガスタン構築",
+   "who": "ユリイカ",
+   "mons": [
+    "メタグロス",
+    "ヒートロトム",
+    "アシレーヌ",
+    "マスカーニャ",
+    "ブリジュラス",
+    "ガブリアス"
+   ],
+   "url": "https://pokesol.app/u/eureka/articles/0994ab1f7796fe8a",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-290",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "290位",
+   "sub": "",
+   "title": "受けループ",
+   "who": "tyra_az",
+   "mons": [
+    "*カイリュー",
+    "ドヒドイデ",
+    "アーマーガア",
+    "ブラッキー",
+    "グライオン",
+    "ヘイラッシャ"
+   ],
+   "url": "https://pokesol.app/u/tyra_az/articles/711aa93795e23fa7",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-326",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "326位",
+   "sub": "",
+   "title": "スコヴィループ",
+   "who": "koro_poke39",
+   "mons": [
+    "*スコヴィラン",
+    "カビゴン",
+    "ヘイラッシャ",
+    "グライオン",
+    "ドヒドイデ",
+    "*ラティオス"
+   ],
+   "url": "https://pokesol.app/u/koro_poke39/articles/bf5e48530b6bcfa6",
+   "src": "ポケノート",
+   "sets": [
+    {
+     "item": "スコヴィラナイト"
+    },
+    {
+     "item": "カゴのみ"
+    },
+    {
+     "item": "たべのこし"
+    },
+    {
+     "item": "どくどくだま"
+    },
+    {
+     "item": "きれいなぬけがら"
+    },
+    {
+     "item": "ラティオスナイト"
+    }
+   ]
+  },
+  {
+   "id": "s-mcs2612-420",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "420位",
+   "sub": "",
+   "title": "メガガブリアス",
+   "who": "ほのりん",
+   "mons": [
+    "アーマーガア",
+    "ガラルヤドキング",
+    "*ガブリアス",
+    "ブリジュラス",
+    "イダイトウ",
+    "カイリュー"
+   ],
+   "url": "https://pokesol.app/u/honorin4029/articles/219fc9a2d2e6e288",
+   "src": "ポケノート",
+   "sets": [
+    {},
+    {},
+    {},
+    {
+     "item": "こだわりメガネ"
+    },
+    {
+     "item": "こだわりスカーフ"
+    },
+    {
+     "item": "こだわりハチマキ"
+    }
+   ]
+  },
+  {
+   "id": "s-mcs2612-514",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "514位",
+   "sub": "",
+   "title": "クレセント・ドレイク",
+   "who": "ワラビ",
+   "mons": [
+    "サーフゴー",
+    "*ボーマンダ",
+    "マスカーニャ",
+    "ブリジュラス",
+    "カバルドン",
+    "*ルカリオZ"
+   ],
+   "url": "https://pokesol.app/u/warabi_love572/articles/2916ec77665bd033",
+   "src": "ポケノート",
+   "sets": [
+    {
+     "item": "こだわりメガネ"
+    },
+    {},
+    {
+     "item": "きあいのタスキ"
+    },
+    {
+     "item": "オボンのみ"
+    },
+    {
+     "item": "たべのこし"
+    },
+    {}
+   ]
+  },
+  {
+   "id": "s-mcs2612-551",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "551位",
+   "sub": "1712",
+   "title": "ラティクチアシレ",
+   "who": "Luna",
+   "mons": [
+    "*クチート",
+    "ラティアス",
+    "アシレーヌ",
+    "マンムー",
+    "ドドゲザン",
+    "ヒードラン"
+   ],
+   "url": "https://pokesol.app/u/antigravity_24_/articles/87096f58674a94ce",
+   "src": "ポケノート",
+   "sets": [
+    {},
+    {
+     "item": "こだわりメガネ"
+    },
+    {
+     "item": "オボンのみ"
+    },
+    {
+     "item": "きあいのタスキ"
+    },
+    {
+     "item": "とつげきチョッキ"
+    },
+    {
+     "item": "たべのこし"
+    }
    ]
   }
  ]
