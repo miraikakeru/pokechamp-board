@@ -14,26 +14,6 @@
  },
  "builds": [
   {
-   "fmt": "double",
-   "grp": "★ 使用中の構築",
-   "id": "my-gabugross-dualweather",
-   "kind": "mine",
-   "mons": [
-    "オーロンゲ",
-    "*リザードンY",
-    "ブリジュラス",
-    "ペリッパー",
-    "ガブリアス",
-    "*メタグロス"
-   ],
-   "place": "96位",
-   "src": "はてなブログ",
-   "sub": "1814",
-   "title": "【レギュM-C】ガブグロス+デュアルウェザー",
-   "url": "https://colonel-vete.hatenablog.com/entry/2026/10/03/144300",
-   "who": "ベテ ／ グローバルチャレンジⅠ 26-4 ／ チームID WHKDQWQYA1"
-  },
-  {
    "id": "s-m8-1",
    "fmt": "single",
    "kind": "rank",

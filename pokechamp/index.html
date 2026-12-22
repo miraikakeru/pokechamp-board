@@ -397,7 +397,7 @@ function regList(){ const c = curReg(); return c && !REGS.some(r=>r.id===c) ? [{
 function setBuilds(){
   const m = new Map();
   Object.keys(ARCH).forEach(id => ARCH[id].builds.forEach(b => m.set(b.id, Object.assign({}, b, {reg:id}))));
-  (DATA.live||[]).forEach(b => { const a = m.get(b.id); m.set(b.id, Object.assign({}, b, {reg: a ? a.reg : regOf(b)})); });
+  (DATA.live||[]).forEach(b => { const a = m.get(b.id); m.set(b.id, Object.assign({}, b, {reg: b.reg || (a ? a.reg : regOf(b))})); });
   DATA.builds = [...m.values()];
   if(!regList().some(r=>r.id===state.reg)) state.reg = curReg();
 }
