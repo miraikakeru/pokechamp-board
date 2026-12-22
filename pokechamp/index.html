@@ -151,26 +151,45 @@ footer a{color:var(--muted)}
 .pk .dot{position:absolute;top:5px;left:5px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
 .pk .mgb + .dot{left:38px}
 .pk .itm{position:absolute;top:1px;right:1px;width:26px;height:26px;margin:0;z-index:1;object-fit:contain;filter:drop-shadow(0 0 1px var(--surface)) drop-shadow(0 1px 1px rgba(0,0,0,.35))}
-.pop dd .iti{width:22px;height:22px;margin:-4px 2px -6px -3px;vertical-align:baseline}
 .pk.txt{cursor:default;justify-content:center;font-size:11px;color:var(--muted);text-align:center;padding:6px}
-.pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);left:50%;transform:translateX(-50%);width:260px;max-width:86vw;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);padding:10px 12px;text-align:left;cursor:auto;font-size:12px;line-height:1.5}
-.pk:hover .pop,.pk:focus-visible .pop,.pk.open .pop{display:block}
-.team .pk:nth-child(-n+2) .pop{left:0;transform:none}
-.team .pk:nth-child(n+5) .pop{left:auto;right:0;transform:none}
-.pop .ph{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px}
-.pop .ph img{width:56px;height:56px;margin:-6px -4px -6px -6px}
-.pop .ph b{font-size:14px}
-.pop .ph small{display:block;color:var(--muted);font-size:11px}
-.pop dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0 0 6px}
-.pop dt{color:var(--muted)} .pop dd{margin:0;font-weight:700}
-.pop ul.mv{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.pop ul.mv li{background:var(--sunk);border-radius:6px;padding:2px 6px;font-weight:700}
-.pop table{width:100%;border-collapse:collapse;font-family:var(--f-data);font-variant-numeric:tabular-nums;font-size:11px}
-.pop th{color:var(--muted);font-weight:500;font-family:var(--f-body);text-align:center;padding:1px 0}
-.pop td{text-align:center;padding:1px 0}
-.pop td small{display:block;color:var(--muted);font-size:10px}
-.pop .pe{margin:0;color:var(--muted)}
-.pop .memo{margin:4px 0 0;color:var(--muted);font-size:11px}
+.pop{display:none;position:absolute;z-index:30;top:calc(100% + 6px);left:0;width:430px;max-width:calc(100vw - 16px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);padding:12px 14px;text-align:left;cursor:auto;font-size:13px;line-height:1.4}
+.pop::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.pop.up{top:auto;bottom:calc(100% + 6px)}
+.pop.up::before{top:auto;bottom:-10px}
+.pk:hover .pop,.pk:focus-visible .pop,.pk:focus-within .pop,.pk.open .pop{display:block}
+.pop .ph{display:grid;grid-template-columns:132px 1fr;gap:4px 12px;align-items:center}
+.pop .ph .big{width:132px;height:132px;margin:0;object-fit:contain;pointer-events:none}
+.pop .pn{font-size:18px;font-weight:700;line-height:1.3;margin-bottom:6px}
+.pop .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.pop .ty{background:color-mix(in srgb,var(--t) 82%,#000);color:#fff;font-weight:700;border-radius:5px;padding:3px 9px}
+.pop .ab,.pop .na{border:1px solid var(--line);border-radius:5px;padding:2px 9px}
+.pop .na{background:var(--sunk)}
+.pop .ir{display:flex;align-items:center;gap:6px;min-height:34px}
+.pop .ir .iti{width:28px;height:28px;margin:0;object-fit:contain}
+.pop .swap{margin-left:auto;display:inline-flex;align-items:center;gap:2px;border:1px solid transparent;background:none;color:var(--ink);border-radius:8px;padding:0 4px;font-size:17px;line-height:1}
+.pop .swap:hover{border-color:var(--line);background:var(--sunk)}
+.pop .swap img{width:40px;height:40px;margin:-2px 0}
+.pop .pb{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:10px;border-top:1px solid var(--line);margin-top:6px;padding-top:8px;align-items:center}
+.pop .pb.one{grid-template-columns:1fr}
+.pop ul.mv{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.pop ul.mv li{display:flex;align-items:center;gap:6px;background:var(--sunk);border:1px solid var(--line);border-radius:5px;padding:3px 7px;min-width:0;line-height:1.3}
+.pop ul.mv li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--t)}
+.pop table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.pop th,.pop td{text-align:center;padding:7px 0;font-size:14px}
+.pop th{color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+.pop th.up{color:#e0474c}.pop th.dn{color:#3f86e8}
+.pop td{font-weight:700}
+.pop tr.pt td{font-weight:500;color:var(--muted);border-top:1px solid var(--line)}
+.pop .cap,.pop .pe,.pop .memo{margin:6px 0 0;color:var(--muted);font-size:11.5px;line-height:1.5}
+.pop .cap{margin:2px 0 0;text-align:right;font-size:11px}
+@media (max-width:480px){
+ .pop{padding:10px}
+ .pop .ph{grid-template-columns:96px 1fr;gap:4px 8px}
+ .pop .ph .big{width:96px;height:96px}
+ .pop .pn{font-size:16px}
+ .pop .pb{gap:8px}
+ .pop th,.pop td{font-size:12.5px}
+}
 .card .foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin-top:4px}
 .go{display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:var(--surface)!important;font-weight:700;font-size:12px;border-radius:8px;padding:5px 12px;text-decoration:none!important}
 .go:hover{filter:brightness(1.08)}
@@ -178,9 +197,6 @@ footer a{color:var(--muted)}
 .legend .hint{font-size:12px;color:var(--muted)}
 @media (max-width:560px){
  .team{grid-template-columns:repeat(3,minmax(0,1fr))}
- .team .pk .pop,.team .pk:nth-child(3n+2) .pop{left:50%;right:auto;transform:translateX(-50%)}
- .team .pk:nth-child(3n+1) .pop{left:0;transform:none}
- .team .pk:nth-child(3n) .pop{left:auto;right:0;transform:none}
 }
 .grp h3{flex-wrap:wrap}
 /* レギュレーション切り替え */
@@ -323,24 +339,71 @@ function itemOf(b, i, p){
   return n || k ? {name:n || "メガストーン", url:k ? ITEMS.base + k + ".png" : ""} : null;
 }
 function itemImg(n, cls){ const k = ITEMS && ITEMS.items[(ITEMS.alias||{})[n] || n]; return k ? '<img class="' + (cls||"") + '" src="' + ITEMS.base + k + '.png" alt="" loading="lazy" onerror="this.remove()">' : ''; }
-const STAT_KEYS = [["H","HP"],["A","攻撃"],["B","防御"],["C","特攻"],["D","特防"],["S","素早"]];
-function popHTML(b, i, p){
-  const s = (b.sets || [])[i] || null;
-  const bigId = (p.mega && megaIconId(p.name)) || baseIconId(p.base);
-  const it = itemOf(b, i, p);
-  let h = '<div class="pop" role="tooltip"><div class="ph">' + (bigId ? '<img src="' + iconUrl(bigId) + '" alt="" loading="lazy">' : '') + '<div><b>' + esc(p.name) + '</b>' + (p.mega ? ' <span class="mg">MEGA</span>' : '') + (s && s.form ? '<small>' + esc(s.form) + '</small>' : '') + '</div></div>';
-  const itRow = it ? '<dt>もちもの</dt><dd>' + (it.url ? '<img class="iti" src="' + esc(it.url) + '" alt="" loading="lazy" onerror="this.remove()">' : '') + esc(it.name) + '</dd>' : '';
-  if(s && (s.item || s.ability || s.nature || (s.moves && s.moves.length))){
-    h += '<dl>' + itRow + (s.ability ? '<dt>とくせい</dt><dd>' + esc(s.ability) + '</dd>' : '') + (s.nature ? '<dt>せいかく</dt><dd>' + esc(s.nature) + '</dd>' : '') + '</dl>';
-    if(s.moves && s.moves.length) h += '<ul class="mv">' + s.moves.map(function(mv){ return '<li>' + esc(mv) + '</li>'; }).join('') + '</ul>';
-    if(s.stats || s.pts){
-      h += '<table><tr>' + STAT_KEYS.map(function(k){ return '<th>' + k[1] + '</th>'; }).join('') + '</tr><tr>' + STAT_KEYS.map(function(k){ const v = s.stats && s.stats[k[0]] != null ? s.stats[k[0]] : '—'; const pt = s.pts && s.pts[k[0]] != null ? '<small>(' + esc(s.pts[k[0]]) + ')</small>' : ''; return '<td>' + esc(v) + pt + '</td>'; }).join('') + '</tr></table>';
-    }
-    if(s.memo) h += '<p class="memo">' + esc(s.memo) + '</p>';
-  } else {
-    h += (itRow ? '<dl>' + itRow + '</dl>' : '') + '<p class="pe">' + (b.detail === 'none' ? (it ? '記事から技などを読み取れませんでした。' : '記事から持ち物や技を読み取れませんでした。') : (it ? '技などの詳しい情報は準備中です。' : '持ち物・技などの詳しい情報は準備中です。')) + '構築記事で確認できます。</p>';
+/* 能力値：配分(pts)は 1 で能力値が 1 上がる。種族値・配分・性格から計算する（レベル50） */
+const SK = ["H","A","B","C","D","S"];
+let POKE = {}, MOVE = {}, NATURE = {};
+const kana = s => String(s||"").replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[０-９Ａ-Ｚ]/g, c => String.fromCharCode(c.charCodeAt(0)-0xFEE0)).trim();
+const MOVE_ALIAS = {"千重波":"ひけん・ちえなみ","秘剣・千重波":"ひけん・ちえなみ","岩石封じ":"がんせきふうじ","徹底光線":"てっていこうせん","波動弾":"はどうだん","大地の波動":"だいちのはどう","悪の波動":"あくのはどう","シャカシャカ砲":"シャカシャカほう","じこくづき":"じごくづき","ぎゃくりん":"げきりん"};
+function setDex(ic){
+  Object.keys(ic.p||{}).forEach(id => { const v = ic.p[id].split("|"); POKE[id] = {t:v[0].split(","), s:v[1].split(",").map(Number), a:v[2]||""}; });
+  Object.keys(ic.moves||{}).forEach(n => { MOVE[kana(n)] = {n:n, t:ic.moves[n]}; });
+  NATURE = ic.natures || {};
+}
+function moveOf(n){ return MOVE[kana(MOVE_ALIAS[n] || n)] || {n:n, t:""}; }
+function calcStats(id, pts, nature){
+  const d = POKE[id], nt = NATURE[nature]; if(!d || !nt) return null;
+  const o = {};
+  SK.forEach((k,i) => { let v = Math.floor((2*d.s[i]+31)/2) + (k==="H" ? 60 : 5) + (+pts[k]||0);
+    if(k!=="H" && nt[0]!==nt[1]) v = k===nt[0] ? Math.floor(v*110/100) : k===nt[1] ? Math.floor(v*90/100) : v; o[k] = v; });
+  return o;
+}
+/* いま表示する姿（メガ／メガ前）の情報をまとめる */
+function formInfo(b, i, p, asMega){
+  const s = (b.sets||[])[i] || {}, id = asMega ? megaIconId(p.name) : baseIconId(p.base), d = POKE[id] || null;
+  const mid = p.mega ? megaIconId(p.name) : null, md = POKE[mid];
+  let ab = s.ability || "";
+  if(p.mega){
+    const x = ab.split(/→|⇒|->/).map(t=>t.trim()), own = md ? md.a : "";
+    if(x.length>1) ab = asMega ? x[1] : x[0];
+    else if(asMega) ab = own || ab;
+    else if(own && kana(ab)===kana(own)) ab = "";
   }
-  return h + '</div>';
+  const pts = s.pts || null, sum = pts ? SK.reduce((a,k)=>a+(+pts[k]||0),0) : 0;
+  const full = sum>=64 && sum<=66, calc = full ? calcStats(id, pts, s.nature) : null;
+  let st = s.stats || null, made = false;
+  if(st && p.mega){ /* 記事の数値がどちらの姿のものかを、近いほうで判断する */
+    const near = (x) => { const c = POKE[x] && (calcStats(x, pts||{}, NATURE[s.nature] ? s.nature : "まじめ")); return c ? SK.reduce((a,k)=>a+(st[k]!=null && k!=="H" ? Math.abs(st[k]-c[k]) : 0),0) : 1e9; };
+    if((near(mid) <= near(baseIconId(p.base))) !== asMega) st = null;
+  }
+  if(!st && calc){ st = calc; made = true; }
+  return {id, d, ability:ab, nature:s.nature||"", stats:st, made, pts, moves:s.moves||[], memo:s.memo||"", any:!!(s.item||s.ability||s.nature||(s.moves&&s.moves.length))};
+}
+function popInner(b, i, p, asMega){
+  const f = formInfo(b, i, p, asMega), it = itemOf(b, i, p), nt = NATURE[f.nature] || "";
+  const nm = (asMega ? "メガ" : "") + (asMega ? p.name : p.base), oid = asMega ? baseIconId(p.base) : megaIconId(p.name);
+  let h = '<div class="ph">' + (f.id ? '<img class="big" src="' + ICON_BASE + 'other/home/' + f.id + '.png" alt="" onerror="this.onerror=null;this.src=\'' + iconUrl(f.id) + '\'">' : '<span></span>') + '<div><div class="pn">' + esc(nm) + '</div>'
+    + (f.d ? '<div class="chips">' + f.d.t.map(t=>'<span class="ty" style="--t:var(--t-'+t+')">'+esc(TYPES[t]||t)+'</span>').join("") + '</div>' : '')
+    + (f.ability || f.nature ? '<div class="chips">' + (f.ability ? '<span class="ab" title="とくせい">'+esc(f.ability)+'</span>' : '') + (f.nature ? '<span class="na" title="せいかく">'+esc(f.nature)+'</span>' : '') + '</div>' : '')
+    + '<div class="ir">' + (it ? (it.url ? '<img class="iti" src="'+esc(it.url)+'" alt="" onerror="this.remove()">' : '') + '<span>'+esc(it.name)+'</span>' : '')
+    + (p.mega && oid && megaIconId(p.name) ? '<button class="swap" type="button" aria-label="'+(asMega?"メガシンカ前":"メガシンカ後")+'の姿に切り替え" title="'+(asMega?"メガシンカ前":"メガシンカ後")+'を見る">⇄<img src="'+iconUrl(oid)+'" alt=""></button>' : '') + '</div></div></div>';
+  const st = f.stats || (f.d ? Object.fromEntries(SK.map((k,n)=>[k,f.d.s[n]])) : null), sp = !f.stats;
+  const mv = f.moves.length ? '<ul class="mv">' + f.moves.map(m=>{ const x = moveOf(m); return '<li style="--t:var(--t-'+(x.t||"none")+')">'+esc(x.n)+'</li>'; }).join("") + '</ul>' : '';
+  const row = (o,c) => '<tr'+(c?' class="'+c+'"':'')+'>' + SK.map(k=>'<td>'+(o[k]!=null && o[k]!=="" && !(c && +o[k]===0) ? esc(o[k]) : "—")+'</td>').join("") + '</tr>';
+  const tb = st ? '<div><table><tr>' + SK.map(k=>'<th'+(nt && nt[0]!==nt[1] && (k===nt[0]||k===nt[1]) ? ' class="'+(k===nt[0]?"up":"dn")+'"' : '')+'>'+k+'</th>').join("") + '</tr>' + row(st) + (f.pts ? row(f.pts,"pt") : '') + '</table>' + (sp || f.made ? '<p class="cap">'+(sp ? "種族値"+(f.pts?"と配分":"") : "配分と性格から計算")+'</p>' : '') + '</div>' : '';
+  if(mv || tb) h += '<div class="pb'+(mv && tb ? '' : ' one')+'">' + mv + tb + '</div>';
+  if(f.memo) h += '<p class="memo">' + esc(f.memo) + '</p>';
+  if(!f.any) h += '<p class="pe">' + (b.detail==="none" ? '記事から技などを読み取れませんでした。' : '技や配分などの詳しい情報は準備中です。') + '構築記事で確認できます。</p>';
+  else if(!f.moves.length) h += '<p class="pe">技の情報はまだありません。構築記事で確認できます。</p>';
+  return h;
+}
+/* 説明は、開いたときに初めて作る（件数が多いので） */
+function showPop(pk){
+  const b = (DATA.builds||[]).find(x=>x.id===pk.dataset.b); if(!b) return;
+  const i = +pk.dataset.i, p = parseMon(b.mons[i]); let el = pk.querySelector(".pop");
+  if(!el){ el = document.createElement("div"); el.className = "pop"; el.dataset.mega = p.mega && megaIconId(p.name) ? "1" : ""; el.innerHTML = popInner(b,i,p,!!el.dataset.mega); pk.appendChild(el); }
+  const r = pk.getBoundingClientRect(), vw = document.documentElement.clientWidth, w = el.offsetWidth || Math.min(430, vw-16), ht = el.offsetHeight;
+  const x = Math.max(8, Math.min(r.left + r.width/2 - w/2, vw - w - 8)); el.style.left = (x - r.left - pk.clientLeft) + "px";
+  el.classList.toggle("up", r.bottom + ht + 14 > innerHeight && r.top - ht - 14 > 0);
 }
 function teamHTML(b, q){
   return '<div class="team">' + (b.mons || []).map(function(m, i){
@@ -349,7 +412,7 @@ function teamHTML(b, q){
     const id = baseIconId(p.base); const t = typeOf(p.base);
     const it = itemOf(b, i, p);
     const hasSet = b.sets && b.sets[i] && (b.sets[i].item || (b.sets[i].moves && b.sets[i].moves.length));
-    return '<div class="pk' + (q && p.name.includes(q) ? ' hit' : '') + '" tabindex="0" role="button" aria-label="' + esc(p.name) + (it ? '（' + esc(it.name) + '）' : '') + 'の詳細" style="--t:var(--t-' + (t || 'none') + ')">' + (p.mega ? '<span class="mgb">MEGA</span>' : '') + (hasSet ? '<span class="dot" title="詳細あり"></span>' : '') + (id ? '<img src="' + iconUrl(id) + '" alt="" loading="lazy" width="60" height="60">' : '<span class="noimg">?</span>') + (it && it.url ? '<img class="itm" src="' + esc(it.url) + '" alt="" title="' + esc(it.name) + '" loading="lazy" onerror="this.remove()">' : '') + '<span class="nm">' + esc(p.name) + '</span>' + popHTML(b, i, p) + '</div>';
+    return '<div class="pk' + (q && p.name.includes(q) ? ' hit' : '') + '" data-b="' + esc(b.id) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="' + esc(p.name) + (it ? '（' + esc(it.name) + '）' : '') + 'の詳細" style="--t:var(--t-' + (t || 'none') + ')">' + (p.mega ? '<span class="mgb">MEGA</span>' : '') + (hasSet ? '<span class="dot" title="詳細あり"></span>' : '') + (id ? '<img src="' + iconUrl(id) + '" alt="" loading="lazy" width="60" height="60">' : '<span class="noimg">?</span>') + (it && it.url ? '<img class="itm" src="' + esc(it.url) + '" alt="" title="' + esc(it.name) + '" loading="lazy" onerror="this.remove()">' : '') + '<span class="nm">' + esc(p.name) + '</span></div>';
   }).join('') + '</div>';
 }
 
@@ -379,7 +442,7 @@ function monHTML(m, q){
 }
 function matches(b,q){ if(!q) return true; const extra = (b.sets||[]).map(function(s){ return s ? [s.item,s.ability,s.nature].concat(s.moves||[]).join(" ") : ""; }); return [b.title,b.who,b.grp].concat(b.mons||[], extra).join(" ").includes(q); }
 function renderLegend(){
-  $("#legend").innerHTML = '<span class="hint">アイコンにカーソルを合わせる（スマホはタップ）と、持ち物・特性・性格・技・能力値が表示されます。</span>';
+  $("#legend").innerHTML = '<span class="hint">アイコンにカーソルを合わせる（スマホはタップ）と、タイプ・特性・性格・持ち物・技・能力値が表示されます。⇄ でメガシンカ前後を切り替えられます。</span>';
 }
 function renderHeader(){
   $("#stReg").textContent = DATA.regulation || "—";
@@ -524,6 +587,7 @@ async function init(){
     const get = async p => { try{ const r = await fetch(p + "?t=" + Date.now(), {cache:"no-store"}); return r.ok ? await r.json() : null; }catch(e){ return null; } };
     const [d, g, im, ch, ic] = await Promise.all([get("data.json"), get("regs.json"), get("items.json"), get("changes.json"), get("icons.json")]);
     /* icons.json は icons.py が自動で作る対応表。上の表に無い名前だけを補う */
+    if(ic) setDex(ic);
     if(ic) [[DEX,ic.dex],[FORM_ID,ic.form],[MEGA_ID,ic.mega],[TYPE_OF,ic.type]].forEach(([to,from]) => Object.keys(from||{}).forEach(k => { if(!Object.prototype.hasOwnProperty.call(to,k)) to[k] = from[k]; }));
     if(im && im.items){ ITEMS = im; ITEMS.alias = ITEMS.alias || {}; ITEMS.mega = ITEMS.mega || {}; Object.keys(im.items).forEach(n => { if(!STONE[im.items[n]]) STONE[im.items[n]] = n; }); }
     if(ch) CHG = ch;
@@ -536,9 +600,17 @@ async function init(){
   }catch(e){ /* オフライン時は埋め込みデータで表示 */ }
 }
 
+["mouseover","focusin"].forEach(ev => document.addEventListener(ev, e => { const pk = e.target.closest && e.target.closest(".pk:not(.txt)"); if(pk && !e.target.closest(".pop") && !(e.relatedTarget && pk.contains(e.relatedTarget))) showPop(pk); }));
+document.addEventListener("keydown", e => { if((e.key==="Enter"||e.key===" ") && e.target.matches && e.target.matches(".pk:not(.txt)")){ e.preventDefault(); e.target.click(); } });
 document.addEventListener("click", e => {
+  const sw = e.target.closest(".swap");
+  if(sw){
+    const pk = sw.closest(".pk"), el = sw.closest(".pop"), b = (DATA.builds||[]).find(x=>x.id===pk.dataset.b);
+    el.dataset.mega = el.dataset.mega ? "" : "1"; el.innerHTML = popInner(b, +pk.dataset.i, parseMon(b.mons[+pk.dataset.i]), !!el.dataset.mega); pk.classList.add("open");
+    const n = el.querySelector(".swap"); if(n) n.focus({preventScroll:true}); return;
+  }
   const pk = e.target.closest(".pk:not(.txt)");
-  if(pk && !e.target.closest(".pop")){ const was = pk.classList.contains("open"); document.querySelectorAll(".pk.open").forEach(x=>x.classList.remove("open")); if(!was) pk.classList.add("open"); return; }
+  if(pk && !e.target.closest(".pop")){ const was = pk.classList.contains("open"); document.querySelectorAll(".pk.open").forEach(x=>x.classList.remove("open")); if(!was){ pk.classList.add("open"); showPop(pk); } return; }
   if(!e.target.closest(".pop")) document.querySelectorAll(".pk.open").forEach(x=>x.classList.remove("open"));
   const st = e.target.closest(".star");
   if(st && store){

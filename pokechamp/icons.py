@@ -4,6 +4,8 @@
 使い方（リポジトリのルートで）: python3 pokechamp/icons.py
 
 - icons.json … ポケモンの日本語名 → 画像番号・タイプ（通常の姿、リージョンフォーム、メガシンカ）
+  ほかに、カーソルを合わせたときの表示に使う p（画像番号 → タイプ|種族値|メガの特性）、
+  moves（技 → タイプ）、natures（性格 → 上がる能力と下がる能力）。この3つは毎回作り直す
 - items.json … 持ち物の日本語名 → 画像名、メガ後の名前 → メガストーン（alias は変更しない）
 既存の行は変えず、足りない分だけ足す。画像が実在するものだけを足す。
 通信に失敗したときは何も書き換えない（翌週の実行で追いつく）。
@@ -73,9 +75,10 @@ def ja_names(rs, key):
 
 
 def main():
-    files = ['pokemon', 'pokemon_species_names', 'pokemon_types', 'types', 'items', 'item_names']
+    files = ['pokemon', 'pokemon_species_names', 'pokemon_types', 'types', 'items', 'item_names', 'pokemon_stats',
+             'pokemon_abilities', 'ability_names', 'moves', 'move_names', 'natures', 'nature_names']
     try:
-        with cf.ThreadPoolExecutor(7) as x:
+        with cf.ThreadPoolExecutor(14) as x:
             raw = dict(zip(files + ['ps'], x.map(get, [CSV + f + '.csv' for f in files] + [PS])))
         if any(v is None for v in raw.values()):
             raise RuntimeError('取得できないファイル: ' + ', '.join(k for k, v in raw.items() if v is None))
@@ -150,6 +153,7 @@ def main():
     have = set(items['items'].values())
     add_m = [(n, s) for n, s in new_mega if s in have]
     items['mega'].update(add_m)
+    icons.update(details(raw, tname))
     icons['type'] = {k: v for k, v in icons['type'].items() if v}
     save('icons.json', icons)
     save('items.json', items)
@@ -157,6 +161,30 @@ def main():
     if n0 and n0 < 40:
         print('  ポケモン:', '、'.join(n for (t, n, i), ok in zip(todo, ok_p) if ok))
     report()
+
+
+def details(raw, tname):
+    types, stats, abil = {}, {}, {}
+    for r in rows(raw['pokemon_types']):
+        types.setdefault(r['pokemon_id'], {})[int(r['slot'])] = tname[r['type_id']]
+    for r in rows(raw['pokemon_stats']):
+        stats.setdefault(r['pokemon_id'], {})[int(r['stat_id'])] = r['base_stat']
+    aname = ja_names(rows(raw['ability_names']), 'ability_id')
+    for r in rows(raw['pokemon_abilities']):
+        abil.setdefault(r['pokemon_id'], aname.get(r['ability_id'], ''))
+    p = {}
+    for r in rows(raw['pokemon']):
+        i = r['id']
+        if i in types and len(stats.get(i, {})) >= 6:
+            v = [','.join(types[i][k] for k in sorted(types[i])), ','.join(stats[i][k] for k in range(1, 7))]
+            if '-mega' in r['identifier'] and abil.get(i):
+                v.append(abil[i])
+            p[i] = '|'.join(v)
+    mt = {r['id']: tname[r['type_id']] for r in rows(raw['moves'])}
+    moves = {n: mt[i] for i, n in ja_names(rows(raw['move_names']), 'move_id').items() if i in mt}
+    key = {'1': 'H', '2': 'A', '3': 'B', '4': 'C', '5': 'D', '6': 'S'}
+    nat = {r['id']: key[r['increased_stat_id']] + key[r['decreased_stat_id']] for r in rows(raw['natures'])}
+    return {'p': p, 'moves': moves, 'natures': {n: nat[i] for i, n in ja_names(rows(raw['nature_names']), 'nature_id').items()}}
 
 
 def consts():
