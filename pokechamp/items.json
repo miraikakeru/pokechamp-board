@@ -362,7 +362,8 @@
 "レッドカード": "red-card",
 "レンブのみ": "rowap-berry",
 "ロゼルのみ": "roseli-berry",
-"ロメのみ": "hondew-berry"
+"ロメのみ": "hondew-berry",
+"ウブのみ": "grepa-berry"
 },
 "mega": {
 "フシギバナ": "venusaurite",
@@ -452,7 +453,12 @@
 "ニャオニクス♀": "meowsticite",
 "ニャオニクス♂": "meowsticite",
 "カラマネロ": "malamarite",
-"タイレーツ": "falinksite"
+"タイレーツ": "falinksite",
+"チリーン": "chimechite",
+"ケケンカニ": "crabominite",
+"ルチャブル": "hawluchanite",
+"ゼラオラ": "zeraorite",
+"ジガルデ": "zygardite"
 },
 "alias": {
 "さらさら岩": "さらさらいわ",

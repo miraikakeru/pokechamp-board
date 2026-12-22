@@ -522,7 +522,9 @@ async function init(){
   useLocal("このChrome内に保存中");
   try{
     const get = async p => { try{ const r = await fetch(p + "?t=" + Date.now(), {cache:"no-store"}); return r.ok ? await r.json() : null; }catch(e){ return null; } };
-    const [d, g, im, ch] = await Promise.all([get("data.json"), get("regs.json"), get("items.json"), get("changes.json")]);
+    const [d, g, im, ch, ic] = await Promise.all([get("data.json"), get("regs.json"), get("items.json"), get("changes.json"), get("icons.json")]);
+    /* icons.json は icons.py が自動で作る対応表。上の表に無い名前だけを補う */
+    if(ic) [[DEX,ic.dex],[FORM_ID,ic.form],[MEGA_ID,ic.mega],[TYPE_OF,ic.type]].forEach(([to,from]) => Object.keys(from||{}).forEach(k => { if(!Object.prototype.hasOwnProperty.call(to,k)) to[k] = from[k]; }));
     if(im && im.items){ ITEMS = im; ITEMS.alias = ITEMS.alias || {}; ITEMS.mega = ITEMS.mega || {}; Object.keys(im.items).forEach(n => { if(!STONE[im.items[n]]) STONE[im.items[n]] = n; }); }
     if(ch) CHG = ch;
     if(g && Array.isArray(g.regs)){ REGS = g.regs; REG_EX = g.exceptions || []; }

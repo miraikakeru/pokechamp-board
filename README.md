@@ -28,3 +28,5 @@
 
 - `pokechamp/changes.json` … レギュごとの追加・変更点（メガシンカ、ポケモン、持ち物、調整、ルール、出典）。ここにあるレギュだけ「追加・変更点」ボタンが出ます。
 - `pokechamp/items.json` … 持ち物の日本語名と画像（PokeAPI）の対応表。`alias` は表記ゆれ、`mega` はメガシンカ後の名前とメガストーンの対応です。構築の `sets[].item` が載っていれば、アイコンの右上に自動で表示します。
+- `pokechamp/icons.json` … ポケモン名と画像番号・タイプの対応表。`index.html` の表に無い名前を補います。
+- `pokechamp/icons.py` … `icons.json` と `items.json` を PokeAPI の公開データから更新するスクリプト。毎週の自動更新が実行するので、新しいポケモン・メガシンカ・持ち物の画像は自動で増えます。
