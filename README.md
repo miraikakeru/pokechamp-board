@@ -15,6 +15,7 @@
 - `/events/` … おでかけイベントボード（小平から電車・車でおおむね90分以内のお祭り・花火、グルメフェス、音楽フェス、家族向けイベント。データは `events/data.json`、毎週土曜3時に自動更新）
 - `/boardgames/` … おうちボードゲーム棚（家にあるボードゲームの一覧。人数・重さ・時間・ジャンルで絞り込み・並べ替え、ルール要約と遊び方動画。データは `boardgames/data.json`）
 - `/kakeibo/` … 今月の支払い（家計簿スプレッドシートを Apps Script 経由で表示・現金払いを入力。家計データはリポジトリに置かない。合言葉が必要）
+  - カード明細の取込・要確認は `kakeibo/csv.js`（CSVの読み取り）と `kakeibo/gas/import.gs`（Apps Script に追加するファイル。導入手順は先頭のコメント）。Apps Script に追加するまで、サイトには取込・要確認のタブは出ない
 - ボードのデータは `pokechamp/data.json`。毎週土曜1時の自動更新はこの `pokechamp/data.json` を書き換えます。
 - favicon・アイコン・`manifest.webmanifest` はルートに置き、ボードから `../` で参照しています。
 
