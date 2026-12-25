@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:10:37+09:00",
+ "updatedAt": "2026-12-26T01:08:03+09:00",
  "regulation": "M-D（12/2〜3/3）",
  "season": "M-9（12/2〜1/6）",
  "notes": {
@@ -10,7 +10,7 @@
   },
   "double": {
    "rank": "M-9ダブル（12/2〜1/6）は開催中です。シーズン終了後に、最終300位以内の構築を追加します。M-8までの最終結果は、上のレギュ切り替えで「M-C」を選ぶと見られます。",
-   "tourney": "M-Dの大会は、シンガポールのプレミアボールリーグ（12/12、Jude Leeがメガフラエッテ＋メガガブリアスで優勝）、Victory Road主催のオンライン大会2つ、Maddo's Cup #14（12/12・282人、AdityaKSがメガサーナイト＋メガゲンガーにレジドラゴとテラキオンを合わせて優勝）を載せています。オンライン大会ではゴリランダーが多く、新しく解禁されたレジドラゴ・コバルオン・ヒードランも上位に入りました。シンガポールは、結果ページで6体を確認できた4名だけです。グローバルチャレンジⅢ（12/25-28）は結果公開後に追加します。",
+   "tourney": "M-Dの大会は、海外オンラインのShaymin's Xmas Showdown（12/21・422人）を新しく載せました。cyanVGがメガボーマンダ＋ヒードランで優勝し、準優勝はエルフーンとレジドラゴを使ったメガリザードンY＋メガメタグロスです。上位8名ではオオニューラが6名、ゴリランダーとドドゲザン、イダイトウが4名ずつと多めでした。ほかに、シンガポールのプレミアボールリーグ（12/12、Jude Leeがメガフラエッテ＋メガガブリアスで優勝。6体を確認できた4名だけ）、Victory Road主催のオンライン大会2つ、Maddo's Cup #14、国内のくろたま山オンライン（チーム戦）の優勝メンバーの構築を載せています。グローバルチャレンジⅢ（12/25-28）は開催中です。結果公開後に追加します。",
    "offline": "M-Dのオフ会は、結果と構築が公開されたら追加します。"
   }
  },
@@ -15507,6 +15507,349 @@
    ],
    "detail": "partial",
    "detailAt": "2026-12-25"
+  },
+  {
+   "id": "s-mcs2612-9",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "9位",
+   "sub": "",
+   "title": "クレッフィ+ポットデス+メガミミロップ構築",
+   "who": "ちょうろう",
+   "mons": [
+    "クレッフィ",
+    "ポットデス",
+    "*ミミロップ",
+    "*ピクシー",
+    "*ギャラドス",
+    "スコヴィラン"
+   ],
+   "url": "https://note.com/chooroooo777/n/n08574343b038",
+   "src": "note"
+  },
+  {
+   "id": "s-mcs2612-33",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "33位",
+   "sub": "1805",
+   "title": "波動霊撃ルカイダイ",
+   "who": "みこ",
+   "mons": [
+    "ブリジュラス",
+    "*ルカリオZ",
+    "イダイトウ",
+    "ミミッキュ",
+    "マスカーニャ",
+    "*スターミー"
+   ],
+   "url": "https://eff4dckeqm1cwsf.hatenablog.com/entry/2026/12/22/193928",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "s-mcs2612-40",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "40位",
+   "sub": "1802",
+   "title": "メガグソクムシャ＋メガバシャーモ",
+   "who": "SSR",
+   "mons": [
+    "*グソクムシャ",
+    "カバルドン",
+    "*バシャーモ",
+    "ゲッコウガ",
+    "ミミッキュ",
+    "ラティオス"
+   ],
+   "url": "https://note.com/ssr1278/n/nc41fde951e42",
+   "src": "note"
+  },
+  {
+   "id": "s-mcs2612-54",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "54位",
+   "sub": "",
+   "title": "壁マフォクシーお荷物を抱えて",
+   "who": "カミホ",
+   "mons": [
+    "マフォクシー",
+    "アローラキュウコン",
+    "ガブリアス",
+    "イダイトウ",
+    "カビゴン",
+    "ルカリオ"
+   ],
+   "url": "https://kamipoke.hatenablog.com/entry/2026/12/22/171535",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "s-mcs2612-227",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "227位",
+   "sub": "",
+   "title": "メガメガニウム対面構築",
+   "who": "てけむ",
+   "mons": [
+    "*メガニウム",
+    "ガブリアス",
+    "バイバニラ",
+    "*カイリュー",
+    "ギルガルド",
+    "ミロカロス"
+   ],
+   "url": "https://pokesol.app/u/tkmomura0410/articles/f0fcd508be938135",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-291",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "291位",
+   "sub": "",
+   "title": "ニューラクルクルサイクル",
+   "who": "らぴす",
+   "mons": [
+    "オオニューラ",
+    "カバルドン",
+    "エンペルト",
+    "アシレーヌ",
+    "*メガニウム",
+    "*カイリュー"
+   ],
+   "url": "https://pokesol.app/u/sakutaro/articles/d9727bea30aaf852",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-397",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "397位",
+   "sub": "",
+   "title": "ヤミラミヤドキンラッシャの受け構築",
+   "who": "shoh_pokemon",
+   "mons": [
+    "ヘイラッシャ",
+    "*グソクムシャ",
+    "ヤドキング",
+    "*ヤミラミ",
+    "*フラエッテ",
+    "ガブリアス"
+   ],
+   "url": "https://pokesol.app/u/shoh_pokemon/articles/8f11dd3af278bacd",
+   "src": "ポケノート"
+  },
+  {
+   "id": "d-27-shaymin-xmas-1",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "1位",
+   "sub": "12-2",
+   "title": "メガボーマンダ＋ヒードラン",
+   "who": "cyanVG（インド）",
+   "mons": [
+    "*ボーマンダ",
+    "ヒードラン",
+    "ゴリランダー",
+    "オオニューラ",
+    "イダイトウ",
+    "ドドゲザン"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/cyanvg/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-2",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "2位",
+   "sub": "12-2",
+   "title": "メガリザードンY＋メガメタグロス",
+   "who": "Fizzy14（インド）",
+   "mons": [
+    "エルフーン",
+    "レジドラゴ",
+    "イエッサン♀",
+    "オオニューラ",
+    "*リザードンY",
+    "*メタグロス"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/fizzy14/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-3",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "3位",
+   "sub": "10-3",
+   "title": "メガメタグロス＋ペリッパー",
+   "who": "R3AL（インド）",
+   "mons": [
+    "ペリッパー",
+    "イダイトウ",
+    "ブリジュラス",
+    "オーロンゲ",
+    "*メタグロス",
+    "ガブリアス"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/r3al/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-4",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "4位",
+   "sub": "10-3",
+   "title": "メガボーマンダ",
+   "who": "Asteriio（チリ）",
+   "mons": [
+    "オオニューラ",
+    "*ボーマンダ",
+    "イダイトウ",
+    "ドドゲザン",
+    "ブリジュラス",
+    "アシレーヌ"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/asteriio/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-5",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "5位",
+   "sub": "10-2",
+   "title": "メガフラエッテ＋メガガブリアスZ",
+   "who": "MichaelderBeste（ドイツ）",
+   "mons": [
+    "*フラエッテ",
+    "ガオガエン",
+    "ゴリランダー",
+    "*ガブリアスZ",
+    "イダイトウ",
+    "オオニューラ"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/michaelderbeste/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-6",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "6位",
+   "sub": "9-3",
+   "title": "メガバンギラス＋メガムクホーク",
+   "who": "Magic_rana（イタリア）",
+   "mons": [
+    "*バンギラス",
+    "ドリュウズ",
+    "*ムクホーク",
+    "サーフゴー",
+    "ミロカロス",
+    "ヤバソチャ"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/magic_rana/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-7",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "7位",
+   "sub": "9-3",
+   "title": "メガフラエッテ＋メガガブリアス",
+   "who": "Vuultur（ポーランド）",
+   "mons": [
+    "ゴリランダー",
+    "オオニューラ",
+    "ガオガエン",
+    "*フラエッテ",
+    "ドドゲザン",
+    "*ガブリアス"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/vuultur/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-27-shaymin-xmas-8",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "Shaymin's Xmas Showdown（オンライン・422人・12/21）",
+   "date": "2026-12-21",
+   "place": "8位",
+   "sub": "9-3",
+   "title": "メガボーマンダ＋ヒードラン",
+   "who": "Gotou（日本）",
+   "mons": [
+    "*ボーマンダ",
+    "オオニューラ",
+    "ヒードラン",
+    "ドドゲザン",
+    "アシレーヌ",
+    "ゴリランダー"
+   ],
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/player/gotou/teamlist",
+   "src": "Limitless"
+  },
+  {
+   "id": "d-t-kurotama-md",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "くろたま山オンライン（チーム戦・レギュ M-D）",
+   "reg": "M-D",
+   "place": "優勝",
+   "sub": "",
+   "title": "ガチトリルガチャ構築",
+   "who": "サッソ ／ 3人チーム戦の優勝メンバー",
+   "mons": [
+    "ブリムオン",
+    "リキキリン",
+    "バクーダ",
+    "カクレオン",
+    "ネギガナイト",
+    "ザングース"
+   ],
+   "url": "https://note.com/poke_sasso1010/n/n6f4a64bf86ca",
+   "src": "note"
   }
  ]
 }
