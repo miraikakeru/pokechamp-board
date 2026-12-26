@@ -184,7 +184,7 @@ function kiClassify_(body) {
     }
     return months[ym];
   };
-  return rows.map((r, i) => {
+  const res = rows.map((r, i) => {
     const ym = kiYm_(r.date), rule = kiApplyRule_(rules, mids, r.shop, payer);
     const out = { date: r.date, shop: String(r.shop).trim(), amount: r.amount, ym: ym, detail: rule.detail, mid: rule.mid, kind: rule.kind, review: rule.state === '要確認' };
     if (exact[i]) return Object.assign(out, { state: 'dup' });
@@ -203,6 +203,19 @@ function kiClassify_(body) {
     }
     return Object.assign(out, { state: 'new' });
   });
+  kiMergeManual_(res, months);
+  return res;
+}
+/** 同じ日・同じ店の明細を1行にまとめて手入力していた場合（例: スマホ2台分）を見つける */
+function kiMergeManual_(res, months) {
+  const groups = {};
+  res.filter(r => r.state === 'new').forEach(r => { const k = r.date + kiNorm_(r.shop); (groups[k] = groups[k] || []).push(r); });
+  Object.values(groups).filter(g => g.length > 1).forEach(g => {
+    const m = months[g[0].ym], hand = kiFindManual_(m.free, { date: g[0].date, amount: g.reduce((s, r) => s + r.amount, 0) });
+    if (!hand) return;
+    m.free = m.free.filter(x => !hand.includes(x));
+    g.forEach(r => Object.assign(r, { state: 'manual', detail: hand.map(x => x.detail).join('、'), mid: hand[0].mid, kind: hand[0].kind, review: false }));
+  });
 }
 /** 手入力の行を探す。1件の支払いを2行に分けて入力した場合も見つける */
 function kiFindManual_(free, r) {
@@ -212,7 +225,7 @@ function kiFindManual_(free, r) {
   if (one) return [one];
   const same = near.filter(x => x.date === r.date);
   for (let i = 0; i < same.length; i++) for (let j = i + 1; j < same.length; j++)
-    if (same[i].amount + same[j].amount === r.amount && kiNorm_(same[i].detail).slice(0, 4) === kiNorm_(same[j].detail).slice(0, 4)) return [same[i], same[j]];
+    if (same[i].amount + same[j].amount === r.amount && (kiNorm_(same[i].detail).slice(0, 4) === kiNorm_(same[j].detail).slice(0, 4) || (same[i].kind === '固定費' && same[j].kind === '固定費'))) return [same[i], same[j]];
   return null;
 }
 
@@ -376,7 +389,7 @@ function kakeiboSaveAmazonOrders() {
     const kind = (msg.getSubject().match(/^(注文済み|発送済み)/) || [])[1];
     if (!kind || seen.has(msg.getId()) || !/@amazon\.co\.jp>?$/.test(msg.getFrom())) return;
     seen.add(msg.getId());
-    kiParseAmazon_(msg.getPlainBody()).forEach(o => add.push([msg.getId(), msg.getDate(), kind, o.order, kiText_(JSON.stringify(o.items)), o.total]));
+    kiParseAmazon_(msg.getPlainBody()).forEach(o => add.push([msg.getId(), msg.getDate(), kind, o.order, JSON.stringify(o.items), o.total]));
   }));
   kiLocked_(() => kiAppend_(KI.ORDERS, add));
   return add.length;
