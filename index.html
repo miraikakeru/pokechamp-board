@@ -11,7 +11,7 @@
 <link rel='preconnect' href='https://fonts.googleapis.com'>
 <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap'>
 <style>
-/* Layout: 棚に並んだ6つの置き物（押すと各ボードへ）→ いま見ておきたいこと → 絵のついたボード一覧 */
+/* Layout: 棚に並んだ7つの置き物（押すと各ボードへ）→ いま見ておきたいこと → 絵のついたボード一覧 */
 :root{--bg:#fbf3e4;--surface:#fffdf8;--ink:#2b211b;--muted:#75655a;--line:#e8dac3;--wood:#c58f58;--wood-2:#9a6a3c;--wall:#f5e6cb;--dot:#ead6b4;
   --f-d:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Zen Kaku Gothic New',sans-serif;--f-b:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#1b1613;--surface:#27201b;--ink:#f6ece0;--muted:#bda998;--line:#40352d;--wood:#8a6038;--wood-2:#5d3f24;--wall:#2a211a;--dot:#3a2e24;color-scheme:dark}}
@@ -30,7 +30,7 @@ h1 .em{display:inline-block;background:linear-gradient(transparent 68%,#ffc83d 6
 @media (prefers-color-scheme:dark){h1 .em{background:linear-gradient(transparent 68%,#a8730c 68% 94%,transparent 94%)}}
 .lead{margin:16px 0 0;color:var(--muted);max-width:32em}
 .shelf{display:grid;gap:22px}
-.tier{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;padding:0 14px 16px}
+.tier{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));position:relative;padding:0 14px 16px}
 .tier::after{content:'';position:absolute;left:0;right:0;bottom:0;height:16px;border-radius:4px;background:linear-gradient(var(--wood) 0 9px,var(--wood-2) 9px);box-shadow:0 12px 14px -8px rgba(60,35,10,.35)}
 .tier a{display:flex;flex-direction:column;align-items:center;min-width:0}
 .tier svg{width:min(100%,132px);aspect-ratio:1;display:block;transition:transform .25s cubic-bezier(.3,1.6,.5,1);transform-origin:50% 100%}
@@ -71,8 +71,8 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
 
 /* 色：--c は塗り（白文字が読める濃さ）、--t は文字 */
 .c-poke{--c:#12804c;--t:#0f6e41}.c-goods{--c:#1f6fd6;--t:#1a5fb8}.c-ai{--c:#7a48d8;--t:#6a3bc4}
-.c-event{--c:#cf4520;--t:#b83a18}.c-game{--c:#946200;--t:#805500}.c-pay{--c:#0c7c88;--t:#0a6a75}
-@media (prefers-color-scheme:dark){.c-poke{--t:#5fd29a}.c-goods{--t:#83b8ff}.c-ai{--t:#c0a2ff}.c-event{--t:#ff9d7d}.c-game{--t:#f2c14e}.c-pay{--t:#66d0da}}
+.c-event{--c:#cf4520;--t:#b83a18}.c-game{--c:#946200;--t:#805500}.c-pay{--c:#0c7c88;--t:#0a6a75}.c-sake{--c:#2f3f78;--t:#2f3f78}
+@media (prefers-color-scheme:dark){.c-poke{--t:#5fd29a}.c-goods{--t:#83b8ff}.c-ai{--t:#c0a2ff}.c-event{--t:#ff9d7d}.c-game{--t:#f2c14e}.c-pay{--t:#66d0da}.c-sake{--t:#a9b8f0}}
 @media (max-width:900px){
   .hero .in{grid-template-columns:1fr}.lead{max-width:none}
   .now{grid-template-columns:1fr}.boards{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -129,13 +129,18 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
     <path d='M74 42c3-10 12-14 20-12-1 8-1 15-3 22z' fill='#ea85a3'/><rect x='43' y='40' width='30' height='6' rx='3' fill='#9c3d5c'/>
     <rect x='95' y='66' width='20' height='24' rx='9' fill='#ea85a3'/><circle cx='102' cy='78' r='2.2' fill='#9c3d5c'/><circle cx='109' cy='78' r='2.2' fill='#9c3d5c'/><circle cx='86' cy='65' r='4' fill='#3b2030'/><circle cx='78' cy='78' r='6' fill='#f27c9f' opacity='.6'/>
   </symbol>
+  <symbol id='o-sake' viewBox='0 0 120 120'>
+    <path d='M32 8h28c3 0 4 3 3 6-3 9-3 17 3 25 9 11 14 22 14 38 0 18-5 32-12 43H24C17 109 12 95 12 77c0-16 5-27 14-38 6-8 6-16 3-25-1-3 0-6 3-6z' fill='#fffaf0'/><path d='M32 8h9c-2 14-2 24-8 34-9 13-11 24-10 38 1 16 5 29 11 40H24C17 109 12 95 12 77c0-16 5-27 14-38 6-8 6-16 3-25-1-3 0-6 3-6z' fill='#fff'/>
+    <path d='M30 30c10 4 22 4 32 0M13 92c21 7 45 7 66 0' fill='none' stroke='#4566c4' stroke-width='5'/><path d='M46 50c8 8 13 13 13 20a13 13 0 0 1-26 0c0-7 5-12 13-20z' fill='#4566c4'/>
+    <path d='M72 88h42l-5 26c-1 4-3 6-7 6H84c-4 0-6-2-7-6z' fill='#f4ead8'/><ellipse cx='93' cy='88' rx='21' ry='7' fill='#fffaf0'/><ellipse cx='93' cy='89' rx='16' ry='4.6' fill='#4566c4'/><ellipse cx='93' cy='89' rx='9' ry='2.6' fill='#fffaf0'/>
+  </symbol>
 </svg>
 
 <header class='hero'>
   <div class='in'>
     <div>
       <h1>安間の<br><span class='em'>好きなもの</span><br>まとめサイト</h1>
-      <p class='lead'>ポケモン、グッズ、AI、おでかけ、ボードゲーム。気になる情報を自動で集めて、棚に並べています。見たいものを選んでください。</p>
+      <p class='lead'>ポケモン、グッズ、AI、おでかけ、ボードゲーム、日本酒。気になる情報を自動で集めて、棚に並べています。見たいものを選んでください。</p>
     </div>
     <nav class='shelf' id='shelf' aria-label='ボードへの近道'></nav>
   </div>
@@ -144,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
   <div id='nowBox' hidden><h2>いま見ておきたいこと</h2><div class='now' id='now'></div></div>
   <div><h2>ボード一覧</h2><div class='boards' id='boards'></div></div>
 </main>
-<footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲームと家計簿を除く）。</div></footer>
+<footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲーム・家計簿・日本酒を除く）。</div></footer>
 
 <script src='assets/board.js?v=1'></script>
 <script>
@@ -171,12 +176,15 @@ const BOARDS = [
     bg:`<rect width='480' height='240' fill='#e9ab22'/><g>${Array.from({length:32},(_,i)=>{const x=i%8,y=i>>3;return (x+y)%2?`<rect x='${x*60}' y='${y*60}' width='60' height='60' fill='#f3c04a'/>`:''}).join('')}</g><g transform='rotate(-14 92 130)'><rect x='56' y='76' width='72' height='104' rx='9' fill='#fff'/><rect x='64' y='84' width='56' height='88' rx='5' fill='#1f6fd6'/><path d='m92 104 18 24-18 24-18-24z' fill='#ffd766'/></g><g transform='rotate(12 392 130)'><rect x='356' y='76' width='72' height='104' rx='9' fill='#fff'/><rect x='364' y='84' width='56' height='88' rx='5' fill='#12804c'/><circle cx='392' cy='128' r='18' fill='#fff'/></g>` },
   { title:'今月の支払い', short:'家計簿', c:'c-pay', obj:'o-pay', url:'kakeibo/', note:'合言葉で保護',
     desc:'月ごとの支払いをすぐ確認。先月との比較や、記録漏れのチェック、現金払いの入力もできます。',
-    bg:`<rect width='480' height='240' fill='#0c7c88'/><circle cx='240' cy='130' r='130' fill='#1592a0'/><g fill='#ffc83d'>${[[64,188],[64,174],[64,160],[112,188],[112,174],[372,188]].map(([x,y])=>`<rect x='${x-22}' y='${y}' width='44' height='12' rx='6' stroke='#b57e00' stroke-width='2'/>`).join('')}</g><path d='M352 40h78v128l-13-9-13 9-13-9-13 9-13-9-13 9z' fill='#fff'/><path d='M366 62h50M366 80h34M366 98h50M366 116h26' stroke='#9fd3d8' stroke-width='7' stroke-linecap='round'/><path d='M398 136h20' stroke='#cf4520' stroke-width='7' stroke-linecap='round'/><g fill='#8fe3d6'><rect x='40' y='96' width='18' height='42' rx='4'/><rect x='66' y='72' width='18' height='66' rx='4'/><rect x='92' y='52' width='18' height='86' rx='4'/></g>` }
+    bg:`<rect width='480' height='240' fill='#0c7c88'/><circle cx='240' cy='130' r='130' fill='#1592a0'/><g fill='#ffc83d'>${[[64,188],[64,174],[64,160],[112,188],[112,174],[372,188]].map(([x,y])=>`<rect x='${x-22}' y='${y}' width='44' height='12' rx='6' stroke='#b57e00' stroke-width='2'/>`).join('')}</g><path d='M352 40h78v128l-13-9-13 9-13-9-13 9-13-9-13 9z' fill='#fff'/><path d='M366 62h50M366 80h34M366 98h50M366 116h26' stroke='#9fd3d8' stroke-width='7' stroke-linecap='round'/><path d='M398 136h20' stroke='#cf4520' stroke-width='7' stroke-linecap='round'/><g fill='#8fe3d6'><rect x='40' y='96' width='18' height='42' rx='4'/><rect x='66' y='72' width='18' height='66' rx='4'/><rect x='92' y='52' width='18' height='86' rx='4'/></g>` },
+  { title:'ふたりの日本酒帖', short:'日本酒', c:'c-sake', obj:'o-sake', url:'sake/', note:'3,336銘柄',
+    desc:'全国の日本酒を甘口・辛口で検索。祐人と陽奈子がいつ飲んだかと、感想のメモを残せます。',
+    bg:`<rect width='480' height='240' fill='#2f3f78'/><circle cx='240' cy='124' r='104' fill='#3d5196'/><g fill='#f4d98a'><path d='M70 206V96M410 206V96' stroke='#d9b95c' stroke-width='5'/>${[0,1,2,3].map(i=>[70,410].map(x=>`<ellipse cx='${x-15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(32 ${x-15} ${104+i*22})'/><ellipse cx='${x+15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(-32 ${x+15} ${104+i*22})'/>`).join('')).join('')}<ellipse cx='70' cy='84' rx='7' ry='14'/><ellipse cx='410' cy='84' rx='7' ry='14'/></g><rect y='206' width='480' height='34' fill='#222e5c'/>` }
 ];
 const $ = s => document.querySelector(s);
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';');
-const tier = a => `<div class='tier'>${a.map(b => `<a class='${b.c}' href='${b.url}' aria-label='${esc(b.title)}を開く'><svg viewBox='0 0 120 120' aria-hidden='true'><use href='#${b.obj}'/></svg><span>${esc(b.short)}</span></a>`).join('')}</div>`;
-$('#shelf').innerHTML = [0,3].map(i => tier(BOARDS.slice(i,i+3))).join('');
+const tier = a => `<div class='tier' style='--n:${a.length}'>${a.map(b => `<a class='${b.c}' href='${b.url}' aria-label='${esc(b.title)}を開く'><svg viewBox='0 0 120 120' aria-hidden='true'><use href='#${b.obj}'/></svg><span>${esc(b.short)}</span></a>`).join('')}</div>`;
+$('#shelf').innerHTML = [BOARDS.slice(0,4), BOARDS.slice(4)].map(tier).join('');
 $('#boards').innerHTML = BOARDS.map((b,i) => `<a class='board ${b.c}' href='${b.url}'>
   <div class='art'><svg viewBox='0 0 480 240' aria-hidden='true'>${b.bg}<ellipse cx='240' cy='214' rx='74' ry='9' fill='#000' opacity='.22'/><use href='#${b.obj}' x='158' y='46' width='168' height='168'/></svg><span class='new' id='new${i}' hidden></span></div>
   <div class='txt'><h3>${esc(b.title)}</h3><p>${esc(b.desc)}</p><div class='meta'><span id='meta${i}'>${esc(b.note||'')}</span><span class='go'>開く →</span></div></div></a>`).join('');
