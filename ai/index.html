@@ -99,10 +99,24 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .star{border:1px solid var(--line);background:var(--surface);border-radius:8px;width:30px;height:30px;color:var(--muted);font-size:15px;line-height:1;flex:none}
 .star[aria-pressed='true']{color:var(--star);border-color:var(--star)}
 .empty{color:var(--muted);background:var(--surface);border:1.5px dashed var(--line);border-radius:12px;padding:20px;text-align:center}
+.tw{overflow:auto;max-height:80vh;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.tw table{border-collapse:separate;border-spacing:0;width:100%;min-width:860px;font-size:13px}
+.tw th,.tw td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.tw thead th{position:sticky;top:0;z-index:2;background:var(--sunk);white-space:nowrap;font-size:12px}
+.tw thead button{all:unset;cursor:pointer;font-weight:700}
+.tw thead button:focus-visible{outline:2px solid var(--accent)}
+.tw tbody th{position:sticky;left:0;z-index:1;background:var(--surface);min-width:150px;max-width:220px;border-right:1px solid var(--line)}
+.tw thead th:first-child{left:0;z-index:3}
+.tw tbody th a{color:var(--accent);text-decoration:none}.tw tbody th a:hover{text-decoration:underline}
+.tw small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.tw .num{font-family:var(--f-data);text-align:right;white-space:nowrap}
+.tw .star{width:28px;height:28px}
+.tag.warn{color:#fff;background:#c92a2a}
 .more{display:block;margin:10px auto 0;border:1px solid var(--line);background:var(--surface);color:var(--accent);border-radius:99px;padding:6px 18px;font-size:13px;font-weight:700}
 footer{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel='stylesheet' href='../assets/board.css?v=1'>
 </head>
 <body>
 <header class='band'>
@@ -126,15 +140,27 @@ footer{font-size:12px;color:var(--muted)}
   <div class='tabs' id='tabs' role='tablist' aria-label='分類'></div>
   <p class='hint' id='hint'></p>
   <div class='filters'>
+    <input id='q' type='search' placeholder='キーワードで絞り込み（例：Gemini、GPT、サブエージェント）' aria-label='キーワードで絞り込み'>
     <div class='row' id='rowProd' hidden><span class='lbl'>対象</span></div>
     <div class='row' id='rowMaker' hidden><span class='lbl'>会社</span></div>
     <div class='row' id='rowBrand' hidden><span class='lbl'>シリーズ</span></div>
-    <div class='row' id='rowStat'><span class='lbl'>表示</span><input id='q' type='search' placeholder='キーワードで絞り込み（例：Gemini、GPT、サブエージェント）' aria-label='キーワードで絞り込み'></div>
+    <div class='row' id='rowTopic' hidden><span class='lbl'>テーマ</span></div>
+    <div class='row' id='rowLevel' hidden><span class='lbl'>難しさ</span></div>
+    <div class='row' id='rowKind' hidden><span class='lbl'>できること</span></div>
+    <div class='row' id='rowStat'><span class='lbl'>表示</span></div>
+  </div>
+  <section class='bx-due' id='due' hidden></section>
+  <div class='bx-bar'>
+    <span id='cnt' role='status'></span>
+    <button class='bx-link' id='clear' type='button' hidden>絞り込みを解除</button>
+    <span style='flex:1'></span>
+    <span class='bx-seg' id='view' role='group' aria-label='表示の切り替え' hidden><button type='button' data-v='table'>比較表</button><button type='button' data-v='card'>カード</button></span>
   </div>
   <div id='list'></div>
   <footer>内容は公開時点の情報です。機能や料金は変わることがあるので、使う前にリンク先で確認してください。お気に入り（☆）はこのブラウザに保存されます。</footer>
 </div>
 
+<script src='../assets/board.js?v=1'></script>
 <script>
 const CATS = [
   {k:'all', label:'すべて', hint:'新しい情報から順に、分類ごとに並べています。'},
@@ -147,7 +173,7 @@ const CATS = [
 const PRODS = [{k:'all',label:'すべて'},{k:'claude',label:'Claude（アプリ）'},{k:'code',label:'Claude Code'},{k:'api',label:'API・開発者向け'}];
 const PRODNAME = {claude:'Claude', code:'Claude Code', api:'API'};
 const MAKER_ORDER = ['Anthropic','OpenAI','Google','xAI','Meta','Microsoft','Apple','Amazon','Mistral','DeepSeek','Alibaba','Moonshot','Zhipu','Black Forest Labs','Midjourney','Runway','Kuaishou','ByteDance','Suno','ElevenLabs'];
-const STATS = [{k:'all',label:'すべて'},{k:'new',label:'新着（14日以内）'},{k:'fav',label:'★ お気に入り'}];
+const STATS = [{k:'all',label:'すべて'},{k:'add',label:'今回の更新で追加・変更'},{k:'new',label:'新着（14日以内）'},{k:'fav',label:'★ お気に入り'}];
 const WD = ['日','月','火','水','木','金','土'];
 const PAGE = 24;
 
@@ -155,7 +181,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s==null?'':s).replace(/[&<>'\x22]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\x22':'&quot;','\'':'&#39;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? String(u) : '#';
 const WATCH = ['Muse'];
-const state = {cat:'all', prod:'all', maker:'all', brand:'all', stat:'all', q:''};
+const state = {cat:'all', prod:'all', maker:'all', brand:'all', topic:'all', level:'all', kind:'all', stat:'all', q:'', view:'table', sort:'', dir:1};
 const shown = {};
 let DATA = {items:[]};
 let favs = new Set();
@@ -167,6 +193,21 @@ function setHash(){ const p=[]; if(state.cat!=='all') p.push(state.cat); if(stat
 function daysAgoJST(n){ const d = new Date(Date.now()+9*3600e3-n*864e5); return d.toISOString().slice(0,10); }
 function isRecent(it){ if(it.cat==='guide') return (it.addedAt||'') >= daysAgoJST(14); const d = it.date || it.addedAt || ''; return d >= daysAgoJST(14); }
 function isNew(it){ return (DATA.lastRun && (DATA.lastRun.added||[]).includes(it.id)); }
+function isChanged(it){ return (DATA.lastRun && (DATA.lastRun.changed||[]).includes(it.id)); }
+/* モデル比較表：price・points の文章から数字を読み取る。読み取れないものは原文をそのまま出す */
+function priceOf(it){ const m=/^(?:テキスト )?入力 \$([\d.]+)／出力 \$([\d.]+)/.exec(it.price||''); return m ? {i:+m[1], o:+m[2], plain:/^入力 \$[\d.]+／出力 \$[\d.]+（100万トークンあたり）$/.test(it.price)} : null; }
+function ctxOf(it){
+  const s=[...(it.points||[]), it.desc||''].join('\n'), m=/コンテキスト(?:長)?(?:は|が)?\s*(?:約|最大)?\s*([\d.,]+)\s*(万|K)?\s*トークン(?!超)/.exec(s) || /([\d.,]+)\s*(万|K)?\s*トークンの(?:長い)?コンテキスト/.exec(s);
+  return m ? Math.round(parseFloat(m[1].replace(/,/g,''))*(m[2]==='万'?1e4:m[2]==='K'?1e3:1)) : null;
+}
+const ctxTxt = n => n==null ? '—' : n>=1e4 ? '約'+(Math.round(n/1e3)/10)+'万' : n.toLocaleString('ja-JP');
+// 提供終了日・料金の期限（「2026-12-31まで」など）
+function limitOf(it){
+  const t=Board.today(), a=/提供終了予定\s*(\d{4}-\d{2}-\d{2})/.exec(it.status||''), b=/(\d{4}-\d{2}-\d{2})まで/.exec(it.price||'');
+  if(a) return {date:a[1], note:'提供終了', past:a[1]<t};
+  if(b) return {date:b[1], note:'料金の期限', past:b[1]<t};
+  return null;
+}
 const hasProd = c => c==='guide' || c==='update' || c==='tips';
 const hasMaker = c => c==='other' || c==='model';
 const hasBrand = c => c==='all' || hasMaker(c);
@@ -177,20 +218,26 @@ function match(it){
   if(hasProd(state.cat) && state.prod!=='all' && it.prod!==state.prod) return false;
   if(hasMaker(state.cat) && state.maker!=='all' && makerOf(it)!==state.maker) return false;
   if(hasBrand(state.cat) && state.brand!=='all' && it.brand!==state.brand) return false;
+  if(state.cat==='guide' && state.topic!=='all' && it.topic!==state.topic) return false;
+  if(state.cat==='tips' && state.level!=='all' && it.level!==state.level) return false;
+  if(state.cat==='model' && state.kind!=='all' && !(it.kind||[]).includes(state.kind)) return false;
+  if(state.stat==='add' && !isNew(it) && !isChanged(it)) return false;
   if(state.stat==='new' && !isRecent(it)) return false;
   if(state.stat==='fav' && !favs.has(it.id)) return false;
-  if(state.q){ const t=[it.title,it.desc,(it.points||[]).join(' '),it.maker,it.brand,it.src,it.level,it.kind&&it.kind.join(' '),it.avail,it.price,it.topic,PRODNAME[it.prod]].join(' '); if(!t.toLowerCase().includes(state.q.toLowerCase())) return false; }
+  if(state.q){ const t=[it.title,it.desc,(it.points||[]).join(' '),it.maker,it.brand,it.src,it.level,it.kind&&it.kind.join(' '),it.avail,it.price,it.topic,PRODNAME[it.prod]].join(' '); if(!Board.hit(t, state.q)) return false; }
   return true;
 }
 function pills(el, list, key, counts){
+  const sx = el.scrollLeft, had = el.contains(document.activeElement);
   el.querySelectorAll('.pill').forEach(p=>p.remove());
   list.forEach(o => {
     const b = document.createElement('button');
     b.type='button'; b.className='pill'; b.dataset.k=o.k; b.setAttribute('aria-pressed', String(state[key]===o.k));
     b.innerHTML = esc(o.label) + (counts && counts[o.k]!=null ? ` <span class='n'>${counts[o.k]}</span>` : '');
     b.addEventListener('click', () => { state[key]=o.k; if(key==='maker') state.brand='all'; if(key==='brand') setHash(); render(); });
-    if(key==='stat') el.insertBefore(b, $('#q')); else el.appendChild(b);
+    el.appendChild(b);
   });
+  el.scrollLeft = sx; if(had){ const on = el.querySelector('[aria-pressed="true"]'); if(on) on.focus({preventScroll:true}); }
 }
 function tabs(counts){
   const el = $('#tabs'); el.innerHTML='';
@@ -199,7 +246,7 @@ function tabs(counts){
     b.type='button'; b.className='tab'; b.setAttribute('role','tab'); b.setAttribute('aria-selected', String(state.cat===o.k));
     if(o.c) b.style.setProperty('--c', o.c);
     b.innerHTML = (o.c?'<span class=\x22dot\x22></span>':'') + esc(o.label) + ` <span class='n'>${counts[o.k]||0}</span>`;
-    b.addEventListener('click', () => { state.cat=o.k; state.prod='all'; state.maker='all'; if(!hasBrand(o.k)) state.brand='all'; setHash(); render(); });
+    b.addEventListener('click', () => { state.cat=o.k; state.prod='all'; state.maker='all'; state.topic='all'; state.level='all'; state.kind='all'; state.sort=''; if(!hasBrand(o.k)) state.brand='all'; setHash(); render(); });
     el.appendChild(b);
   });
 }
@@ -215,16 +262,31 @@ function card(it){
   const who = hasMaker(it.cat) ? [makerOf(it), it.brand].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i) : (PRODNAME[it.prod]?[PRODNAME[it.prod]]:[]);
   const pts = (it.points||[]).filter(Boolean).slice(0, it.cat==='guide'?8:5);
   const kinds = (it.kind||[]).filter(Boolean).slice(0,5);
-  const spec = [['使える場所',it.avail],['API料金',it.price],['状態',it.status]].filter(x=>x[1]);
-  return `<article class='card' style='--c:${c?c.c:'var(--accent)'}'>
+  const lim = limitOf(it);
+  const spec = [['使える場所',it.avail],['API料金',it.price||(it.cat==='model'?'掲載なし（公式で確認）':'')],['状態',it.status]].filter(x=>x[1]);
+  return `<article class='card' data-card='${esc(it.id)}' style='--c:${c?c.c:'var(--accent)'}'>
     ${dateBlock(it)}
-    <div class='tags'><span class='tag cat'>${esc(c?c.label:'')}</span>${who.map(w=>`<span class='tag prod'>${esc(w)}</span>`).join('')}${it.topic?`<span class='tag'>${esc(it.topic)}</span>`:''}${kinds.map(k=>`<span class='tag'>${esc(k)}</span>`).join('')}${it.level?`<span class='tag'>${esc(it.level)}</span>`:''}${isNew(it)?`<span class='tag new'>NEW</span>`:''}</div>
+    <div class='tags'><span class='tag cat'>${esc(c?c.label:'')}</span>${who.map(w=>`<span class='tag prod'>${esc(w)}</span>`).join('')}${it.topic?`<span class='tag'>${esc(it.topic)}</span>`:''}${kinds.map(k=>`<span class='tag'>${esc(k)}</span>`).join('')}${it.level?`<span class='tag'>${esc(it.level)}</span>`:''}${isNew(it)?`<span class='tag new'>NEW</span>`:isChanged(it)?`<span class='tag prod'>更新</span>`:''}${lim?`<span class='tag warn'>${lim.note}${lim.past?'：過ぎました':' '+esc(Board.left(lim.date))}</span>`:''}</div>
     <div class='title'>${esc(it.title)}</div>
     ${it.desc?`<p class='desc'>${esc(it.desc)}</p>`:''}
     ${pts.length?`<ul class='pts'>${pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
     ${spec.length?`<dl class='spec'>${spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}</dl>`:''}
     <div class='foot'><span>出典：${esc(it.src)}</span><span style='display:flex;gap:8px;align-items:center'><a href='${esc(safeUrl(it.url))}' target='_blank' rel='noopener'>詳しく見る ↗</a><button class='star' type='button' data-id='${esc(it.id)}' aria-pressed='${on}' aria-label='${on?'お気に入りから外す':'お気に入りに保存'}'>${on?'★':'☆'}</button></span></div>
   </article>`;
+}
+function sortRows(list){
+  const v = {title:i=>i.title, maker:i=>makerRank(makerOf(i)), date:i=>i.date||'', i:i=>(priceOf(i)||{}).i, o:i=>(priceOf(i)||{}).o, ctx:ctxOf}[state.sort];
+  if(!v) return list.sort((a,b)=>makerRank(makerOf(a))-makerRank(makerOf(b)) || makerOf(a).localeCompare(makerOf(b)) || byDate(a,b));
+  return list.sort((a,b)=>{ const x=v(a), y=v(b), nx=x==null||x==='', ny=y==null||y===''; if(nx||ny) return nx-ny; return state.dir*(typeof x==='number' ? x-y : String(x).localeCompare(String(y),'ja')); });
+}
+function table(list){
+  const th=(k,l,c)=>`<th scope='col' class='${c||''}' aria-sort='${state.sort===k?(state.dir>0?'ascending':'descending'):'none'}'><button type='button' data-sort='${k}'>${l}${state.sort===k?(state.dir>0?' ▲':' ▼'):' ↕'}</button></th>`;
+  return `<div class='tw' tabindex='0' role='region' aria-label='モデル比較表'><table><thead><tr>${th('title','モデル')}${th('maker','会社')}${th('i','入力 $','num')}${th('o','出力 $','num')}${th('ctx','コンテキスト','num')}${th('date','公開')}<th scope='col'>できること</th><th scope='col'>使える場所</th><th scope='col'>状態</th><th scope='col'>☆</th></tr></thead><tbody>${list.map(it=>{
+    const p=priceOf(it), l=limitOf(it), on=favs.has(it.id);
+    const raw=it.price?`<small>${esc(it.price)}</small>`:'';
+    return `<tr data-card='${esc(it.id)}'><th scope='row'><a href='${esc(safeUrl(it.url))}' target='_blank' rel='noopener'>${esc(it.title)}</a>${isNew(it)?` <span class='tag new'>NEW</span>`:''}</th><td>${esc(makerOf(it))}</td>`
+      + (p ? `<td class='num'>${p.i}</td><td class='num'>${p.o}</td>` : `<td colspan='2'>${raw||'—'}</td>`)
+      + `<td class='num'>${ctxTxt(ctxOf(it))}</td><td class='num'>${esc((it.date||'—').replace(/-/g,'.'))}</td><td>${esc((it.kind||[]).join('・'))}</td><td>${esc(it.avail||'—')}${p&&!p.plain?`<small>料金の条件：${esc(it.price)}</small>`:''}</td><td>${l?`<span class='tag warn'>${esc(l.note)} ${esc(l.date.slice(2).replace(/-/g,'.'))}</span>`:esc(it.status||'—')}</td><td><button class='star' type='button' data-id='${esc(it.id)}' aria-pressed='${on}' aria-label='${esc(it.title)}を${on?'お気に入りから外す':'お気に入りに保存'}'>${on?'★':'☆'}</button></td></tr>`; }).join('')}</tbody></table></div><p class='bx-cap'>入力・出力は100万トークンあたりの米ドルです。見出しを押すと並べ替えできます。コンテキストは掲載文から読み取った値で、書かれていないものは「—」です。</p>`;
 }
 const byDate = (a,b) => (b.date||b.addedAt||'').localeCompare(a.date||a.addedAt||'');
 const byGuide = (a,b) => (a.order??999)-(b.order??999) || (a.title||'').localeCompare(b.title||'','ja');
@@ -264,10 +326,24 @@ function render(){
     if(state.brand!=='all' && !bs.includes(state.brand)){ bs.unshift(state.brand); bc[state.brand]=0; }
     pills($('#rowBrand'), [{k:'all',label:'すべて'}, ...bs.map(b=>({k:b,label:(WATCH.includes(b)?'👀 ':'')+b}))], 'brand', bc);
   }
-  pills($('#rowStat'), STATS, 'stat', {new:items.filter(isRecent).length, fav:favs.size});
+  [['guide','topic','#rowTopic'],['tips','level','#rowLevel'],['model','kind','#rowKind']].forEach(([c,key,row]) => {
+    $(row).hidden = state.cat!==c; if(state.cat!==c) return;
+    const n={all:cc[c]||0}; items.filter(i=>i.cat===c).forEach(i=>[].concat(i[key]||[]).forEach(v=>n[v]=(n[v]||0)+1));
+    const ks=Object.keys(n).filter(k=>k!=='all'); if(key!=='level') ks.sort((a,b)=>n[b]-n[a]); else ks.sort((a,b)=>['初級','中級','上級'].indexOf(a)-['初級','中級','上級'].indexOf(b));
+    pills($(row), [{k:'all',label:'すべて'}, ...ks.map(k=>({k,label:k}))], key, n);
+  });
+  pills($('#rowStat'), STATS, 'stat', {add:items.filter(i=>isNew(i)||isChanged(i)).length, new:items.filter(isRecent).length, fav:items.filter(i=>favs.has(i.id)).length});
   const list = items.filter(match);
   let html = '';
-  if(state.cat==='all'){
+  const isTable = state.cat==='model' && state.view==='table';
+  $('#view').hidden = state.cat!=='model'; $('#view').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.v===state.view)));
+  $('#cnt').innerHTML = `<b>${list.length}</b>件 ／ 全${items.length}件`;
+  $('#clear').hidden = !(state.prod!=='all'||state.maker!=='all'||state.brand!=='all'||state.topic!=='all'||state.level!=='all'||state.kind!=='all'||state.stat!=='all'||state.q);
+  $('#due').innerHTML = state.cat==='all'||state.cat==='model' ? Board.due('期限のあるお知らせ','モデルの提供終了・料金の変更', list.map(i=>({i,l:limitOf(i)})).filter(x=>x.l && !x.l.past).sort((a,b)=>a.l.date.localeCompare(b.l.date)).map(x=>({id:x.i.id,date:x.l.date,title:x.i.title,note:x.l.note}))) : '';
+  $('#due').hidden = !$('#due').innerHTML;
+  if(isTable){
+    html = list.length ? table(sortRows(list)) : '';
+  }else if(state.cat==='all'){
     html = CATS.slice(1).map(c => section(c.k, c.label, c.c, list.filter(i=>i.cat===c.k).sort(c.k==='guide'?byGuide:byDate))).join('');
   }else if(hasMaker(state.cat) && state.maker==='all' && !state.q && state.stat==='all'){
     html = byMakerSections(cat, list);
@@ -285,12 +361,18 @@ function header(){
   if(lr && lr.summary){ $('#lastrun').hidden=false; $('#lastrun').innerHTML = `<b>前回の更新（${esc(lr.date)}）</b>：新着 ${(lr.added||[]).length}件・変更 ${(lr.changed||[]).length}件。${esc(lr.summary)}`; }
 }
 document.addEventListener('click', e => {
+  const j = e.target.closest('[data-jump]');
+  if(j){ if(!Board.jump(j.dataset.jump)){ state.cat='model'; setHash(); render(); Board.jump(j.dataset.jump); } return; }
+  const v = e.target.closest('#view button'); if(v){ state.view=v.dataset.v; render(); return; }
+  const h = e.target.closest('[data-sort]'); if(h){ const k=h.dataset.sort; if(state.sort===k) state.dir=-state.dir; else { state.sort=k; state.dir = k==='date'||k==='ctx' ? -1 : 1; } const x=$('.tw').scrollLeft; render(); $('.tw').scrollLeft=x; const nb=$(`[data-sort='${k}']`); if(nb) nb.focus({preventScroll:true}); return; }
+  if(e.target.closest('#clear')){ Object.assign(state,{prod:'all',maker:'all',brand:'all',topic:'all',level:'all',kind:'all',stat:'all',q:''}); $('#q').value=''; setHash(); render(); return; }
   const m = e.target.closest('.more');
   if(m){ const k=m.dataset.sec; shown[k]=(shown[k]||PAGE)+PAGE; render(); return; }
   const s = e.target.closest('.star'); if(!s) return;
   const id = s.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); render();
 });
 let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
+Board.topButton();
 render();
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); } }).catch(()=>{ $('#list').innerHTML=`<p class='empty'>データを読み込めませんでした。時間をおいて開き直してください。</p>`; });
 </script>
