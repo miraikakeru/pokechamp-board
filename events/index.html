@@ -329,7 +329,7 @@ let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout
 $("#sort").addEventListener("change", e => { state.sort=e.target.value; render(); });
 Board.topButton();
 render();
-fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
+fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); if(location.hash.length>1){ try{ Board.jump(decodeURIComponent(location.hash.slice(1))); }catch(e){} } } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
 </script>
 </body>
 </html>
