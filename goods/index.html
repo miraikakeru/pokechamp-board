@@ -47,6 +47,16 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .stat .k{font-size:10px;letter-spacing:.1em;color:var(--band-muted)}
 .stat .v{font-family:var(--f-data);font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
 
+/* 姉妹サイトへのリンク */
+.sis{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:14px;background:linear-gradient(100deg,#0f1340,#2a2f86);color:#fff;text-decoration:none;overflow:hidden}
+.sis svg{flex:none;width:76px;height:56px;display:block}
+.sis .tx{flex:1;min-width:0}
+.sis b{display:block;font-size:15.5px;line-height:1.4}
+.sis small{display:block;font-size:12.5px;line-height:1.55;color:#c9cbf2}
+.sis .go{flex:none;background:#f3dc8f;color:#1d1a3a;font-weight:700;font-size:13px;border-radius:99px;padding:6px 14px}
+.sis:hover .go{background:#fff}
+.sis:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (max-width:600px){.sis{gap:10px;padding:10px 12px 10px 8px}.sis svg{width:58px;height:44px}.sis b{font-size:14.5px}.sis .go{padding:5px 11px}}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 16px calc(48px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
 .lastrun{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--new);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
 .lastrun b{color:var(--ink)}
@@ -119,6 +129,11 @@ footer{font-size:12px;color:var(--muted)}
 
 <div class="wrap">
   <div class="lastrun" id="lastrun" hidden></div>
+  <a class="sis" href="https://miraikakeru.github.io/disney-goods-board/">
+    <svg viewBox="0 0 76 56" aria-hidden="true"><g fill="#f3dc8f"><path d="m10 8 1.5 3.5L15 13l-3.5 1.5L10 18l-1.5-3.5L5 13l3.5-1.5zM66 4l1.200 2.800L70 8l-2.800 1.200L66 12l-1.200-2.800L62 8l2.800-1.200z"/></g><path d="M38 4v7" stroke="#ff80ad" stroke-width="2"/><path d="M38 4h8l-2.5 2.5L46 9h-8z" fill="#ff80ad"/><path d="m38 10 8 14H30zM22 20l6 11H16zM54 20l6 11H48z" fill="#86a8ff"/><path d="M31 24h14v32H31zM17 31h10v25H17zM49 31h10v25H49z" fill="#ecebff"/><path d="M25 38h26v18H25z" fill="#d5d3f7"/><path d="M33 56v-8a5 5 0 0 1 10 0v8z" fill="#2a2f86"/><path d="M36 29h4v5h-4zM20.5 36h3v5h-3zM52.5 36h3v5h-3z" fill="#f3b94a"/></svg>
+    <span class="tx"><b>ディズニーグッズ速報ボード</b><small id="sisInfo">ディズニーのグッズは、こちらの別サイトにまとめています。</small></span>
+    <span class="go">見る →</span>
+  </a>
   <div class="filters">
     <input id="q" type="search" placeholder="キーワードで絞り込み（例：ぬいぐるみ、一番くじ）" aria-label="キーワードで絞り込み">
     <div class="row" id="rowCat"><span class="lbl">作品</span></div>
@@ -303,6 +318,8 @@ let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout
 $("#sort").addEventListener("change", e => { state.sort=e.target.value; render(); });
 Board.topButton();
 render();
+/* 姉妹サイトの件数と更新日。読めないときは説明文のまま */
+fetch("https://miraikakeru.github.io/disney-goods-board/data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ const u=new Date(d.updatedAt); if(Array.isArray(d.items) && d.items.length && !isNaN(u)) $("#sisInfo").textContent=`ディズニーのグッズはこちら。${d.items.length}件・${u.toLocaleDateString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric"})} 更新`; }).catch(()=>{});
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); if(location.hash.length>1){ try{ Board.jump(decodeURIComponent(location.hash.slice(1))); }catch(e){} } } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
 </script>
 </body>
