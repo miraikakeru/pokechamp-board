@@ -47,6 +47,16 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .stat .k{font-size:10px;letter-spacing:.1em;color:var(--band-muted)}
 .stat .v{font-family:var(--f-data);font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
 
+/* 姉妹サイトへのリンク */
+.sis{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:14px;background:linear-gradient(100deg,#0f1340,#2a2f86);color:#fff;text-decoration:none;overflow:hidden}
+.sis svg{flex:none;width:76px;height:56px;display:block}
+.sis .tx{flex:1;min-width:0}
+.sis b{display:block;font-size:15.5px;line-height:1.4}
+.sis small{display:block;font-size:12.5px;line-height:1.55;color:#c9cbf2}
+.sis .go{flex:none;background:#f3dc8f;color:#1d1a3a;font-weight:700;font-size:13px;border-radius:99px;padding:6px 14px}
+.sis:hover .go{background:#fff}
+.sis:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (max-width:600px){.sis{gap:10px;padding:10px 12px 10px 8px}.sis svg{width:58px;height:44px}.sis b{font-size:14.5px}.sis .go{padding:5px 11px}}
 .wrap{max-width:1180px;margin:0 auto;padding:18px 16px calc(48px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
 .lastrun{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--new);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
 .lastrun b{color:var(--ink)}
@@ -68,7 +78,7 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .date .y{font-size:10px;color:var(--muted)}
 .date .md{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
 .date .w{font-size:11px;color:var(--muted)}
-.date .lbl{font-size:11px;font-weight:700;color:var(--ink);word-break:keep-all}
+.date .lbl{font-size:11px;font-weight:700;color:var(--ink);overflow-wrap:anywhere;line-height:1.35}
 .tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center;min-width:0}
 .tag{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:4px;background:var(--sunk);color:var(--muted)}
 .tag.fr{color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surface))}
@@ -89,9 +99,16 @@ dt{color:var(--muted)} dd{margin:0;min-width:0;word-break:break-word}
 footer{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .card{align-content:start}
+.tag.end{color:#fff;background:#c92a2a}
+.tag.off{text-decoration:line-through}
+.card.old{opacity:.72}
+.sec details>summary{cursor:pointer;font-weight:700;font-size:15px;margin:10px 0 8px}
+.none{color:var(--muted)}
+.pill[aria-pressed="true"] .dot{background:currentColor}
 .thumb{grid-column:1/-1;display:block;margin:0 0 8px;border-radius:8px;overflow:hidden;background:var(--sunk);aspect-ratio:16/9}
 .thumb img{display:block;width:100%;height:100%;object-fit:contain}
 </style>
+<link rel="stylesheet" href="../assets/board.css?v=1">
 </head>
 <body>
 <header class="band">
@@ -112,16 +129,33 @@ footer{font-size:12px;color:var(--muted)}
 
 <div class="wrap">
   <div class="lastrun" id="lastrun" hidden></div>
+  <a class="sis" href="https://miraikakeru.github.io/disney-goods-board/">
+    <svg viewBox="0 0 76 56" aria-hidden="true"><g fill="#f3dc8f"><path d="m10 8 1.5 3.5L15 13l-3.5 1.5L10 18l-1.5-3.5L5 13l3.5-1.5zM66 4l1.200 2.800L70 8l-2.800 1.200L66 12l-1.200-2.800L62 8l2.800-1.200z"/></g><path d="M38 4v7" stroke="#ff80ad" stroke-width="2"/><path d="M38 4h8l-2.5 2.5L46 9h-8z" fill="#ff80ad"/><path d="m38 10 8 14H30zM22 20l6 11H16zM54 20l6 11H48z" fill="#86a8ff"/><path d="M31 24h14v32H31zM17 31h10v25H17zM49 31h10v25H49z" fill="#ecebff"/><path d="M25 38h26v18H25z" fill="#d5d3f7"/><path d="M33 56v-8a5 5 0 0 1 10 0v8z" fill="#2a2f86"/><path d="M36 29h4v5h-4zM20.5 36h3v5h-3zM52.5 36h3v5h-3z" fill="#f3b94a"/></svg>
+    <span class="tx"><b>ディズニーグッズ速報ボード</b><small id="sisInfo">ディズニーのグッズは、こちらの別サイトにまとめています。</small></span>
+    <span class="go">見る →</span>
+  </a>
   <div class="filters">
+    <input id="q" type="search" placeholder="キーワードで絞り込み（例：ぬいぐるみ、一番くじ）" aria-label="キーワードで絞り込み">
     <div class="row" id="rowCat"><span class="lbl">作品</span></div>
     <div class="row" id="rowSub" hidden><span class="lbl">タイトル</span></div>
-    <div class="row" id="rowKind"><span class="lbl">種類</span></div>
-    <div class="row" id="rowStat"><span class="lbl">表示</span><input id="q" type="search" placeholder="キーワードで絞り込み（例：ぬいぐるみ、一番くじ）" aria-label="キーワードで絞り込み"></div>
+    <div class="row" id="rowType"><span class="lbl">ジャンル</span></div>
+    <div class="row" id="rowKind"><span class="lbl">区分</span></div>
+    <div class="row" id="rowStat"><span class="lbl">表示</span></div>
   </div>
+  <section class="bx-due" id="due" hidden></section>
+  <div class="bx-bar">
+    <span id="cnt" role="status"></span>
+    <button class="bx-link" id="clear" type="button" hidden>絞り込みを解除</button>
+    <span style="flex:1"></span>
+    <select class="bx-sel" id="sort" aria-label="並べ替え"><option value="date">発売日順</option><option value="until">締切・終了が近い順</option><option value="added">追加が新しい順</option></select>
+    <span class="bx-seg" id="view" role="group" aria-label="表示の切り替え"><button type="button" data-v="list" aria-pressed="true">一覧</button><button type="button" data-v="cal" aria-pressed="false">カレンダー</button></span>
+  </div>
+  <section class="bx-cal" id="cal" hidden></section>
   <div id="list"></div>
   <footer>価格・販売状況は変わることがあります。購入前にリンク先で確認してください。お気に入り（☆）はこのブラウザに保存されます。</footer>
 </div>
 
+<script src="../assets/board.js?v=1"></script>
 <script>
 const CATS = [
   {k:"all", label:"すべて"},
@@ -132,7 +166,17 @@ const CATS = [
 const SUBS = [{k:"all",label:"すべて"},{k:"genshin",label:"原神"},{k:"zzz",label:"ゼンレスゾーンゼロ"},{k:"starrail",label:"崩壊：スターレイル"}];
 const SUBNAME = {genshin:"原神", zzz:"ゼンレスゾーンゼロ", starrail:"崩壊：スターレイル"};
 const KINDS = [{k:"all",label:"すべて"},{k:"official",label:"公式グッズ"},{k:"collab",label:"コラボ"}];
-const STATS = [{k:"all",label:"すべて"},{k:"soon",label:"これから発売"},{k:"out",label:"発売済み"},{k:"fav",label:"★ お気に入り"}];
+const STATS = [{k:"all",label:"すべて"},{k:"new",label:"今回の新着"},{k:"soon",label:"これから発売"},{k:"now",label:"期間中（終了日あり）"},{k:"out",label:"発売済み"},{k:"fav",label:"★ お気に入り"}];
+// ジャンルは grp（シリーズ名）と商品名の言葉から上の行ほど優先して決める
+const TYPES = [
+  {k:"event", label:"POP UP・カフェ・イベント", re:/pop ?up|ポップアップ|カフェ|cafe|イベント|物販|オンリーショップ|オフライン|催事|ランド|天文台|自治体|スタンプラリー/i},
+  {k:"kuji", label:"くじ・プライズ・ガシャポン", re:/くじ|プライズ|ガシャポン|カプセル|gigo/i},
+  {k:"figure", label:"フィギュア・ホビー", re:/フィギュア|ねんどろいど|figuarts|ホットトイズ|1\/\d+スケール|レゴ|プラモ/i},
+  {k:"food", label:"食品・お菓子", re:/食品|食玩|菓子|チョコ|飲食|バレンタイン|ユーハイム|ばな奈|バーガー|ケンタッキー/i},
+  {k:"wear", label:"服・バッグ・コスメ", re:/アパレル|しまむら|アベイル|カバン|バッグ|ブランドムック|tシャツ|腕時計|振袖|monpoké|オーガニック|スウェット/i},
+  {k:"media", label:"映像・本・カード", re:/映像|blu-ray|dvd|書籍|カード|サウンドトラック/i},
+  {k:"zakka", label:"雑貨・その他", re:/./}
+];
 const CATNAME = {pokemon:"ポケモン", marvel:"マーベル", hoyo:"HoYoverse"};
 const WD = ["日","月","火","水","木","金","土"];
 
@@ -141,26 +185,38 @@ const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<"
 const safeUrl = u => /^https?:\/\//i.test(String(u||"")) ? String(u) : "#";
 const safeImg = u => /^https:\/\//i.test(String(u||"")) ? String(u) : "";
 document.addEventListener("error", e => { const t = e.target; if(t && t.tagName==="IMG" && t.closest(".thumb")) t.closest(".thumb").remove(); }, true);
-const state = {cat:"all", sub:"all", kind:"all", stat:"all", q:""};
+const state = {cat:"all", sub:"all", type:"all", kind:"all", stat:"all", q:"", sort:"date", view:"list", ym:Board.today().slice(0,7), day:""};
 let DATA = {items:[]};
 let favs = new Set();
 try{ favs = new Set(JSON.parse(localStorage.getItem("goods-favs-v1")||"[]")); }catch(e){}
 const saveFavs = () => { try{ localStorage.setItem("goods-favs-v1", JSON.stringify([...favs])); }catch(e){} };
 
-function todayJST(){ const d = new Date(Date.now()+9*3600e3); return d.toISOString().slice(0,10); }
-function isSoon(it){ return (it.release||"9999") > todayJST(); }
+const todayJST = Board.today;
+// 「12月予定」「11月下旬」のように日が決まっていないもの（release は月初の仮の日付）
+function vague(it){ return !Board.isDate(it.release) || (!!it.releaseLabel && /-01$/.test(it.release) && !/\d日|\d\/\d/.test(it.releaseLabel)); }
+function undecided(it){ return !Board.isDate(it.release) || /未定/.test(it.releaseLabel||""); }
+function isSoon(it){ const t=todayJST(); if(undecided(it)) return true; return vague(it) ? it.release.slice(0,7) >= t.slice(0,7) : it.release > t; }
+// 終了日が発売日より前なら、それは予約・受注の締切
+function preorder(it){ return Board.isDate(it.until) && !undecided(it) && it.until < it.release; }
+function isEnded(it){ return Board.isDate(it.until) && it.until < todayJST() && !isSoon(it); }
+function isRunning(it){ return !isSoon(it) && Board.isDate(it.until) && it.until >= todayJST(); }
+function typeOf(it){ if(!it._t){ const a=TYPES.find(x=>x.k!=="zakka" && x.re.test(it.grp||"")) || TYPES.find(x=>x.re.test((it.grp||"")+" "+(it.title||""))); it._t=a?a.k:"zakka"; } return it._t; }
 function isNew(it){ return (DATA.lastRun && (DATA.lastRun.added||[]).includes(it.id)); }
 function match(it){
   if(state.cat!=="all" && it.cat!==state.cat) return false;
   if(state.cat==="hoyo" && state.sub!=="all" && it.sub!==state.sub) return false;
   if(state.kind!=="all" && it.kind!==state.kind) return false;
+  if(state.type!=="all" && typeOf(it)!==state.type) return false;
+  if(state.stat==="new" && !isNew(it)) return false;
   if(state.stat==="soon" && !isSoon(it)) return false;
+  if(state.stat==="now" && !isRunning(it)) return false;
   if(state.stat==="out" && isSoon(it)) return false;
   if(state.stat==="fav" && !favs.has(it.id)) return false;
-  if(state.q){ const t=[it.title,it.grp,it.desc,it.where,it.price,it.src,it.franchise,SUBNAME[it.sub]].join(" "); if(!t.toLowerCase().includes(state.q.toLowerCase())) return false; }
+  if(state.q){ const t=[it.title,it.grp,it.desc,it.where,it.price,it.src,it.franchise,SUBNAME[it.sub]].join(" "); if(!Board.hit(t, state.q)) return false; }
   return true;
 }
 function pills(el, list, key, counts){
+  const sx = el.scrollLeft, had = el.contains(document.activeElement);
   el.querySelectorAll(".pill").forEach(p=>p.remove());
   list.forEach(o => {
     const b = document.createElement("button");
@@ -168,27 +224,31 @@ function pills(el, list, key, counts){
     if(o.c) b.style.setProperty("--c", o.c);
     b.innerHTML = (o.c?'<span class="dot"></span>':"") + esc(o.label) + (counts && counts[o.k]!=null ? ` <span class="n">${counts[o.k]}</span>` : "");
     b.addEventListener("click", () => { state[key]=o.k; if(key==="cat") state.sub="all"; render(); });
-    if(key==="stat") el.insertBefore(b, $("#q")); else el.appendChild(b);
+    el.appendChild(b);
   });
+  el.scrollLeft = sx; if(had){ const on = el.querySelector('[aria-pressed="true"]'); if(on) on.focus({preventScroll:true}); }
 }
 function dateBlock(it){
-  if(it.releaseLabel || !/^\d{4}-\d{2}-\d{2}$/.test(it.release||"")) return `<div class="date"><div class="lbl">${esc(it.releaseLabel||"日付未定")}</div></div>`;
+  if(vague(it) || !/^\d{4}-\d{2}-\d{2}$/.test(it.release||"")) return `<div class="date"><div class="lbl">${esc(it.releaseLabel||"日付未定")}</div></div>`;
   const [y,m,d] = it.release.split("-"); const w = WD[new Date(Date.UTC(+y,+m-1,+d)).getUTCDay()];
   return `<div class="date"><div class="y">${y}</div><div class="md">${m}.${d}</div><div class="w">${w}</div></div>`;
 }
 function card(it){
   const c = CATS.find(x=>x.k===it.cat); const on = favs.has(it.id);
   const fr = it.cat==="hoyo" ? (SUBNAME[it.sub]||"HoYoverse") : (CATNAME[it.cat]||"");
-  const until = it.until ? `<dt>期間</dt><dd>〜${esc(it.until.slice(5).replace("-","/"))}</dd>` : "";
-  return `<article class="card" style="--c:${c?c.c:"var(--accent)"}">
+  const live = Board.isDate(it.until) && it.until>=todayJST(), near = live && Board.diff(todayJST(),it.until)<=14;
+  const until = Board.isDate(it.until) ? `<dt>${preorder(it)?"予約締切":"締切・終了"}</dt><dd>${esc(Board.md(it.until))}${live?`（${esc(Board.left(it.until))}）`:"（終了）"}</dd>` : "";
+  const label = it.releaseLabel && !vague(it) ? `<dt>発売日</dt><dd>${esc(it.releaseLabel)}</dd>` : "";
+  const calUrl = isSoon(it) && !vague(it) ? Board.gcal("【発売】"+it.title, it.release, it.release, it.where, it.url) : near ? Board.gcal("【締切・終了】"+it.title, it.until, it.until, it.where, it.url) : "";
+  return `<article class="card${isEnded(it)?" old":""}" data-card="${esc(it.id)}" style="--c:${c?c.c:"var(--accent)"}">
     ${safeImg(it.img)?`<a class="thumb" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(safeImg(it.img))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`:""}
     ${dateBlock(it)}
-    <div class="tags"><span class="tag fr">${esc(fr)}</span><span class="tag ${it.kind==="collab"?"collab":""}">${it.kind==="collab"?"コラボ":"公式"}</span>${isSoon(it)?'<span class="tag soon">発売予定</span>':""}${isNew(it)?'<span class="tag new">NEW</span>':""}</div>
+    <div class="tags"><span class="tag fr">${esc(fr)}</span><span class="tag ${it.kind==="collab"?"collab":""}">${it.kind==="collab"?"コラボ":"公式"}</span>${isSoon(it)?'<span class="tag soon">発売予定</span>':""}${isEnded(it)?'<span class="tag">終了</span>':near?`<span class="tag end">${esc(Board.left(it.until))}</span>`:""}${isNew(it)?'<span class="tag new">NEW</span>':""}</div>
     <div class="grp">${esc(it.grp)}</div>
     <div class="title">${esc(it.title)}</div>
     ${it.desc?`<p class="desc">${esc(it.desc)}</p>`:""}
-    <dl>${it.price&&it.price!=="—"?`<dt>価格</dt><dd>${esc(it.price)}</dd>`:""}${it.where?`<dt>販売</dt><dd>${esc(it.where)}</dd>`:""}${until}</dl>
-    <div class="foot"><span>出典：${esc(it.src)}</span><span style="display:flex;gap:8px;align-items:center"><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">詳しく見る ↗</a><button class="star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button></span></div>
+    <dl>${label}<dt>価格</dt><dd>${it.price&&it.price!=="—"?esc(it.price):`<span class="none">掲載なし（リンク先で確認）</span>`}</dd>${it.where?`<dt>販売</dt><dd>${esc(it.where)}</dd>`:""}${until}</dl>
+    <div class="foot"><span>出典：${esc(it.src)}</span><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end">${calUrl?`<a href="${esc(calUrl)}" target="_blank" rel="noopener">予定に追加</a>`:""}<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">詳しく見る ↗</a><button class="star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button></span></div>
   </article>`;
 }
 function render(){
@@ -197,14 +257,43 @@ function render(){
   pills($("#rowCat"), CATS, "cat", cc);
   $("#rowSub").hidden = state.cat!=="hoyo";
   if(state.cat==="hoyo"){ const sc={all:cc.hoyo||0}; items.filter(i=>i.cat==="hoyo").forEach(i=>sc[i.sub]=(sc[i.sub]||0)+1); pills($("#rowSub"), SUBS, "sub", sc); }
+  const tc = {all:items.length}; items.forEach(i=>{ const k=typeOf(i); tc[k]=(tc[k]||0)+1; });
+  pills($("#rowType"), [{k:"all",label:"すべて"}, ...TYPES.filter(t=>tc[t.k])], "type", tc);
   pills($("#rowKind"), KINDS, "kind");
-  pills($("#rowStat"), STATS, "stat", {fav:favs.size});
-  const list = items.filter(match);
-  const soon = list.filter(isSoon).sort((a,b)=>(a.release||"").localeCompare(b.release||""));
-  const out = list.filter(i=>!isSoon(i)).sort((a,b)=>(b.release||"").localeCompare(a.release||""));
-  let html = "";
-  if(soon.length) html += `<section class="sec"><h2>これから発売 <span class="n">${soon.length}</span></h2><div class="grid">${soon.map(card).join("")}</div></section>`;
-  if(out.length) html += `<section class="sec"><h2>発売済み <span class="n">${out.length}</span></h2><div class="grid">${out.map(card).join("")}</div></section>`;
+  pills($("#rowStat"), STATS, "stat", {new:items.filter(isNew).length, soon:items.filter(isSoon).length, now:items.filter(isRunning).length, out:items.filter(i=>!isSoon(i)).length, fav:items.filter(i=>favs.has(i.id)).length});
+  const list = items.filter(match), t = todayJST(), by = (k,d) => (a,b) => d*String(a[k]||"").localeCompare(String(b[k]||""));
+  $("#due").innerHTML = Board.due("まもなく締切・終了", "14日以内", list.filter(i=>Board.isDate(i.until) && i.until>=t && Board.diff(t,i.until)<=14).sort(by("until",1)).map(i=>({id:i.id, date:i.until, title:i.title, note:preorder(i)?"予約":""})));
+  $("#due").hidden = !$("#due").innerHTML || state.view==="cal";
+  $("#view").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.v===state.view)));
+  $("#clear").hidden = !(state.cat!=="all"||state.type!=="all"||state.kind!=="all"||state.stat!=="all"||state.q);
+  const sec = (title, arr) => arr.length ? `<section class="sec"><h2>${esc(title)} <span class="n">${arr.length}</span></h2><div class="grid">${arr.map(card).join("")}</div></section>` : "";
+  let html = "", shown = list.length;
+  $("#cal").hidden = state.view!=="cal"; $("#sort").hidden = state.view==="cal";
+  if(state.view==="cal"){
+    const on = d => list.filter(i=>!vague(i) && i.release===d), off = d => list.filter(i=>i.until===d);
+    const col = i => (CATS.find(c=>c.k===i.cat)||{}).c;
+    const ds = list.flatMap(i=>[!undecided(i)&&i.release, Board.isDate(i.until)&&i.until]).filter(Boolean).concat(t).sort();
+    $("#cal").innerHTML = Board.cal(state.ym, state.day, d=>[...on(d).map(i=>({t:i.title,c:col(i)})), ...off(d).map(i=>({t:"〆"+i.title,c:"#c92a2a"}))], ds[0].slice(0,7), ds[ds.length-1].slice(0,7), "発売日と、締切・終了日（〆）を表示しています。日付を押すと下に一覧が出ます。");
+    if(state.day){ html = sec(Board.md(state.day)+" 発売・開始", on(state.day)) + sec(Board.md(state.day)+" 締切・終了", off(state.day)); }
+    else html = sec(Board.ymLabel(state.ym)+"に発売・開始", list.filter(i=>!vague(i) && i.release.slice(0,7)===state.ym).sort(by("release",1)));
+    html += sec(Board.ymLabel(state.ym)+"（日付は未定）", list.filter(i=>vague(i) && !undecided(i) && i.release.slice(0,7)===state.ym));
+    html += sec("発売時期が未定", list.filter(undecided));
+  } else if(state.sort==="until"){
+    html = sec("締切・終了日があるもの", list.filter(i=>Board.isDate(i.until) && i.until>=t).sort(by("until",1))) + sec("締切・終了日の記載なし、または終了済み", list.filter(i=>!(Board.isDate(i.until) && i.until>=t)).sort(by("release",-1)));
+  } else if(state.sort==="added"){
+    const g = new Map(); list.slice().sort(by("addedAt",-1)).forEach(i=>{ const k=i.addedAt||""; if(!g.has(k)) g.set(k,[]); g.get(k).push(i); });
+    g.forEach((a,k)=>{ html += sec(Board.isDate(k)?Board.md(k)+"に追加":"追加日の記録なし", a); });
+  } else {
+    const g = new Map();
+    list.filter(i=>isSoon(i)&&!undecided(i)).sort(by("release",1)).forEach(i=>{ const k=i.release.slice(0,7); if(!g.has(k)) g.set(k,[]); g.get(k).push(i); });
+    g.forEach((a,k)=>{ html += sec("これから発売："+Board.ymLabel(k), a); });
+    html += sec("これから発売：時期未定", list.filter(undecided));
+    html += sec("いま期間中（終了日あり）", list.filter(isRunning).sort(by("until",1)));
+    html += sec("発売済み", list.filter(i=>!isSoon(i)&&!isRunning(i)&&!isEnded(i)).sort(by("release",-1)));
+    const old = list.filter(isEnded).sort(by("until",-1));
+    if(old.length) html += `<section class="sec"><details${state.q||state.stat!=="all"?" open":""}><summary>期間が終わったもの（${old.length}件）</summary><div class="grid">${old.map(card).join("")}</div></details></section>`;
+  }
+  $("#cnt").innerHTML = `<b>${shown}</b>件 ／ 全${items.length}件`;
   if(!html) html = items.length ? `<p class="empty">条件に合うグッズはありません。絞り込みを変えてみてください。</p>` : `<p class="empty">グッズ情報を読み込み中です。表示されない場合は、毎週土曜朝4時の更新後にもう一度開いてください。</p>`;
   $("#list").innerHTML = html;
   $("#stSoon").textContent = items.filter(isSoon).length + "件";
@@ -217,12 +306,21 @@ function header(){
   if(lr && lr.summary){ $("#lastrun").hidden=false; $("#lastrun").innerHTML = `<b>前回の更新（${esc(lr.date)}）</b>：新着 ${(lr.added||[]).length}件・変更 ${(lr.changed||[]).length}件。${esc(lr.summary)}`; }
 }
 document.addEventListener("click", e => {
+  const c = e.target.closest("[data-cal]"); if(c){ state.ym = Board.addMonth(state.ym, +c.dataset.cal); state.day=""; render(); return; }
+  const d = e.target.closest("[data-day]"); if(d){ state.day = state.day===d.dataset.day ? "" : d.dataset.day; render(); return; }
+  const j = e.target.closest("[data-jump]"); if(j){ Board.jump(j.dataset.jump); return; }
+  const v = e.target.closest("#view button"); if(v){ state.view=v.dataset.v; render(); return; }
+  if(e.target.closest("#clear")){ Object.assign(state,{cat:"all",sub:"all",type:"all",kind:"all",stat:"all",q:""}); $("#q").value=""; render(); return; }
   const s = e.target.closest(".star"); if(!s) return;
   const id = s.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); render();
 });
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
+$("#sort").addEventListener("change", e => { state.sort=e.target.value; render(); });
+Board.topButton();
 render();
-fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
+/* 姉妹サイトの件数と更新日。読めないときは説明文のまま */
+fetch("https://miraikakeru.github.io/disney-goods-board/data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ const u=new Date(d.updatedAt); if(Array.isArray(d.items) && d.items.length && !isNaN(u)) $("#sisInfo").textContent=`ディズニーのグッズはこちら。${d.items.length}件・${u.toLocaleDateString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric"})} 更新`; }).catch(()=>{});
+fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); if(location.hash.length>1){ try{ Board.jump(decodeURIComponent(location.hash.slice(1))); }catch(e){} } } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
 </script>
 </body>
 </html>

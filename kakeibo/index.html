@@ -123,6 +123,28 @@ button{cursor:pointer}
 .split{display:grid;grid-template-columns:1fr;gap:10px}
 @media (min-width:640px){.split{grid-template-columns:repeat(3,1fr)}}
 
+.hero .cmp{flex-basis:100%;font-size:12.5px;color:var(--band-muted)}
+.hero .cmp b{font-family:var(--f-data);color:var(--band-ink)}
+.warnp{border-left:3px solid var(--cash)}
+.warnp summary{cursor:pointer;font-weight:700;font-size:14px}
+.warnp ul{margin:8px 0 0;padding:0;list-style:none}
+.warnp li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:6px 0;border-top:1px solid var(--sunk)}
+.warnp li span:last-child{font-family:var(--f-data);white-space:nowrap}
+.warnp li small{color:var(--muted)}
+.cat-h .df{grid-column:1/span 3;font-size:11.5px;color:var(--muted)}
+.cat-h .df b{font-family:var(--f-data)}
+.trend{display:flex;flex-direction:column;gap:6px}
+.trend button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:4.2em minmax(0,1fr) 6.4em;gap:8px;align-items:center;font-size:13px;padding:4px;border-radius:8px;width:100%}
+.trend button:hover{background:var(--sunk)}.trend button:focus-visible{outline:2px solid var(--accent)}
+.trend i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--accent);opacity:.55;min-width:2px}
+.trend .on i{opacity:1}.trend .on{font-weight:700}
+.trend .num{text-align:right}
+.bx-day .d em{display:none}
+.bx-day.has{padding:4px 2px}
+.bx-day .yen{font-family:var(--f-data);font-size:10px;letter-spacing:-.04em;white-space:nowrap;overflow:hidden}
+@media (max-width:640px){.bx-day{min-height:52px}}
+.bx-top{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+
 /* 取込・要確認 */
 .stack{display:flex;flex-direction:column;gap:10px}
 .stack .btns{margin-top:2px}
@@ -140,6 +162,7 @@ button{cursor:pointer}
 .miss li{break-inside:avoid}
 .badge{font-family:var(--f-data);font-size:11px;background:var(--cash);color:#fff;border-radius:99px;padding:1px 7px;margin-left:4px}
 .it.off{opacity:.6}
+@media (max-width:480px){.tabs-in .tab{flex:1 1 auto;padding-left:4px;padding-right:4px;font-size:13px;white-space:nowrap}}
 
 /* 合言葉 */
 .gate{display:flex;flex-direction:column;gap:10px;text-align:center;padding:24px 16px}
@@ -168,6 +191,7 @@ dialog::backdrop{background:rgba(10,12,30,.55)}
 #toast.on{opacity:1}
 body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
 </style>
+<link rel='stylesheet' href='../assets/board.css?v=1'>
 </head>
 <body>
 <header class='band'>
@@ -187,6 +211,7 @@ body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
     <div class='hero' id='hero' hidden>
       <div><div class='k'>支出（貯蓄・投資を除く）</div><div class='v' id='spend'></div></div>
       <div class='c' id='spendN'></div>
+      <div class='cmp' id='cmp'></div>
     </div>
     <div class='mini' id='mini'></div>
     <div class='check' id='check'></div>
@@ -197,6 +222,7 @@ body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
   <div class='tabs-in' role='tablist'>
     <button class='tab' type='button' role='tab' data-tab='list' aria-selected='true'>明細</button>
     <button class='tab' type='button' role='tab' data-tab='sum' aria-selected='false'>内訳</button>
+    <button class='tab' type='button' role='tab' data-tab='cal' aria-selected='false'>カレンダー</button>
     <button class='tab' type='button' role='tab' data-tab='review' aria-selected='false' hidden>要確認<span class='badge' id='rvBadge' hidden></span></button>
     <button class='tab' type='button' role='tab' data-tab='import' aria-selected='false' hidden>取込</button>
   </div>
@@ -210,6 +236,8 @@ body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
     <button class='btn primary' type='submit'>開く</button>
     <p class='note'>この端末のブラウザに保存され、次からは自動で開きます。</p>
   </form>
+
+  <details class='panel warnp' id='warn' hidden></details>
 
   <section id='vList' hidden>
     <div style='display:flex;flex-direction:column;gap:8px'>
@@ -233,12 +261,15 @@ body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
 
   <section id='vSum' hidden style='display:flex;flex-direction:column;gap:10px'>
     <div class='panel'><h2>大分類 → 中分類</h2><div id='cats'></div></div>
+    <div class='panel'><h2>月ごとの支出（貯蓄・投資を除く）</h2><div id='trend'></div></div>
     <div class='panel split'>
       <div><h2>支払者</h2><div id='byPayer'></div></div>
       <div><h2>決済方法</h2><div id='byMethod'></div></div>
       <div><h2>区分</h2><div id='byKind'></div></div>
     </div>
   </section>
+
+  <section id='vCal' hidden><div class='bx-cal' id='cal'></div></section>
 
   <section id='vReview' class='stack' hidden>
     <div class='panel' id='missBox' hidden><h2>まだ計上されていない固定費</h2><ul class='miss' id='miss'></ul></div>
@@ -298,6 +329,7 @@ body.loading .wrap,body.loading .hero{opacity:.55;transition:opacity .2s}
   </form>
 </dialog>
 
+<script src='../assets/board.js?v=1'></script>
 <script src='csv.js'></script>
 <script>
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzUwPxi2oUcdBpspCjWplsjhs1Z7kkCySruhNYO7FxzRDjEwucYDurr4WlHU8oJyRCV3g/exec';
@@ -312,7 +344,7 @@ const W = ['日','月','火','水','木','金','土'];
 const sumOf = a => a.reduce((s, r) => s + r.amount, 0);
 const groupBy = (rows, key) => { const m = new Map(); rows.forEach(r => { const k = key(r); if (!m.has(k)) m.set(k, []); m.get(k).push(r); }); return m; };
 
-let state = {months:[], master:null, month:null, big:'', mid:'', payer:'', cashOnly:false, q:'',
+let state = {months:[], master:null, month:null, big:'', mid:'', payer:'', cashOnly:false, q:'', day:'',
   tab: localStorage.getItem(LS.tab) || 'list', sort: localStorage.getItem(LS.sort) || 'date', open:new Set(), info:null, imp:null};
 let busy = false;
 const pass = () => localStorage.getItem(LS.pass) || '';
@@ -332,18 +364,82 @@ async function load(ym){
   try {
     const j = await api({action:'load', ym});
     state.months = j.months; state.master = j.master;
-    if (!state.month || state.month.ym !== j.month.ym) { state.big = ''; state.mid = ''; }
-    state.month = j.month;
-    render();
-    loadInfo();
+    if (!state.month || state.month.ym !== j.month.ym) { state.big = ''; state.mid = ''; state.day = ''; }
+    if (state.month && state.month.ym !== j.month.ym) other.set(state.month.ym, state.month);
+    other.delete(j.month.ym); prevState = ''; state.month = j.month;
+    render(); loadPrev(); loadInfo();
   } catch (e) {
     if (e.auth) { localStorage.removeItem(LS.pass); showGate(e.message); }
     else toast('読み込めませんでした：' + e.message);
   } finally { busy = false; document.body.classList.remove('loading'); }
 }
 
+/* ---------- 先月との比較・月ごとの推移（読み取りだけ。端末には保存しない） ---------- */
+const other = new Map();   // ym → 月データ。表示中以外の月
+let trendOpen = false, trendBusy = false;
+const addYm = (ym, n) => Board.addMonth(ym.slice(0,4) + '-' + ym.slice(4), n).replace('-', '');
+const thisYm = () => today().slice(0,7).replace('-', '');
+const monthOf = ym => state.month && state.month.ym === ym ? state.month : other.get(ym);
+const spendOf = m => (m.rows || []).filter(r => r.amount && r.big !== SAVE);
+async function fetchMonth(ym){
+  if (other.has(ym)) return other.get(ym);
+  const j = await api({action:'load', ym}); if (j.month.ym !== ym) throw new Error('別の月が返されました');
+  if (pass()) other.set(ym, j.month); return j.month;
+}
+let prevState = '';
+async function loadPrev(){
+  const ym = state.month.ym, p = addYm(ym, -1); if (!state.months.includes(p)) return;
+  if (other.has(p)) return;
+  prevState = 'loading'; renderCompare();
+  try { await fetchMonth(p); prevState = ''; } catch (e) { prevState = 'error'; }
+  if (state.month && state.month.ym === ym && pass()) { renderCompare(); if (state.tab === 'sum') renderSum(); }
+}
+// 今月を見ているときは、先月も同じ日までで比べる
+function prevRows(){
+  const M = state.month, p = other.get(addYm(M.ym, -1)); if (!p || !p.exists) return null;
+  const rows = (p.rows || []).filter(r => r.amount); if (M.ym !== thisYm()) return rows;
+  const d = today().slice(8); return rows.filter(r => !r.date || r.date.slice(0,7).replace('-','') !== p.ym || r.date.slice(8) <= d);
+}
+const cmpLabel = () => state.month.ym === thisYm() ? `先月の${Number(today().slice(8))}日まで` : '前の月';
+const signed = n => (n > 0 ? '＋' : n < 0 ? '−' : '±') + '¥' + Math.abs(Math.round(n)).toLocaleString('ja-JP');
+const keyOf = r => r.mid + '|' + Board.norm(r.detail).replace(/[\d\s年月日分()/・-]/g, '');
+function renderCompare(){
+  const pr = prevRows(), rows = allRows();
+  $('#cmp').innerHTML = pr ? `${cmpLabel()}（${yen(sumOf(pr.filter(r => r.big !== SAVE)))}）より <b>${signed(sumOf(rows.filter(r => r.big !== SAVE)) - sumOf(pr.filter(r => r.big !== SAVE)))}</b>` : prevState === 'loading' ? '先月と比べています…' : prevState === 'error' ? '先月のデータを読めなかったため、比較は表示していません' : '';
+  // 記録漏れの確認：先月あった変動費以外の支払いで、今月まだ無いもの ＋ 分類が無いもの
+  const p = other.get(addYm(state.month.ym, -1)), have = new Set(rows.map(keyOf)), seen = new Set();
+  const miss = p && p.exists && state.month.exists ? p.rows.filter(r => r.amount && r.kind && r.kind !== '変動費' && !have.has(keyOf(r)) && !seen.has(keyOf(r)) && seen.add(keyOf(r))) : [];
+  const noCat = rows.filter(r => !r.big || !r.mid), w = $('#warn'), n = miss.length + noCat.length;
+  w.hidden = !n; if (!n) return;
+  const li = (r, note) => `<li><span>${esc(r.detail || r.mid || '（詳細なし）')} <small>${esc(note)}</small></span><span>${yen(r.amount)}</span></li>`;
+  w.innerHTML = `<summary>記録漏れかもしれないもの ${n}件</summary>` + (miss.length ? `<p class='note' style='margin-top:8px'>先月は記録があり、今月はまだ無い支払いです（固定費など。金額は先月のもの）。名前を変えた場合や、引き落としがまだの場合も出ます。</p><ul>${miss.map(r => li(r, [r.big, r.mid, r.date ? Number(r.date.slice(8)) + '日' : ''].filter(Boolean).join('・'))).join('')}</ul>` : '')
+    + (noCat.length ? `<p class='note' style='margin-top:8px'>分類が入っていない支払いです。</p><ul>${noCat.map(r => li(r, r.date.slice(5).replace('-', '/'))).join('')}</ul>` : '');
+}
+function renderTrend(){
+  const M = state.month, yms = Array.from({length:6}, (_, i) => addYm(M.ym, i - 5)).filter(y => y === M.ym || state.months.includes(y));
+  if (!trendOpen) { $('#trend').innerHTML = `<button class='btn' type='button' data-trend style='width:100%'>最近${yms.length}か月を表示</button>`; return; }
+  const v = yms.map(y => { const m = monthOf(y); return [y, m ? sumOf(spendOf(m)) : null]; }), max = Math.max(1, ...v.map(x => x[1] || 0));
+  $('#trend').innerHTML = `<div class='trend'>${v.map(([y, a]) => `<button type='button' class='${y === M.ym ? 'on' : ''}' data-ym='${y}'><span>${y.slice(2,4)}年${Number(y.slice(4))}月</span><span>${a === null ? '' : `<i style='width:${Math.max(0, a / max * 100).toFixed(1)}%'></i>`}</span><span class='num'>${a === null ? (trendBusy ? '読込中' : '読めません') : yen(a)}</span></button>`).join('')}</div>`;
+}
+async function loadTrend(){
+  trendOpen = true; if (trendBusy) return renderTrend(); trendBusy = true; renderTrend(); const ym = state.month.ym;
+  for (let i = 1; i < 6; i++) { const y = addYm(ym, -i); if (!state.months.includes(y)) continue; if (!pass()) break; try { await fetchMonth(y); } catch (e) {} if (state.month) renderTrend(); }
+  trendBusy = false; if (state.month) renderTrend();
+}
+function renderCal(){
+  const M = state.month, ym = M.ym.slice(0,4) + '-' + M.ym.slice(4), by = groupBy(allRows().filter(r => r.big !== SAVE), r => r.date);
+  $('#cal').innerHTML = Board.cal(ym, '', d => (by.get(d) || []).map(r => ({t: r.detail || r.mid})), ym, ym, '日付の下は、その日の支出の合計です（貯蓄・投資を除く）。押すとその日の明細を開きます。');
+  $('#cal .bx-cal-h').querySelectorAll('button').forEach(b => b.remove());
+  $('#cal').querySelectorAll('[data-day]').forEach(b => { b.querySelectorAll('.l').forEach(x => x.remove()); const s = document.createElement('span'); s.className = 'yen'; s.textContent = Math.round(sumOf(by.get(b.dataset.day))).toLocaleString('ja-JP'); b.appendChild(s); b.classList.add('has'); });
+  const out = [...by].filter(([d]) => !String(d).startsWith(ym)).flatMap(x => x[1]);
+  if (out.length) $('#cal').insertAdjacentHTML('beforeend', `<p class='bx-cap'>ほかに、日付がこの月の外にある支払いが${out.length}件（${yen(sumOf(out))}）あります。明細で確認できます。</p>`);
+}
+$('#vCal').addEventListener('click', e => { const b = e.target.closest('[data-day]'); if (!b) return; Object.assign(state, {day:b.dataset.day, big:'', mid:'', payer:'', cashOnly:false, q:'', tab:'list'}); $('#q').value = ''; renderTab(); });
+$('#trend').addEventListener('click', e => { if (e.target.closest('[data-trend]')) return loadTrend(); const b = e.target.closest('[data-ym]'); if (b && b.dataset.ym !== state.month.ym) load(b.dataset.ym); });
+
 function showGate(msg){
-  ['#vList','#vSum','#vReview','#vImport','#tabs','#fab','#hero'].forEach(s => $(s).hidden = true);
+  other.clear(); trendOpen = false; $('#warn').hidden = true; $('#warn').innerHTML = ''; $('#cmp').textContent = '';
+  ['#vList','#vSum','#vCal','#vReview','#vImport','#tabs','#fab','#hero'].forEach(s => $(s).hidden = true);
   $('#mini').innerHTML = ''; $('#check').textContent = ''; $('#month').innerHTML = '<option>—</option>';
   $('#gate').hidden = false; $('#gErr').textContent = msg || ''; $('#gPass').value = '';
 }
@@ -355,7 +451,7 @@ $('#gate').addEventListener('submit', e => {
 
 /* ---------- 描画 ---------- */
 const allRows = () => state.month.rows.filter(r => r.amount);
-const baseRows = () => allRows()   // 支払者・現金・検索だけ適用（分類チップの金額用）
+const baseRows = () => allRows().filter(r => !state.day || r.date === state.day)   // 支払者・現金・検索だけ適用（分類チップの金額用）
   .filter(r => !state.payer || r.payer === state.payer)
   .filter(r => !state.cashOnly || r.method === '現金')
   .filter(r => { const q = state.q.trim().toLowerCase(); return !q || [r.detail, r.big, r.mid, r.payer, r.method, r.card].join(' ').toLowerCase().includes(q); });
@@ -383,15 +479,16 @@ function render(){
     ['貯蓄・投資', yen(saving)], [`現金 ${cashRows.length}件`, yen(sumOf(cashRows))]
   ].map(([k, v]) => `<div><div class='k'>${k}</div><div class='v'>${v}</div></div>`).join('');
   $('#check').textContent = M.exists ? (M.check ? 'シートの入力チェック：' + M.check : '') : `${ymLabel(M.ym)}のシートはまだありません（スプレッドシートの「家計簿」メニューで新しい月シートを作ると、ここに表示されます）`;
+  renderCompare();
   renderTab();
 }
 
 function renderTab(){
   const tab = !state.info && ['review', 'import'].includes(state.tab) ? 'list' : state.tab;
   document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
-  [['list', '#vList'], ['sum', '#vSum'], ['review', '#vReview'], ['import', '#vImport']].forEach(([t, s]) => $(s).hidden = t !== tab);
+  [['list', '#vList'], ['sum', '#vSum'], ['cal', '#vCal'], ['review', '#vReview'], ['import', '#vImport']].forEach(([t, s]) => $(s).hidden = t !== tab);
   $('#fab').hidden = tab === 'review' || tab === 'import';
-  if (tab === 'list') renderList(); else if (tab === 'sum') renderSum(); else if (tab === 'review') renderReview();
+  if (tab === 'list') renderList(); else if (tab === 'sum') renderSum(); else if (tab === 'cal') renderCal(); else if (tab === 'review') renderReview();
 }
 
 /* ---------- 取込・要確認（Apps Script 側に取込機能があるときだけ出る） ---------- */
@@ -435,6 +532,7 @@ async function reviewSend(form, body){
   btns.forEach(b => b.disabled = true); err.textContent = '';
   try {
     await api(body);
+    other.clear(); loadPrev();   // 分類が変わるので、比較用の月データを読み直す
     state.info.review = state.info.review.filter(r => r.id !== form.dataset.id);
     form.remove();
     const n = state.info.review.length;
@@ -508,7 +606,7 @@ $('#impPreview').addEventListener('click', async e => {
   const p = state.imp, b = e.target; b.disabled = true; b.textContent = '登録中…';
   try {
     const j = await api({action:'importCommit', card:p.card, payer:p.payer, file:p.file, rows:p.rows, include:p.view.flatMap((r, i) => r.on ? [i] : [])});
-    clearPreview(); $('#impForm').reset();
+    clearPreview(); $('#impForm').reset(); other.clear();
     toast(`${j.added}件を登録しました` + (j.review ? `。要確認 ${j.review}件` + (j.claude === 'started' ? '（Claudeが確認中）' : '') : ''));
     if (j.review) state.tab = 'review';
     await load(j.months[j.months.length - 1] || state.month.ym);
@@ -539,9 +637,9 @@ function renderList(){
   $('#sort').value = state.sort;
 
   const rows = base.filter(r => !state.big || (r.big || '（未設定）') === state.big).filter(r => !state.mid || (r.mid || '（未設定）') === state.mid);
-  $('#sumN').textContent = `${rows.length}件`;
+  $('#sumN').textContent = `${state.day ? Board.md(state.day) + 'の' : ''}${rows.length}件`;
   $('#sumA').textContent = yen(sumOf(rows));
-  $('#clearF').hidden = !(state.big || state.payer || state.cashOnly || state.q);
+  $('#clearF').hidden = !(state.big || state.payer || state.cashOnly || state.q || state.day);
   if (!rows.length) { $('#list').innerHTML = `<div class='empty'>該当する支払いはありません</div>`; return; }
 
   const byDate = (a, b) => b.date.localeCompare(a.date) || b.r - a.r;
@@ -579,6 +677,9 @@ function renderSum(){
   const total = sumOf(rows.filter(r => r.big !== SAVE)) || 1;
   const bigs = [...groupBy(rows, r => r.big || '（未設定）')].map(([k, a]) => [k, sumOf(a), a]).sort((a, b) => b[1] - a[1]);
   const max = Math.max(1, ...bigs.map(x => x[1]));
+  const pr = prevRows(), pBig = pr && groupBy(pr, r => r.big || '（未設定）');
+  const gone = pr ? [...pBig].filter(([k]) => !bigs.some(b => b[0] === k)) : [];
+  renderTrend();
   $('#cats').innerHTML = bigs.length ? bigs.map(([k, v, a]) => {
     const open = state.open.has(k);
     const mids = [...groupBy(a, r => r.mid || '（未設定）')].map(([m, b]) => [m, sumOf(b), b.length]).sort((x, y) => y[1] - x[1]);
@@ -586,11 +687,12 @@ function renderSum(){
       <button class='cat-h' type='button' data-cat='${esc(k)}' aria-expanded='${open}'>
         <span class='n'>${esc(k)} <span class='p'>${k === SAVE ? '' : Math.round(v / total * 100) + '%'}</span></span><span class='a'>${yen(v)}</span><span class='ar'>▶</span>
         <span class='t'><i style='width:${(v / max * 100).toFixed(1)}%'></i></span>
+        ${pr ? `<span class='df'>${cmpLabel()}より <b>${signed(v - sumOf(pBig.get(k) || []))}</b></span>` : ''}
       </button>
       ${open ? `<div class='cat-b'>${mids.map(([m, mv, n]) => `<button class='sub' type='button' data-go-big='${esc(k)}' data-go-mid='${esc(m)}'><span>${esc(m)} <small style='color:var(--muted)'>${n}件</small></span><span>${yen(mv)}</span></button>`).join('')}
         <button class='sub all' type='button' data-go-big='${esc(k)}' data-go-mid=''><span>${esc(k)}の明細を見る →</span><span></span></button></div>` : ''}
     </div>`;
-  }).join('') : `<div class='empty'>まだ支払いがありません</div>`;
+  }).join('') + (gone.length ? `<p class='note' style='padding:8px 2px 0'>先月だけにある分類：${gone.map(([k, a]) => `${esc(k)} ${yen(sumOf(a))}`).join('、')}</p>` : '') : `<div class='empty'>まだ支払いがありません</div>`;
   const kv = key => [...groupBy(rows, r => r[key] || '（未設定）')].map(([k, a]) => [k, sumOf(a)]).sort((a, b) => b[1] - a[1])
     .map(([k, v]) => `<div class='kv'><span>${esc(k)}</span><span>${yen(v)}</span></div>`).join('') || `<div class='kv'><span>—</span></div>`;
   $('#byPayer').innerHTML = kv('payer'); $('#byMethod').innerHTML = kv('method'); $('#byKind').innerHTML = kv('kind');
@@ -607,17 +709,17 @@ $('#subChips').addEventListener('click', e => {
 });
 $('#sort').onchange = e => { state.sort = e.target.value; localStorage.setItem(LS.sort, state.sort); renderList(); };
 $('#q').addEventListener('input', e => { state.q = e.target.value; renderList(); });
-$('#clearF').onclick = () => { Object.assign(state, {big:'', mid:'', payer:'', cashOnly:false, q:''}); $('#q').value = ''; renderList(); };
+$('#clearF').onclick = () => { Object.assign(state, {big:'', mid:'', payer:'', cashOnly:false, q:'', day:''}); $('#q').value = ''; renderList(); };
 $('#cats').addEventListener('click', e => {
   const go = e.target.closest('[data-go-big]');
-  if (go) { Object.assign(state, {big: go.dataset.goBig, mid: go.dataset.goMid, tab:'list'}); localStorage.setItem(LS.tab, 'list'); renderTab(); window.scrollTo({top: $('#tabs').offsetTop, behavior:'smooth'}); return; }
+  if (go) { Object.assign(state, {big: go.dataset.goBig, mid: go.dataset.goMid, day:'', tab:'list'}); localStorage.setItem(LS.tab, 'list'); renderTab(); window.scrollTo({top: $('#tabs').offsetTop, behavior:'smooth'}); return; }
   const h = e.target.closest('[data-cat]'); if (!h) return;
   const k = h.dataset.cat; state.open.has(k) ? state.open.delete(k) : state.open.add(k); renderSum();
 });
 $('#month').onchange = e => load(e.target.value);
 $('#prev').onclick = e => e.currentTarget.dataset.ym && load(e.currentTarget.dataset.ym);
 $('#next').onclick = e => e.currentTarget.dataset.ym && load(e.currentTarget.dataset.ym);
-$('#reload').onclick = () => load(state.month && state.month.ym);
+$('#reload').onclick = () => { other.clear(); trendOpen = false; load(state.month && state.month.ym); };
 
 /* ---------- 現金入力 ---------- */
 let fPayer = '';
@@ -662,7 +764,7 @@ $('#addForm').addEventListener('submit', async e => {
     if (!cash) load(j.added.ym); else if (state.info) loadInfo();
     toast(`${ymLabel(j.added.ym)}のシート ${j.added.r}行目に記録しました`);
   } catch (err) { $('#addErr').textContent = err.message; }
-  finally { btn.disabled = false; btn.textContent = '記録する'; }
+  finally { btn.disabled = false; btn.textContent = '記録する'; loadPrev(); }
 });
 $('#addCancel').onclick = () => $('#addDlg').close();
 $('#fab').onclick = openAdd;
@@ -689,6 +791,7 @@ $('#setForm').addEventListener('submit', e => {
 $('#forget').onclick = () => { localStorage.removeItem(LS.pass); localStorage.removeItem(LS.recent); state.month = null; state.info = null; clearPreview(); $('#setDlg').close(); showGate(); toast('この端末から消しました'); };
 
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.month && !state.imp && !$('#rvList').contains(document.activeElement)) load(state.month.ym); });
+Board.topButton();
 load();
 </script>
 </body>

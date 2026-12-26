@@ -83,6 +83,17 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .meta b{color:var(--ink);font-family:var(--f-data);font-weight:700}
 .genre{align-self:flex-start;font-size:11px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
 .sum{margin:0;font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pick{border:0;background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:8px 18px;font-weight:700}
+.tagbtn{border:1px solid var(--line);background:var(--bg);color:var(--accent);border-radius:99px;padding:3px 11px;font-size:12.5px}
+.b.fav{background:#ffe9a8;color:#6b4a00}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.acts button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700}
+.acts button[aria-pressed='true']{background:#ffe9a8;color:#6b4a00;border-color:#e0b93a}
+.acts .sub{font-size:12.5px;color:var(--muted)}
+.near{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.near button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 10px;text-align:left;font-size:13px;font-weight:700}
+.near small{display:block;font-weight:500;color:var(--muted)}
+.chip[aria-pressed='true'] .dot{background:currentColor}
 .empty{color:var(--muted);background:var(--surface);border:1.5px dashed var(--line);border-radius:14px;padding:24px;text-align:center}
 footer{font-size:12px;color:var(--muted)}
 
@@ -127,11 +138,13 @@ dialog::backdrop{background:rgba(4,20,13,.55);backdrop-filter:blur(3px)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel='stylesheet' href='../assets/board.css?v=1'>
 </head>
 <body>
 <header class='band'>
   <div class='band-in'>
     <div>
+      <a class='back' href='../'>← メインメニュー</a>
       <div class='eyebrow'>Board Games at Home</div>
       <h1>おうちボードゲーム棚</h1>
       <p class='lead'>家にあるボードゲームの一覧です。人数・重さ・時間で探して、タップするとルールの説明と遊び方の動画が見られます。2人専用のゲームは押し入れにしまってあります。</p>
@@ -156,19 +169,27 @@ dialog::backdrop{background:rgba(4,20,13,.55);backdrop-filter:blur(3px)}
         <option value='players'>対応人数（少ない順）</option>
         <option value='players-desc'>対応人数（多い順）</option>
         <option value='weight'>重さ（軽い順）</option>
+        <option value='age'>対象年齢（低い順）</option>
+        <option value='played'>しばらく遊んでいない順</option>
       </select>
+      <button class='pick' id='pick' type='button'>🎲 この条件から1つ選ぶ</button>
+      <button class='bx-link' id='clear' type='button' hidden>絞り込みを解除</button>
     </div>
     <div class='row' id='rowP'><span class='lbl'>遊ぶ人数</span></div>
+    <div class='row' id='rowT'><span class='lbl'>時間</span></div>
+    <div class='row' id='rowA'><span class='lbl'>一番小さい子</span></div>
     <div class='row' id='rowW'><span class='lbl'>重さ</span></div>
     <div class='row' id='rowG'><span class='lbl'>ジャンル</span></div>
     <div class='row' id='rowL'><span class='lbl'>置き場所</span></div>
+    <div class='row' id='rowR'><span class='lbl'>記録</span></div>
   </div>
   <div id='list'></div>
-  <footer>人数・時間・重さは目安です。箱絵は各メーカー・公式サイトなどの画像を表示しています（読み込めないときはゲーム名を表示）。ルールは要約なので、細かいところは各ゲームの説明書で確認してください。</footer>
+  <footer>人数・時間・重さは目安です。箱絵は各メーカー・公式サイトなどの画像を表示しています（読み込めないときはゲーム名を表示）。ルールは要約なので、細かいところは各ゲームの説明書で確認してください。お気に入りと遊んだ記録はこのブラウザに保存されます。</footer>
 </div>
 
 <dialog id='dlg' aria-labelledby='dTitle'><div class='dlg' id='dlgIn'></div></dialog>
 
+<script src='../assets/board.js?v=1'></script>
 <script>
 const WEIGHTS = [{k:'軽',c:'var(--w-light)',d:'ルールがすぐ分かり、気軽に遊べる'},{k:'中',c:'var(--w-mid)',d:'少し考えどころがある'},{k:'重',c:'var(--w-heavy)',d:'じっくり考える本格派'}];
 const GENRES = ['パーティー','協力','推理・正体隠匿','ブラフ・心理戦','カード（手札・トリック）','戦略・拡大','デッキ構築','パズル・タイル','アクション・反射','2人用アブストラクト','定番'];
@@ -178,9 +199,15 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s==null?'':s).replace(/[&<>'\x22]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\x22':'&quot;','\'':'&#39;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? String(u) : '';
 const ytId = v => /^[A-Za-z0-9_-]{11}$/.test(String(v||'')) ? String(v) : '';
-const state = {p:0, w:'all', g:'all', l:'all', q:'', sort:'title'};
+const state = {p:0, t:0, a:0, r:'all', w:'all', g:'all', l:'all', q:'', sort:'title'};
 let DATA = {items:[]};
 
+const load = (k,d) => { try{ return JSON.parse(localStorage.getItem(k)) || d; }catch(e){ return d; } };
+const keep = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} };
+let favs = new Set(load('bg-favs-v1',[])), plays = load('bg-plays-v1',{});   // plays: {ゲームid: ['YYYY-MM-DD', …]（新しい順）}
+const lastPlay = it => (plays[it.id]||[])[0] || '';
+const ageOf = it => { const s=String(it.age||''); const m=/(\d+)歳/.exec(s); if(m) return +m[1]; const g=/小学(\d)年/.exec(s); return g ? 5+(+g[1]) : null; };
+const fits = (it,p) => it.minP<=p && (p===8 ? it.maxP>=8 : p<=it.maxP);
 const wOf = it => WEIGHTS.find(w=>w.k===it.weight) || WEIGHTS[0];
 const pTxt = it => it.minP===it.maxP ? `${it.minP}人` : `${it.minP}〜${it.maxP}${it.maxP>=10?'+':''}人`;
 const tTxt = it => !it.time ? '—' : (it.time.min===it.time.max ? `${it.time.min}分` : `${it.time.min}〜${it.time.max}分`);
@@ -188,15 +215,19 @@ const tMid = it => it.time ? (it.time.min+it.time.max)/2 : 999;
 const kana = it => it.kana || it.title || '';
 
 function match(it){
-  if(state.p && !(it.minP<=state.p && state.p<=(state.p===8 ? 99 : it.maxP)) ) return false;
-  if(state.p===8 && it.maxP<8) return false;
+  if(state.p && !fits(it,state.p)) return false;
+  if(state.t===61){ if(!it.time || it.time.max<=60) return false; } else if(state.t && !(it.time && it.time.max<=state.t)) return false;
+  if(state.a && !(ageOf(it)!=null && ageOf(it)<=state.a)) return false;
+  if(state.r==='fav' && !favs.has(it.id)) return false;
+  if(state.r==='yet' && lastPlay(it)) return false;
+  if(state.r==='done' && !lastPlay(it)) return false;
   if(state.w!=='all' && it.weight!==state.w) return false;
   if(state.g!=='all' && it.genre!==state.g) return false;
   if(state.l==='closet' && it.location!=='押し入れ') return false;
   if(state.l==='other' && it.location==='押し入れ') return false;
   if(state.q){
-    const t=[it.title,it.kana,it.genre,it.summary,(it.tags||[]).join(' '),(it.expansions||[]).map(e=>e.name).join(' '),(it.owned||[]).join(' ')].join(' ').toLowerCase();
-    if(!t.includes(state.q.toLowerCase())) return false;
+    const t=[it.title,it.kana,it.genre,it.summary,(it.tags||[]).join(' '),(it.expansions||[]).map(e=>e.name).join(' '),(it.owned||[]).join(' ')].join(' ');
+    if(!Board.hit(t, state.q)) return false;
   }
   return true;
 }
@@ -207,10 +238,13 @@ const SORTS = {
   'time-desc':(a,b)=>tMid(b)-tMid(a) || kana(a).localeCompare(kana(b),'ja'),
   players:(a,b)=>a.minP-b.minP || a.maxP-b.maxP || kana(a).localeCompare(kana(b),'ja'),
   'players-desc':(a,b)=>b.maxP-a.maxP || b.minP-a.minP || kana(a).localeCompare(kana(b),'ja'),
+  age:(a,b)=>(ageOf(a)??99)-(ageOf(b)??99) || kana(a).localeCompare(kana(b),'ja'),
+  played:(a,b)=>lastPlay(a).localeCompare(lastPlay(b)) || kana(a).localeCompare(kana(b),'ja'),
   weight:(a,b)=>WEIGHTS.indexOf(wOf(a))-WEIGHTS.indexOf(wOf(b)) || tMid(a)-tMid(b)
 };
 
 function chips(el, list, key, counts){
+  const sx = el.scrollLeft, had = el.contains(document.activeElement);
   el.querySelectorAll('.chip').forEach(c=>c.remove());
   list.forEach(o=>{
     const b=document.createElement('button'); b.type='button'; b.className='chip'; b.setAttribute('aria-pressed',String(state[key]===o.k));
@@ -219,18 +253,20 @@ function chips(el, list, key, counts){
     b.addEventListener('click',()=>{ state[key]=o.k; render(); });
     el.appendChild(b);
   });
+  el.scrollLeft = sx; if(had){ const on = el.querySelector('[aria-pressed="true"]'); if(on) on.focus({preventScroll:true}); }
 }
 function thumb(it, big){
   const src = safeUrl(it.img);
   return `<div class='thumb'>${src?`<img src='${esc(src)}' alt='${esc(it.title)}の箱絵' loading='lazy' referrerpolicy='no-referrer' data-ph='${esc(it.title)}'>`:`<div class='ph'>${esc(it.title)}</div>`}
-    ${big?'':`<div class='badges'>${it.location==='押し入れ'?`<span class='b closet'>📦 押し入れ</span>`:''}${(it.expansions||[]).length?`<span class='b exp'>＋拡張${it.expansions.length}</span>`:''}</div><span class='w' style='--wc:${wOf(it).c}' title='重さ：${esc(it.weight)}'>${esc(it.weight)}</span>`}</div>`;
+    ${big?'':`<div class='badges'>${it.location==='押し入れ'?`<span class='b closet'>📦 押し入れ</span>`:''}${(it.expansions||[]).length?`<span class='b exp'>＋拡張${it.expansions.length}</span>`:''}${favs.has(it.id)?`<span class='b fav'>★</span>`:''}</div><span class='w' style='--wc:${wOf(it).c}' title='重さ：${esc(it.weight)}'>${esc(it.weight)}</span>`}</div>`;
 }
 function card(it){
   return `<button class='card' type='button' data-id='${esc(it.id)}' aria-label='${esc(it.title)}の詳細を開く'>
     ${thumb(it)}
     <div class='body'>
       <div class='ttl'>${esc(it.title)}</div>
-      <div class='meta'><span>👥 <b>${esc(pTxt(it))}</b></span><span>⏱ <b>${esc(tTxt(it))}</b></span></div>
+      <div class='meta'><span>👥 <b>${esc(pTxt(it))}</b></span><span>⏱ <b>${esc(tTxt(it))}</b></span>${it.age?`<span>${esc(it.age.replace('以上','〜'))}</span>`:''}</div>
+      ${lastPlay(it)?`<div class='meta'>前回 ${esc(Board.md(lastPlay(it)))}・${plays[it.id].length}回</div>`:''}
       ${it.genre?`<span class='genre'>${esc(it.genre)}</span>`:''}
       ${it.summary?`<p class='sum'>${esc(it.summary)}</p>`:''}
     </div>
@@ -238,8 +274,11 @@ function card(it){
 }
 function render(){
   const items = DATA.items||[];
-  const pc={0:items.length}; PLAYERS.forEach(p=>pc[p]=items.filter(i=>i.minP<=p && (p===8? i.maxP>=8 : p<=i.maxP)).length);
+  const pc={0:items.length}; PLAYERS.forEach(p=>pc[p]=items.filter(i=>fits(i,p)).length);
   chips($('#rowP'), [{k:0,label:'指定なし'}, ...PLAYERS.map(p=>({k:p,label:p===8?'8人以上':`${p}人`}))], 'p', pc);
+  chips($('#rowT'), [{k:0,label:'指定なし'},{k:15,label:'15分以内'},{k:30,label:'30分以内'},{k:60,label:'60分以内'},{k:61,label:'60分より長い'}], 't');
+  chips($('#rowA'), [{k:0,label:'指定なし'},{k:5,label:'5歳'},{k:6,label:'6歳'},{k:7,label:'7歳'},{k:8,label:'8歳'},{k:10,label:'10歳'},{k:12,label:'12歳'}], 'a');
+  chips($('#rowR'), [{k:'all',label:'すべて'},{k:'fav',label:'★ お気に入り'},{k:'yet',label:'まだ記録なし'},{k:'done',label:'遊んだことあり'}], 'r', {fav:items.filter(i=>favs.has(i.id)).length, yet:items.filter(i=>!lastPlay(i)).length, done:items.filter(lastPlay).length});
   const wc={all:items.length}; items.forEach(i=>wc[i.weight]=(wc[i.weight]||0)+1);
   chips($('#rowW'), [{k:'all',label:'すべて'}, ...WEIGHTS.map(w=>({k:w.k,label:w.k,c:w.c,title:w.d}))], 'w', wc);
   const gc={all:items.length}; items.forEach(i=>gc[i.genre]=(gc[i.genre]||0)+1);
@@ -256,11 +295,25 @@ function render(){
     html=`<div class='grid'>${list.map(card).join('')}</div>`;
   }
   $('#list').innerHTML = html || (items.length?`<p class='empty'>条件に合うゲームはありません。絞り込みを変えてみてください。</p>`:`<p class='empty'>ゲームの一覧を読み込み中です…</p>`);
+  $('#pick').disabled = !list.length; $('#clear').hidden = !(state.p||state.t||state.a||state.r!=='all'||state.w!=='all'||state.g!=='all'||state.l!=='all'||state.q);
   $('#stAll').textContent = items.length+'個';
   $('#stCloset').textContent = cl+'個';
   $('#stShow').textContent = list.length+'個';
 }
 
+// 同じジャンルか共通のタグが多く、重さと時間が近いもの
+function similar(it){
+  return (DATA.items||[]).filter(o=>o.id!==it.id).map(o=>({o, s:(o.genre===it.genre?3:0)+(o.tags||[]).filter(t=>(it.tags||[]).includes(t)).length*2+(o.weight===it.weight?1:0)-Math.min(2,Math.abs(tMid(o)-tMid(it))/30)})).filter(x=>x.s>=3).sort((a,b)=>b.s-a.s).slice(0,4).map(x=>x.o);
+}
+let picked = false;
+function drawActs(it){
+  const h = plays[it.id]||[];
+  $('#acts').innerHTML = `<button type='button' data-fav='${esc(it.id)}' aria-pressed='${favs.has(it.id)}'>${favs.has(it.id)?'★ お気に入り':'☆ お気に入り'}</button><button type='button' data-play='${esc(it.id)}'>✓ 今日遊んだ</button>${h.length?`<span class='sub'>これまで${h.length}回（前回 ${esc(Board.md(h[0]))}）</span><button type='button' data-undo='${esc(it.id)}'>直前の記録を取り消す</button>`:''}${picked?`<button type='button' data-again>🎲 もう一度選ぶ</button>`:''}`;
+}
+function pickOne(){
+  const cur = decodeURIComponent(location.hash.slice(1)); let a = (DATA.items||[]).filter(match); if(a.length>1) a = a.filter(i=>i.id!==cur); if(!a.length) return;
+  picked = true; openGame(a[Math.floor(Math.random()*a.length)].id);
+}
 function openGame(id){
   const it=(DATA.items||[]).find(i=>i.id===id); if(!it) return;
   const r=it.rules||{}; const v=it.video||{}; const vid=ytId(v.id);
@@ -276,7 +329,9 @@ function openGame(id){
       <button class='close' type='button' aria-label='閉じる' data-close>×</button>
     </div>
     <div class='dbody'>
+      <div class='acts' id='acts'></div>
       ${it.summary?`<p>${esc(it.summary)}</p>`:''}
+      ${list(it.tags).length?`<div class='acts'>${list(it.tags).map(t=>`<button class='tagbtn' type='button' data-tag='${esc(t)}'>#${esc(t)}</button>`).join('')}</div>`:''}
       ${vid?`<section><h3>遊び方の動画</h3><div class='video'><iframe src='https://www.youtube-nocookie.com/embed/${vid}' title='${esc(v.title||it.title+' の遊び方')}' loading='lazy' allow='accelerometer; encrypted-media; gyroscope; picture-in-picture' allowfullscreen referrerpolicy='strict-origin-when-cross-origin'></iframe></div><div class='vcap'>${esc(v.title||'')}${v.channel?`（${esc(v.channel)}）`:''}</div></section>`:''}
       ${list(it.expansions).length?`<section><h3>拡張・セット</h3><ul>${list(it.expansions).map(e=>`<li><b>${esc(e.name)}</b>${e.note?`<span style='color:var(--muted)'>：${esc(e.note)}</span>`:''}</li>`).join('')}</ul></section>`:''}
       ${r.goal?`<section><h3>目的・勝ち方</h3><p>${esc(r.goal)}</p></section>`:''}
@@ -284,18 +339,31 @@ function openGame(id){
       ${list(r.flow).length?`<section><h3>遊び方の流れ</h3><ol>${list(r.flow).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></section>`:''}
       ${r.end?`<section><h3>ゲームの終わり</h3><p>${esc(r.end)}</p></section>`:''}
       ${list(r.tips).length?`<section><h3>コツ・ポイント</h3><ul>${list(r.tips).map(s=>`<li>${esc(s)}</li>`).join('')}</ul></section>`:''}
-      <section class='links'>${safeUrl(it.url)?`<a href='${esc(it.url)}' target='_blank' rel='noopener'>公式・紹介ページ ↗</a>`:''}${vid?`<a href='https://www.youtube.com/watch?v=${vid}' target='_blank' rel='noopener'>YouTubeで見る ↗</a>`:''}</section>
+      ${similar(it).length?`<section><h3>似ているゲーム</h3><div class='near'>${similar(it).map(o=>`<button type='button' data-open='${esc(o.id)}'>${esc(o.title)}<small>${esc(pTxt(o))}・${esc(tTxt(o))}・${esc(o.weight)}</small></button>`).join('')}</div></section>`:''}
+      <section class='links'>${vid?'':`<a href='https://www.youtube.com/results?search_query=${encodeURIComponent(it.title+' ボードゲーム 遊び方')}' target='_blank' rel='noopener'>遊び方の動画をYouTubeで探す ↗</a>`}${safeUrl(it.url)?`<a href='${esc(it.url)}' target='_blank' rel='noopener'>公式・紹介ページ ↗</a>`:''}${vid?`<a href='https://www.youtube.com/watch?v=${vid}' target='_blank' rel='noopener'>YouTubeで見る ↗</a>`:''}</section>
     </div>`;
+  drawActs(it);
   const d=$('#dlg'); if(!d.open) d.showModal(); $('#dlgIn .dbody').scrollTop=0;
   history.replaceState(null,'','#'+encodeURIComponent(id));
 }
 function closeGame(){ const d=$('#dlg'); if(d.open) d.close(); }
-$('#dlg').addEventListener('close',()=>{ $('#dlgIn').innerHTML=''; history.replaceState(null,'',location.pathname); });
-$('#dlg').addEventListener('click',e=>{ if(e.target.closest('[data-close]') || e.target===$('#dlg')) closeGame(); });
+$('#dlg').addEventListener('close',()=>{ picked=false; $('#dlgIn').innerHTML=''; history.replaceState(null,'',location.pathname); });
+$('#dlg').addEventListener('click',e=>{
+  const x = s => e.target.closest('['+s+']'), find = id => DATA.items.find(i=>i.id===id); let b;
+  if(b=x('data-fav')){ const id=b.dataset.fav; favs.has(id)?favs.delete(id):favs.add(id); keep('bg-favs-v1',[...favs]); drawActs(find(id)); render(); return; }
+  if(b=x('data-play')){ const id=b.dataset.play; plays[id]=[Board.today(), ...(plays[id]||[])]; keep('bg-plays-v1',plays); drawActs(find(id)); render(); return; }
+  if(b=x('data-undo')){ const id=b.dataset.undo; plays[id].shift(); if(!plays[id].length) delete plays[id]; keep('bg-plays-v1',plays); drawActs(find(id)); render(); return; }
+  if(x('data-again')){ pickOne(); return; }
+  if(b=x('data-open')){ picked=false; openGame(b.dataset.open); return; }
+  if(b=x('data-tag')){ closeGame(); state.q=b.dataset.tag; $('#q').value=state.q; render(); return; }
+ if(e.target.closest('[data-close]') || e.target===$('#dlg')) closeGame(); });
 document.addEventListener('click',e=>{ const c=e.target.closest('.card'); if(c) openGame(c.dataset.id); });
 document.addEventListener('error',e=>{ const im=e.target; if(im && im.tagName==='IMG' && im.dataset.ph!=null){ const d=document.createElement('div'); d.className='ph'; d.textContent=im.dataset.ph; im.replaceWith(d); } },true);
 let qt; $('#q').addEventListener('input',e=>{ clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
 $('#sort').addEventListener('change',e=>{ state.sort=e.target.value; render(); });
+$('#pick').addEventListener('click', pickOne);
+$('#clear').addEventListener('click', () => { Object.assign(state,{p:0,t:0,a:0,r:'all',w:'all',g:'all',l:'all',q:''}); $('#q').value=''; render(); });
+Board.topButton();
 render();
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{ if(d&&Array.isArray(d.items)){ DATA=d; render(); const h=decodeURIComponent(location.hash.slice(1)); if(h) openGame(h); } }).catch(()=>{ $('#list').innerHTML=`<p class='empty'>データを読み込めませんでした。時間をおいて開き直してください。</p>`; });
 </script>

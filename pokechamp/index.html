@@ -227,8 +227,47 @@ footer a{color:var(--muted)}
 .chg .lst.it img{width:28px;height:28px;margin:0 2px}
 @media (max-width:480px){.chg .lst{grid-template-columns:1fr 1fr}}
 .grp h3 .gdate{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:12px;letter-spacing:0;color:var(--ink);background:var(--sunk);border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-weight:700}
+/* 採用率・絞り込み・スマホの切り替え */
+:root{--accent:var(--brand);--accent-ink:var(--surface)}
+.use{border:1px solid var(--line);border-radius:10px;background:var(--bg);margin-top:10px}
+.use>summary{cursor:pointer;font-weight:700;font-size:13px;padding:9px 12px}
+.use>summary small{font-weight:500;color:var(--muted);margin-left:6px}
+.use-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:2px 12px;padding:0 10px 10px}
+.use-l button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:22px 36px minmax(0,1fr) auto;gap:6px;align-items:center;width:100%;padding:2px 4px;border-radius:8px;font-size:12.5px}
+.use-l button:hover,.use-l button[aria-pressed="true"]{background:var(--sunk)}
+.use-l button:focus-visible{outline:2px solid var(--brand)}
+.use-l .r{font-family:var(--f-data);font-size:11px;color:var(--muted);text-align:right}
+.use-l img{width:40px;height:40px;margin:-4px}
+.use-l .n{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.use-l .n i{display:block;height:4px;border-radius:9px;background:var(--acc);margin-top:2px;min-width:2px}
+.use-l .p{font-family:var(--f-data);font-weight:700}
+.use-l .p small{font-weight:500;color:var(--muted);margin-left:4px}
+.use .bx-link{margin:0 8px 8px}
+.focus{border:1px solid var(--acc);border-radius:10px;padding:10px 12px;margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.focus-h{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.focus-h img{width:52px;height:52px;margin:-6px 0}
+.focus-h button{margin-left:auto}
+.focus dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;font-size:12.5px}
+.focus dt{color:var(--muted);white-space:nowrap}.focus dt small{display:block;font-size:10.5px}
+.focus dd{margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.focus dd span,.focus dd button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:1px 8px;font-size:12.5px}
+.focus dd b{font-family:var(--f-data);font-size:11px;color:var(--muted);margin-left:4px}
+.pk.hit{outline:2px solid var(--star)}
+.gmore{display:block;margin:8px auto 0;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:5px 16px;font-size:12.5px;font-weight:700}
+.copy{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:4px 10px;font-size:12px}
+.foot .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chk{display:inline-flex;gap:6px;align-items:center;font-size:13px}.chk input{margin:0;width:18px;height:18px}
+.bx-seg.fmtsw{display:none}
+.toolbar #q{flex:1 1 340px;max-width:560px}
+.toolbar .legend{flex-basis:100%}
+@media (max-width:900px){
+ .bx-seg.fmtsw{display:flex;position:sticky;top:0;z-index:25;background:var(--bg);padding:6px 0;margin:-6px 0}
+ .fmtsw button{flex:1;padding:9px 0;font-size:15px}
+ .split[data-only="single"] .pane.double,.split[data-only="double"] .pane.single{display:none}
+}
 .grp h3 .gdate em{font-style:normal;font-weight:500;color:var(--muted)}
 </style>
+<link rel="stylesheet" href="../assets/board.css?v=1">
 </head>
 <body>
 
@@ -253,7 +292,9 @@ footer a{color:var(--muted)}
   <button class="chg-btn" id="chgBtn" type="button" aria-expanded="false" aria-controls="chg" hidden></button>
   <section class="chg" id="chg" aria-live="polite" hidden></section>
   <div class="toolbar">
-    <input id="q" type="search" placeholder="ポケモン名・プレイヤー・大会名で絞り込み（例：ガブリアス）" aria-label="絞り込み">
+    <input id="q" type="search" placeholder="ポケモン・持ち物・技・人で絞り込み（空白で複数。例：ガブリアス スカーフ）" aria-label="絞り込み">
+    <label class="chk"><input type="checkbox" id="onlyDetail">技まで分かる構築だけ</label>
+    <button class="bx-link" id="clear" type="button" hidden>絞り込みを解除</button>
     <div class="legend" id="legend"></div>
   </div>
 
@@ -275,7 +316,8 @@ footer a{color:var(--muted)}
     <div class="fav-list" id="favList"></div>
   </section>
 
-  <div class="split">
+  <div class="bx-seg fmtsw" id="fmtsw" role="group" aria-label="シングルとダブルの切り替え"><button type="button" data-f="single" aria-pressed="true">シングル</button><button type="button" data-f="double" aria-pressed="false">ダブル</button></div>
+  <div class="split" id="split" data-only="single">
     <section class="pane single" aria-label="シングル">
       <div class="pane-head">
         <div class="pane-title"><h2>シングル <span class="sym">SINGLES</span></h2></div>
@@ -310,6 +352,7 @@ footer a{color:var(--muted)}
   </footer>
 </div>
 
+<script src="../assets/board.js?v=1"></script>
 <script>
 const DEFAULT_DATA = {"builds": [], "notes": {}};
 
@@ -405,14 +448,15 @@ function showPop(pk){
   const x = Math.max(8, Math.min(r.left + r.width/2 - w/2, vw - w - 8)); el.style.left = (x - r.left - pk.clientLeft) + "px";
   el.classList.toggle("up", r.bottom + ht + 14 > innerHeight && r.top - ht - 14 > 0);
 }
-function teamHTML(b, q){
+function teamHTML(b, q, mon){
+  const words = Board.norm(q).split(/\s+/).filter(Boolean);
   return '<div class="team">' + (b.mons || []).map(function(m, i){
     const p = parseMon(m);
     if(/記事参照/.test(p.name)) return '<div class="pk txt">' + esc(p.name) + '</div>';
     const id = baseIconId(p.base); const t = typeOf(p.base);
     const it = itemOf(b, i, p);
     const hasSet = b.sets && b.sets[i] && (b.sets[i].item || (b.sets[i].moves && b.sets[i].moves.length));
-    return '<div class="pk' + (q && p.name.includes(q) ? ' hit' : '') + '" data-b="' + esc(b.id) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="' + esc(p.name) + (it ? '（' + esc(it.name) + '）' : '') + 'の詳細" style="--t:var(--t-' + (t || 'none') + ')">' + (p.mega ? '<span class="mgb">MEGA</span>' : '') + (hasSet ? '<span class="dot" title="詳細あり"></span>' : '') + (id ? '<img src="' + iconUrl(id) + '" alt="" loading="lazy" width="60" height="60">' : '<span class="noimg">?</span>') + (it && it.url ? '<img class="itm" src="' + esc(it.url) + '" alt="" title="' + esc(it.name) + '" loading="lazy" onerror="this.remove()">' : '') + '<span class="nm">' + esc(p.name) + '</span></div>';
+    return '<div class="pk' + (p.base===mon || words.some(w => Board.norm((p.mega?'メガ':'')+p.name).includes(w)) ? ' hit' : '') + '" data-b="' + esc(b.id) + '" data-i="' + i + '" tabindex="0" role="button" aria-label="' + esc(p.name) + (it ? '（' + esc(it.name) + '）' : '') + 'の詳細" style="--t:var(--t-' + (t || 'none') + ')">' + (p.mega ? '<span class="mgb">MEGA</span>' : '') + (hasSet ? '<span class="dot" title="詳細あり"></span>' : '') + (id ? '<img src="' + iconUrl(id) + '" alt="" loading="lazy" width="60" height="60">' : '<span class="noimg">?</span>') + (it && it.url ? '<img class="itm" src="' + esc(it.url) + '" alt="" title="' + esc(it.name) + '" loading="lazy" onerror="this.remove()">' : '') + '<span class="nm">' + esc(p.name) + '</span></div>';
   }).join('') + '</div>';
 }
 
@@ -426,7 +470,7 @@ function typeOf(n){
 const $ = s => document.querySelector(s);
 const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//i.test(String(u||"")) ? String(u) : "#";
-const state = {single:"all", double:"all", q:"", reg:""};
+const state = {single:"all", double:"all", q:"", reg:"", detail:false, mon:{single:"",double:""}, useAll:{}, useOpen:{}, more:{}};
 let DATA = DEFAULT_DATA;
 let favs = new Map();
 let store = null;
@@ -440,7 +484,39 @@ function monHTML(m, q){
   const t = typeOf(n); const hit = q && n.includes(q);
   return `<span class="mon${hit?" hit":""}" style="--t:var(--t-${t||"none"})" title="${t?TYPES[t]+"タイプ":""}">${mega?'<span class="mg">MEGA</span>':""}${esc(n)}</span>`;
 }
-function matches(b,q){ if(!q) return true; const extra = (b.sets||[]).map(function(s){ return s ? [s.item,s.ability,s.nature].concat(s.moves||[]).join(" ") : ""; }); return [b.title,b.who,b.grp].concat(b.mons||[], extra).join(" ").includes(q); }
+function matches(b,q){ if(!q) return true; const extra = (b.sets||[]).map(function(s){ return s ? [s.item,s.ability,s.nature].concat(s.moves||[]).join(" ") : ""; }); return Board.hit([b.title,b.who,b.grp,b.place].concat((b.mons||[]).map(m => m.charAt(0)==="*" ? "メガ"+m.slice(1)+" "+m.slice(1) : m), extra).join(" "), q); }
+const hasMoves = b => (b.sets||[]).some(s => s && s.moves && s.moves.length);
+const baseOf = m => parseMon(m).base;
+const known = m => !/記事参照/.test(m);
+/* 採用率：いま表示している条件の構築から数える（流行構築の例と自分の構築は数えない） */
+function tally(list){ const m = new Map(); list.forEach(k => m.set(k,(m.get(k)||0)+1)); return [...m].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0],"ja")); }
+const pct = (n,d) => d ? Math.round(n/d*100)+"%" : "—";
+function usageHTML(fmt, pool){
+  const list = pool.filter(b => b.kind!=="trend" && b.kind!=="mine"), n = list.length, mon = state.mon[fmt]; if(!n) return "";
+  const rank = tally(list.flatMap(b => [...new Set((b.mons||[]).filter(known).map(baseOf))])), top = state.useAll[fmt] ? rank : rank.slice(0,12), max = rank[0][1];
+  let h = "";
+  if(mon){
+    const own = list.filter(b => (b.mons||[]).some(m => baseOf(m)===mon)), at = own.map(b => { const i = b.mons.findIndex(m => baseOf(m)===mon); return {b, i, p:parseMon(b.mons[i]), s:(b.sets||[])[i]||{}}; });
+    const mega = tally(at.filter(x=>x.p.mega).map(x=>"メガ"+x.p.name)), mate = tally(own.flatMap(b => [...new Set(b.mons.filter(known).map(baseOf))].filter(x=>x!==mon))).slice(0,8);
+    const items = at.map(x => itemOf(x.b,x.i,x.p)).filter(Boolean).map(x=>x.name), mv = at.filter(x=>(x.s.moves||[]).length), nat = at.map(x=>x.s.nature).filter(Boolean);
+    const tags = (a,d) => a.map(([k,c]) => `<span>${esc(k)}<b>${pct(c,d)}</b></span>`).join("");
+    const row = (t,d,x) => x ? `<dt>${t}<small>${d}件から</small></dt><dd>${x}</dd>` : "", id = baseIconId(mon);
+    h += `<div class="focus"><div class="focus-h">${id?`<img src="${iconUrl(id)}" alt="">`:""}<span>${esc(mon)} <small style="color:var(--muted);font-weight:500">採用 ${own.length}件（${pct(own.length,n)}）</small></span><button class="copy" type="button" data-unmon="${fmt}">× 解除</button></div><dl>`
+      + row("メガシンカ", own.length, tags(mega, own.length))
+      + row("同じチーム", own.length, mate.map(([k,c]) => `<button type="button" data-mon="${esc(k)}" data-f="${fmt}">${esc(k)}<b>${pct(c,own.length)}</b></button>`).join(""))
+      + row("持ち物", items.length, tags(tally(items).slice(0,8), items.length))
+      + row("技", mv.length, tags(tally(mv.flatMap(x => [...new Set(x.s.moves.map(m => moveOf(m).n))])).slice(0,10), mv.length))
+      + row("性格", nat.length, tags(tally(nat).slice(0,5), nat.length)) + `</dl></div>`;
+  }
+  const open = fmt in state.useOpen ? state.useOpen[fmt] : innerWidth > 900;
+  return h + `<details class="use" data-use="${fmt}"${open?" open":""}><summary>採用率ランキング<small>下の${n}構築から集計・押すと絞り込み</small></summary><div class="use-l">` + top.map(([k,c]) => { const id = baseIconId(k), r = rank.findIndex(x=>x[1]===c)+1;
+    return `<button type="button" data-mon="${esc(k)}" data-f="${fmt}" aria-pressed="${mon===k}"><span class="r">${r}</span>${id?`<img src="${iconUrl(id)}" alt="" loading="lazy">`:"<span></span>"}<span class="n">${esc(k)}<i style="width:${(c/max*100).toFixed(1)}%"></i></span><span class="p">${pct(c,n)}<small>${c}</small></span></button>`; }).join("")
+    + `</div>${rank.length>12?`<button class="bx-link" type="button" data-useall="${fmt}">${state.useAll[fmt]?"上位だけにする":`すべて見る（${rank.length}匹）`}</button>`:""}</details>`;
+}
+/* 6体を文章でコピーする（分かっている持ち物・技も付ける） */
+function teamText(b){
+  return [`${b.place} ${b.title}（${b.who}）`].concat((b.mons||[]).map((m,i) => { const p = parseMon(m), s = (b.sets||[])[i]||{}, it = itemOf(b,i,p); return "・"+(p.mega?"メガ":"")+p.name+(it?" @ "+it.name:"")+[s.nature,s.ability].filter(Boolean).map(x=>" / "+x).join("")+((s.moves||[]).length?"\n　"+s.moves.join("・"):""); }), safeUrl(b.url)!=="#" ? [b.url] : []).join("\n");
+}
 function renderLegend(){
   $("#legend").innerHTML = '<span class="hint">アイコンにカーソルを合わせる（スマホはタップ）と、タイプ・特性・性格・持ち物・技・能力値が表示されます。⇄ でメガシンカ前後を切り替えられます。</span>';
 }
@@ -531,7 +607,9 @@ function renderChg(){
 }
 function renderPane(fmt){
   const k = state[fmt], q = state.q;
-  const list = (DATA.builds||[]).filter(b => b.fmt===fmt && (!state.reg||b.reg===state.reg) && (k==="all"||b.kind===k) && matches(b,q));
+  const pool = (DATA.builds||[]).filter(b => b.fmt===fmt && (!state.reg||b.reg===state.reg) && (k==="all"||b.kind===k) && (!state.detail||hasMoves(b)) && matches(b,q));
+  if(state.mon[fmt] && !pool.some(b => (b.mons||[]).some(m => baseOf(m)===state.mon[fmt]))) state.mon[fmt] = "";
+  const mon = state.mon[fmt], list = mon ? pool.filter(b => (b.mons||[]).some(m => baseOf(m)===mon)) : pool;
   const groups = new Map();
   list.forEach(b => { if(!groups.has(b.grp)) groups.set(b.grp,[]); groups.get(b.grp).push(b); });
   let html = "";
@@ -539,6 +617,9 @@ function renderPane(fmt){
   (k==="all" ? [] : [k]).forEach(kk => {
     if(notes[kk]){ const ln = NOTE_LINKS[fmt+":"+kk]; html += `<div class="note-box">${esc(notes[kk])}${ln?" "+ln:""}</div>`; }
   });
+  html += usageHTML(fmt, pool);
+  $("#clear").hidden = !(state.q||state.detail||state.mon.single||state.mon.double);
+  const LIM = 8, narrow = !!(q||mon||state.detail);
   const PO = {"優勝":1,"準優勝":2,"ベスト4":3,"ベスト8":5,"ベスト16":9,"ベスト32":17};
   const rk = b => { const p = b.place||""; if(PO[p]) return PO[p]; const m = /^(\d+)位/.exec(p); return m ? +m[1] : 1e9; };
   groups.forEach(items => items.sort((a,b)=>rk(a)-rk(b)));
@@ -546,15 +627,15 @@ function renderPane(fmt){
   glist.sort((x,y) => (y.mine-x.mine) || (y.r.e||"").localeCompare(x.r.e||""));
   glist.forEach(({g,items,r}) => {
     const lbl = dateLabel(r), ago = agoLabel(r.e);
-    html += `<div class="grp"><h3>${esc(g)}${lbl?`<span class="gdate">${esc(lbl)}${ago?`<em>${esc(ago)}</em>`:""}</span>`:""}</h3><div class="cards">` + items.map(b => {
+    html += `<div class="grp"><h3>${esc(g)}${lbl?`<span class="gdate">${esc(lbl)}${ago?`<em>${esc(ago)}</em>`:""}</span>`:""}<span class="cnt">${items.length}件</span></h3><div class="cards">` + (narrow||state.more[fmt+g] ? items : items.slice(0,LIM)).map(b => {
       const on = favs.has(b.id);
       return `<article class="card${b.kind==="mine"?" mine":""}">
         <div class="place">${esc(b.place)}${b.sub?`<small>${esc(b.sub)}</small>`:""}</div>
         <div class="name"><span class="ttl">${esc(b.title)}</span><span class="who">${esc(b.who)}</span></div>
         <button class="star" type="button" data-id="${esc(b.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}" title="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button>
-        ${teamHTML(b,q)}
-        <div class="foot"><span>出典：${esc(b.src)}</span>${safeUrl(b.url)!=="#"?`<a class="go" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${b.kind==="tourney"||b.kind==="offline"?"大会・構築ページを見る":"構築記事を見る"} ↗</a>`:""}</div>
-      </article>`;}).join("") + `</div></div>`;
+        ${teamHTML(b,q,mon)}
+        <div class="foot"><span>出典：${esc(b.src)}</span><span class="r"><button class="copy" type="button" data-copy="${esc(b.id)}">6体をコピー</button>${safeUrl(b.url)!=="#"?`<a class="go" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${b.kind==="tourney"||b.kind==="offline"?"大会・構築ページを見る":"構築記事を見る"} ↗</a>`:""}</span></div>
+      </article>`;}).join("") + `</div>${!narrow&&!state.more[fmt+g]&&items.length>LIM?`<button class="gmore" type="button" data-more="${esc(g)}" data-f="${fmt}">残り${items.length-LIM}件を表示</button>`:""}</div>`;
   });
   if(!groups.size) html += `<p class="empty">条件に合う構築はまだありません。</p>`;
   $("#pane-"+fmt).innerHTML = html;
@@ -603,6 +684,14 @@ async function init(){
 ["mouseover","focusin"].forEach(ev => document.addEventListener(ev, e => { const pk = e.target.closest && e.target.closest(".pk:not(.txt)"); if(pk && !e.target.closest(".pop") && !(e.relatedTarget && pk.contains(e.relatedTarget))) showPop(pk); }));
 document.addEventListener("keydown", e => { if((e.key==="Enter"||e.key===" ") && e.target.matches && e.target.matches(".pk:not(.txt)")){ e.preventDefault(); e.target.click(); } });
 document.addEventListener("click", e => {
+  const mb = e.target.closest("[data-mon]");
+  if(mb){ const f = mb.dataset.f; state.mon[f] = state.mon[f]===mb.dataset.mon ? "" : mb.dataset.mon; renderPane(f); const t = $("#pane-"+f+" .focus"); if(t) t.scrollIntoView({block:"nearest"}); return; }
+  const um = e.target.closest("[data-unmon]"); if(um){ state.mon[um.dataset.unmon] = ""; renderPane(um.dataset.unmon); return; }
+  const ua = e.target.closest("[data-useall]"); if(ua){ const f = ua.dataset.useall; state.useAll[f] = !state.useAll[f]; renderPane(f); return; }
+  const mo = e.target.closest("[data-more]"); if(mo){ state.more[mo.dataset.f+mo.dataset.more] = true; renderPane(mo.dataset.f); return; }
+  const cp = e.target.closest("[data-copy]"); if(cp){ const b = DATA.builds.find(x=>x.id===cp.dataset.copy); Promise.resolve().then(()=>navigator.clipboard.writeText(teamText(b))).then(()=>{ cp.textContent="コピーしました"; }, ()=>{ cp.textContent="コピーできませんでした"; }); setTimeout(()=>{ cp.textContent="6体をコピー"; },1800); return; }
+  const fs = e.target.closest("#fmtsw button"); if(fs){ $("#split").dataset.only = fs.dataset.f; $("#fmtsw").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", String(b===fs))); return; }
+  if(e.target.closest("#clear")){ state.q=""; $("#q").value=""; state.detail=false; $("#onlyDetail").checked=false; state.mon={single:"",double:""}; renderPane("single"); renderPane("double"); return; }
   const sw = e.target.closest(".swap");
   if(sw){
     const pk = sw.closest(".pk"), el = sw.closest(".pop"), b = (DATA.builds||[]).find(x=>x.id===pk.dataset.b);
@@ -635,6 +724,9 @@ document.addEventListener("click", e => {
   }
 });
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); renderPane("single"); renderPane("double"); },120); });
+$("#onlyDetail").addEventListener("change", e => { state.detail = e.target.checked; renderPane("single"); renderPane("double"); });
+document.addEventListener("toggle", e => { const d = e.target; if(d.dataset && d.dataset.use && d.isConnected) state.useOpen[d.dataset.use] = d.open; }, true);
+Board.topButton();
 const form = $("#addForm"), tg = $("#toggleAdd");
 function showForm(v){ form.hidden=!v; tg.setAttribute("aria-expanded", String(v)); if(v) $("#fUrl").focus(); }
 tg.addEventListener("click", ()=>showForm(form.hidden));

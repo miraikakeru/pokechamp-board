@@ -3,124 +3,220 @@
 <head>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<meta name='theme-color' content='#fbf3e4' media='(prefers-color-scheme:light)'>
+<meta name='theme-color' content='#1b1613' media='(prefers-color-scheme:dark)'>
 <title>安間の好きなものまとめサイト</title>
 <link rel='icon' href='favicon.svg' type='image/svg+xml'>
+<link rel='apple-touch-icon' href='apple-touch-icon.png'>
 <link rel='preconnect' href='https://fonts.googleapis.com'>
-<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap'>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap'>
 <style>
-:root{--bg:#eef4f0;--surface:#ffffff;--sunk:#e1ece5;--ink:#0d261c;--muted:#4f6d5e;--line:#cfe0d6;--band:#0a3326;--band-2:#0f4a36;--band-ink:#ecfff5;--band-muted:#9ccfb6;--accent:#0c7a4f;--accent-ink:#ffffff;--glow:#3fd197;--f-body:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif;--f-data:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#08130e;--surface:#0f2119;--sunk:#152d22;--ink:#e3f0e9;--muted:#8fb3a2;--line:#20392d;--band:#0b2a1f;--band-2:#103a2b;--band-muted:#86c4a6;--accent:#3fd197;--accent-ink:#06150f;color-scheme:dark}}
+/* Layout: 棚に並んだ7つの置き物（押すと各ボードへ）→ いま見ておきたいこと → 絵のついたボード一覧 */
+:root{--bg:#fbf3e4;--surface:#fffdf8;--ink:#2b211b;--muted:#75655a;--line:#e8dac3;--wood:#c58f58;--wood-2:#9a6a3c;--wall:#f5e6cb;--dot:#ead6b4;
+  --f-d:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Zen Kaku Gothic New',sans-serif;--f-b:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1613;--surface:#27201b;--ink:#f6ece0;--muted:#bda998;--line:#40352d;--wood:#8a6038;--wood-2:#5d3f24;--wall:#2a211a;--dot:#3a2e24;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.7}
-a:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
-.hero{color:var(--band-ink);background:linear-gradient(120deg,var(--band) 0%,var(--band) 55%,var(--band-2) 100%);padding:calc(56px + env(safe-area-inset-top,0px)) 16px 48px;position:relative;overflow:hidden}
-.hero::after{content:'';position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 1px,transparent 1px 22px)}
-.hero-in{max-width:1080px;margin:0 auto;position:relative;z-index:1;display:flex;flex-direction:column;gap:14px}
-.eyebrow{font-family:var(--f-data);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--band-muted);display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:'';width:28px;height:2px;background:var(--glow)}
-h1{margin:0;font-weight:900;font-size:clamp(28px,5.2vw,52px);line-height:1.15;letter-spacing:.02em;text-wrap:balance}
-h1 .em{color:var(--glow)}
-.lead{margin:0;color:var(--band-muted);max-width:52ch}
-main{max-width:1080px;margin:0 auto;padding:36px 16px 64px;display:flex;flex-direction:column;gap:20px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.sec-head h2{margin:0;font-size:18px;letter-spacing:.04em}
-.count{font-family:var(--f-data);font-size:12px;color:var(--muted)}
-.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}
-.board{display:flex;flex-direction:column;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
-.board:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 10px 28px -16px var(--accent)}
-.top{display:flex;align-items:center;gap:12px}
-.mark{flex:none;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:var(--sunk);color:var(--accent)}
-.mark svg{width:24px;height:24px}
-.tag{font-family:var(--f-data);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.board h3{margin:0;font-size:19px;line-height:1.35}
-.board p{margin:0;color:var(--muted);font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:12px;padding:2px 10px;border-radius:99px;background:var(--sunk);color:var(--muted)}
-.go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:10px;padding:11px 16px;font-size:14px}
-.go .arr{transition:transform .2s}
-.board:hover .go .arr{transform:translateX(4px)}
-.soon{display:flex;flex-direction:column;justify-content:center;gap:6px;border:1.5px dashed var(--line);border-radius:14px;padding:20px;color:var(--muted);min-height:180px}
-.soon strong{color:var(--ink);font-size:15px}
-.soon span{font-size:13px}
-footer{max-width:1080px;margin:0 auto;padding:0 16px calc(40px + env(safe-area-inset-bottom,0px));font-size:12px;color:var(--muted)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-b);font-size:15px;line-height:1.7}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:12px}
+.in{max-width:1160px;margin:0 auto;padding-inline:20px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+
+/* 見出し：壁紙と棚 */
+.hero{background-color:var(--wall);background-image:radial-gradient(var(--dot) 2.2px,transparent 2.6px);background-size:26px 26px;border-bottom:1px solid var(--line);padding:calc(40px + env(safe-area-inset-top,0px)) 0 44px;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 48px;align-items:center}
+h1{margin:0;font-family:var(--f-d);font-weight:900;font-size:clamp(34px,5vw,58px);line-height:1.22;letter-spacing:.01em}
+h1 .em{display:inline-block;background:linear-gradient(transparent 68%,#ffc83d 68% 94%,transparent 94%);padding-inline:.06em}
+@media (prefers-color-scheme:dark){h1 .em{background:linear-gradient(transparent 68%,#a8730c 68% 94%,transparent 94%)}}
+.lead{margin:16px 0 0;color:var(--muted);max-width:32em}
+.shelf{display:grid;gap:22px}
+.tier{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));position:relative;padding:0 14px 16px}
+.tier::after{content:'';position:absolute;left:0;right:0;bottom:0;height:16px;border-radius:4px;background:linear-gradient(var(--wood) 0 9px,var(--wood-2) 9px);box-shadow:0 12px 14px -8px rgba(60,35,10,.35)}
+.tier a{display:flex;flex-direction:column;align-items:center;min-width:0}
+.tier svg{width:min(100%,132px);aspect-ratio:1;display:block;transition:transform .25s cubic-bezier(.3,1.6,.5,1);transform-origin:50% 100%}
+.tier a:hover svg{transform:translateY(-6px) rotate(-3deg)}
+.tier span{position:absolute;bottom:-19px;font-size:12px;font-weight:700;background:var(--c);color:#fff;border-radius:4px;padding:0 9px;z-index:1;white-space:nowrap}
+.shelf{padding-bottom:20px;gap:36px}
+
+main{padding-block:36px 56px;display:flex;flex-direction:column;gap:44px}
+h2{margin:0 0 14px;font-family:var(--f-d);font-weight:900;font-size:22px;line-height:1.4}
+
+/* いま見ておきたいこと */
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.now section{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px 16px 10px;min-width:0}
+.now h3{margin:0 0 4px;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.now h3 a{font-size:12.5px;color:var(--t);white-space:nowrap}
+.now h3 a:hover{text-decoration:underline}
+.now ul{list-style:none;margin:0;padding:0}
+.now li+li{border-top:1px dashed var(--line)}
+.now li a{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;padding:8px 0;font-size:13.5px;line-height:1.5}
+.now li b{color:var(--t);font-size:12.5px;line-height:1.65;white-space:nowrap}
+.now li span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.now li a:hover span{text-decoration:underline}
+.now p{margin:6px 0;color:var(--muted);font-size:13.5px}
+
+/* ボード一覧 */
+.boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.board{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;min-width:0;transition:transform .2s,box-shadow .2s}
+.board:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px var(--c)}
+.art{position:relative;background:var(--c)}
+.art svg{display:block;width:100%;height:auto}
+.new{position:absolute;right:12px;top:12px;background:#fff;color:#2b211b;font-size:12px;font-weight:700;border-radius:99px;padding:2px 11px}
+.txt{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.board h3{margin:0;font-family:var(--f-d);font-weight:900;font-size:19px;line-height:1.4}
+.board p{margin:0;color:var(--muted);font-size:13.5px}
+.meta{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--muted)}
+.go{background:var(--c);color:#fff;font-weight:700;font-size:13.5px;border-radius:99px;padding:6px 16px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:12.5px;color:var(--muted)}
+
+/* 色：--c は塗り（白文字が読める濃さ）、--t は文字 */
+.c-poke{--c:#12804c;--t:#0f6e41}.c-goods{--c:#1f6fd6;--t:#1a5fb8}.c-ai{--c:#7a48d8;--t:#6a3bc4}
+.c-event{--c:#cf4520;--t:#b83a18}.c-game{--c:#946200;--t:#805500}.c-pay{--c:#0c7c88;--t:#0a6a75}.c-sake{--c:#2f3f78;--t:#2f3f78}
+@media (prefers-color-scheme:dark){.c-poke{--t:#5fd29a}.c-goods{--t:#83b8ff}.c-ai{--t:#c0a2ff}.c-event{--t:#ff9d7d}.c-game{--t:#f2c14e}.c-pay{--t:#66d0da}.c-sake{--t:#a9b8f0}}
+@media (max-width:900px){
+  .hero .in{grid-template-columns:1fr}.lead{max-width:none}
+  .now{grid-template-columns:1fr}.boards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .in{padding-inline:16px}.hero{padding-top:calc(26px + env(safe-area-inset-top,0px));padding-bottom:28px}
+  .tier{padding-inline:4px}.tier svg{width:min(100%,96px)}.tier span{font-size:11px;padding:0 7px}
+  .boards{grid-template-columns:1fr;gap:18px}main{gap:34px;padding-top:28px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.tier a:hover svg,.board:hover{transform:none}}
 </style>
 </head>
 <body>
+<!-- 置き物の絵（このサイト用に描いたもの）。棚と一覧の両方で使う -->
+<svg class='sprite' aria-hidden='true'>
+  <symbol id='o-poke' viewBox='0 0 120 120'>
+    <path d='M33 30H15c0 22 8 33 24 35M87 30h18c0 22-8 33-24 35' fill='none' stroke='#e0a21a' stroke-width='8' stroke-linecap='round'/>
+    <path d='M30 18h60v26c0 22-12 36-30 36S30 66 30 44z' fill='#ffc83d'/><path d='M30 18h16v44c-10-5-16-13-16-26z' fill='#ffe08a'/>
+    <path d='M53 78h14v16H53z' fill='#e0a21a'/><rect x='25' y='12' width='70' height='11' rx='5.5' fill='#ffd766'/>
+    <rect x='34' y='92' width='52' height='28' rx='5' fill='#0b4d2f'/><rect x='45' y='101' width='30' height='9' rx='2' fill='#ffd766'/>
+    <path d='M65 29 47 54h11l-4 18 19-26H61z' fill='#fff'/>
+  </symbol>
+  <symbol id='o-goods' viewBox='0 0 120 120'>
+    <circle cx='40' cy='25' r='12' fill='#b9793f'/><circle cx='80' cy='25' r='12' fill='#b9793f'/><circle cx='40' cy='25' r='6' fill='#f3c998'/><circle cx='80' cy='25' r='6' fill='#f3c998'/>
+    <circle cx='60' cy='44' r='29' fill='#c98a4d'/><ellipse cx='60' cy='52' rx='12' ry='9' fill='#f6dcb8'/><ellipse cx='60' cy='48' rx='4.5' ry='3.2' fill='#3b2618'/><circle cx='47' cy='41' r='3.4' fill='#3b2618'/><circle cx='73' cy='41' r='3.4' fill='#3b2618'/>
+    <path d='M18 62h84l6 58H12z' fill='#3d8df2'/><path d='M18 62h24l-4 58H12z' fill='#6aaafa'/>
+    <ellipse cx='42' cy='64' rx='9' ry='7' fill='#c98a4d'/><ellipse cx='78' cy='64' rx='9' ry='7' fill='#c98a4d'/>
+    <path d='m60 78 5.4 10.6 11.8 1.8-8.4 8.4 1.9 11.8L60 105l-10.7 5.6 1.9-11.8-8.4-8.4 11.8-1.8z' fill='#ffd766'/>
+  </symbol>
+  <symbol id='o-ai' viewBox='0 0 120 120'>
+    <path d='M60 24V12' stroke='#5a2fb0' stroke-width='5'/><circle cx='60' cy='10' r='7' fill='#ffc83d'/>
+    <rect x='8' y='44' width='14' height='26' rx='6' fill='#5a2fb0'/><rect x='98' y='44' width='14' height='26' rx='6' fill='#5a2fb0'/>
+    <rect x='18' y='22' width='84' height='66' rx='22' fill='#b79bff'/><path d='M40 22h12L36 88h-1c-10 0-17-8-17-18V44c0-13 9-22 22-22z' fill='#d2c0ff'/>
+    <rect x='28' y='36' width='64' height='38' rx='15' fill='#2b1660'/><circle cx='46' cy='52' r='6' fill='#8ff5e0'/><circle cx='74' cy='52' r='6' fill='#8ff5e0'/><path d='M52 63c5 4 11 4 16 0' fill='none' stroke='#8ff5e0' stroke-width='3.4' stroke-linecap='round'/>
+    <path d='M38 92h44c9 0 14 6 14 14v14H24v-14c0-8 5-14 14-14z' fill='#8a63ec'/><circle cx='60' cy='106' r='6' fill='#ffd766'/>
+  </symbol>
+  <symbol id='o-event' viewBox='0 0 120 120'>
+    <path d='M60 0v14' stroke='#7a3a22' stroke-width='4'/><rect x='39' y='11' width='42' height='10' rx='3' fill='#7a3a22'/>
+    <ellipse cx='60' cy='61' rx='46' ry='42' fill='#f2552c'/><ellipse cx='60' cy='61' rx='27' ry='42' fill='#ff7a45'/><ellipse cx='60' cy='61' rx='9' ry='42' fill='#ffa05f'/>
+    <path d='M20 42h80M14 61h92M20 80h80' stroke='#c23c17' stroke-width='2.4'/>
+    <circle cx='60' cy='61' r='20' fill='#fff4dc'/><path d='M60 47v28M47 56h26M51 75l9-10 9 10' fill='none' stroke='#c23c17' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round'/>
+    <rect x='39' y='100' width='42' height='9' rx='3' fill='#7a3a22'/><path d='M50 109v11M60 109v11M70 109v11' stroke='#ffc83d' stroke-width='4'/>
+  </symbol>
+  <symbol id='o-game' viewBox='0 0 120 120'>
+    <path d='M43 8c9 0 15 7 15 15 0 5-2 9-5 12 14 4 29 10 29 19 0 6-6 9-19 8l15 46c1 5-1 7-6 7H54L43 92l-11 23H14c-5 0-7-2-6-7l15-46C10 63 4 60 4 54c0-9 15-15 29-19-3-3-5-7-5-12 0-8 6-15 15-15z' fill='#e0503a' transform='translate(0 5)'/>
+    <path d='M34 22c0-6 3-10 9-12-9-1-15 6-15 13 0 5 2 9 5 12C19 39 4 45 4 54c4-8 18-12 34-16-3-4-4-9-4-16z' fill='#ff8a72' transform='translate(0 5)'/>
+    <g transform='rotate(9 88 92)'><rect x='61' y='66' width='52' height='52' rx='11' fill='#fffaf0'/><path d='M61 107c17 5 35 5 52 0 0 7-4 11-11 11H72c-7 0-11-4-11-11z' fill='#ecdcc0'/><g fill='#2b211b'><circle cx='75' cy='80' r='4.8'/><circle cx='99' cy='80' r='4.8'/><circle cx='87' cy='91' r='4.8'/><circle cx='75' cy='102' r='4.8'/><circle cx='99' cy='102' r='4.8'/></g></g>
+  </symbol>
+  <symbol id='o-pay' viewBox='0 0 120 120'>
+    <circle cx='58' cy='17' r='15' fill='#ffc83d'/><circle cx='58' cy='17' r='10.5' fill='#ffe08a'/><path d='m53 11 5 6 5-6M58 17v8M53.5 19h9' fill='none' stroke='#a87200' stroke-width='2.4' stroke-linecap='round'/>
+    <path d='M28 100h14v20H30zM74 100h14l-2 20H74z' fill='#d8688a'/>
+    <path d='M12 66c-8-2-10-12-3-14' fill='none' stroke='#f08fab' stroke-width='5' stroke-linecap='round'/>
+    <ellipse cx='58' cy='74' rx='47' ry='36' fill='#f8a3bb'/><path d='M22 58c9-15 26-20 42-18-18 3-30 11-36 24z' fill='#ffc6d5'/>
+    <path d='M74 42c3-10 12-14 20-12-1 8-1 15-3 22z' fill='#ea85a3'/><rect x='43' y='40' width='30' height='6' rx='3' fill='#9c3d5c'/>
+    <rect x='95' y='66' width='20' height='24' rx='9' fill='#ea85a3'/><circle cx='102' cy='78' r='2.2' fill='#9c3d5c'/><circle cx='109' cy='78' r='2.2' fill='#9c3d5c'/><circle cx='86' cy='65' r='4' fill='#3b2030'/><circle cx='78' cy='78' r='6' fill='#f27c9f' opacity='.6'/>
+  </symbol>
+  <symbol id='o-sake' viewBox='0 0 120 120'>
+    <path d='M32 8h28c3 0 4 3 3 6-3 9-3 17 3 25 9 11 14 22 14 38 0 18-5 32-12 43H24C17 109 12 95 12 77c0-16 5-27 14-38 6-8 6-16 3-25-1-3 0-6 3-6z' fill='#fffaf0'/><path d='M32 8h9c-2 14-2 24-8 34-9 13-11 24-10 38 1 16 5 29 11 40H24C17 109 12 95 12 77c0-16 5-27 14-38 6-8 6-16 3-25-1-3 0-6 3-6z' fill='#fff'/>
+    <path d='M30 30c10 4 22 4 32 0M13 92c21 7 45 7 66 0' fill='none' stroke='#4566c4' stroke-width='5'/><path d='M46 50c8 8 13 13 13 20a13 13 0 0 1-26 0c0-7 5-12 13-20z' fill='#4566c4'/>
+    <path d='M72 88h42l-5 26c-1 4-3 6-7 6H84c-4 0-6-2-7-6z' fill='#f4ead8'/><ellipse cx='93' cy='88' rx='21' ry='7' fill='#fffaf0'/><ellipse cx='93' cy='89' rx='16' ry='4.6' fill='#4566c4'/><ellipse cx='93' cy='89' rx='9' ry='2.6' fill='#fffaf0'/>
+  </symbol>
+</svg>
+
 <header class='hero'>
-  <div class='hero-in'>
-    <div class='eyebrow'>Anma's Favorites</div>
-    <h1>安間の<span class='em'>好きなもの</span><br>まとめサイト</h1>
-    <p class='lead'>気になっていることを、毎日自動で集めて並べるボードの入口です。見たいボードを選んでください。</p>
+  <div class='in'>
+    <div>
+      <h1>安間の<br><span class='em'>好きなもの</span><br>まとめサイト</h1>
+      <p class='lead'>ポケモン、グッズ、AI、おでかけ、ボードゲーム、日本酒。気になる情報を自動で集めて、棚に並べています。見たいものを選んでください。</p>
+    </div>
+    <nav class='shelf' id='shelf' aria-label='ボードへの近道'></nav>
   </div>
 </header>
-<main>
-  <div class='sec-head'><h2>ボード一覧</h2><span class='count' id='count'></span></div>
-  <div class='boards' id='boards'></div>
+<main class='in'>
+  <div id='nowBox' hidden><h2>いま見ておきたいこと</h2><div class='now' id='now'></div></div>
+  <div><h2>ボード一覧</h2><div class='boards' id='boards'></div></div>
 </main>
-<footer>新しいボードができたら、ここに追加されます。</footer>
+<footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲーム・家計簿・日本酒を除く）。</div></footer>
+
+<script src='assets/board.js?v=1'></script>
 <script>
-// ボードを増やすときは、この配列に1件追加する
+/* ボードを増やすときは、この配列に1件追加する。
+   c：色のクラス（上の CSS）、obj：置き物の絵の id、bg：一覧の絵の背景（480×240 の SVG）、data：件数と更新日を読むファイル（無ければ省く） */
+const burst = (x,y,r,c) => Array.from({length:12},(_,i)=>{ const a=i*Math.PI/6, p=(k)=>`${(x+Math.cos(a)*r*k).toFixed(1)} ${(y+Math.sin(a)*r*k).toFixed(1)}`; return `<path d='M${p(.35)}L${p(i%2?.75:1)}' stroke='${c}' stroke-width='5' stroke-linecap='round'/>`; }).join('');
+const hexes = [[70,60],[122,90],[70,120],[122,150],[70,180],[358,60],[410,90],[358,120],[410,150],[358,180]];
+const hex = (x,y,r) => Array.from({length:6},(_,i)=>`${(x+r*Math.cos(i*Math.PI/3)).toFixed(1)},${(y+r*Math.sin(i*Math.PI/3)).toFixed(1)}`).join(' ');
 const BOARDS = [
-  {
-    title: 'ポケチャン上位構築ボード',
-    tag: 'Pokémon Champions',
-    desc: 'ランクマ最終上位と大会上位の構築を、シングルとダブルで並べて確認できます。',
-    chips: ['シングル', 'ダブル', '毎週土曜1時に自動更新'],
-    url: 'pokechamp/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' aria-hidden=\'true\'><circle cx=\'12\' cy=\'12\' r=\'9\'/><path d=\'M3 12h6M15 12h6\'/><circle cx=\'12\' cy=\'12\' r=\'3\'/></svg>'
-  },
-  {
-    title: 'グッズ情報まとめボード',
-    tag: 'Pokémon · Marvel · HoYoverse',
-    desc: 'ポケモン、マーベル、原神・ゼンレスゾーンゼロ・崩壊：スターレイルの公式グッズとコラボ商品を発売日順にまとめています。',
-    chips: ['公式グッズ', 'コラボ', '毎週土曜4時に更新'],
-    url: 'goods/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\' aria-hidden=\'true\'><path d=\'M5 8h14l-1 12H6z\'/><path d=\'M9 8V6a3 3 0 0 1 6 0v2\'/></svg>'
-  },
-  {
-    title: 'AI情報ボード',
-    tag: 'Claude · ChatGPT · Gemini',
-    desc: 'Claude の基本・アップデート・使い方と、ChatGPT・Gemini・Grok などほかの生成AIのニュース、各社の現行モデル一覧をまとめています。',
-    chips: ['Claudeの基本', 'アップデート', 'ほかの生成AI', 'モデル一覧', '毎週土曜1時に自動更新'],
-    url: 'ai/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\' aria-hidden=\'true\'><path d=\'M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z\'/><path d=\'M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z\'/></svg>'
-  },
-  {
-    title: 'おでかけイベントボード',
-    tag: 'Festivals · Food · Music',
-    desc: '小平から電車・車でおおむね90分以内のお祭り・花火、グルメフェス、音楽フェス、家族向けイベントを開催日順にまとめています。',
-    chips: ['お祭り・花火', 'グルメ', '音楽フェス', '毎週土曜3時に自動更新'],
-    url: 'events/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\' aria-hidden=\'true\'><rect x=\'3\' y=\'5\' width=\'18\' height=\'16\' rx=\'2\'/><path d=\'M3 10h18M8 3v4M16 3v4\'/><path d=\'M12 12.5l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z\'/></svg>'
-  },
-  {
-    title: 'おうちボードゲーム棚',
-    tag: 'Board Games at Home',
-    desc: '家にあるボードゲームの一覧。人数・重さ・時間で探せて、タップするとルールの説明と遊び方の動画が見られます。',
-    chips: ['人数で探す', '重・中・軽', 'ルール＆動画', '押し入れ（2人用）'],
-    url: 'boardgames/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\' aria-hidden=\'true\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'3\'/><circle cx=\'8\' cy=\'8\' r=\'1.2\' fill=\'currentColor\'/><circle cx=\'16\' cy=\'8\' r=\'1.2\' fill=\'currentColor\'/><circle cx=\'12\' cy=\'12\' r=\'1.2\' fill=\'currentColor\'/><circle cx=\'8\' cy=\'16\' r=\'1.2\' fill=\'currentColor\'/><circle cx=\'16\' cy=\'16\' r=\'1.2\' fill=\'currentColor\'/></svg>'
-  },
-  {
-    title: '今月の支払い',
-    tag: 'Household Payments',
-    desc: '家計簿スプレッドシートの月ごとの支払いをすぐ確認。現金で払ったものはここから入力するとシートにも反映されます（合言葉が必要）。',
-    chips: ['月ごとの合計', '大分類・中分類で絞り込み', '現金払いを記録', '合言葉で保護'],
-    url: 'kakeibo/',
-    icon: '<svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\' aria-hidden=\'true\'><path d=\'M3 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1\'/><rect x=\'3\' y=\'8\' width=\'18\' height=\'12\' rx=\'2\'/><circle cx=\'16.5\' cy=\'14\' r=\'1.3\' fill=\'currentColor\'/></svg>'
-  }
+  { title:'ポケチャン上位構築ボード', short:'ポケチャン', c:'c-poke', obj:'o-poke', url:'pokechamp/', data:'pokechamp/data.json',
+    desc:'ランクマと大会の上位構築を、シングルとダブルで比較。採用率や同じチームのポケモンも分かります。',
+    bg:`<rect width='480' height='240' fill='#12804c'/><path d='M240 0h240v240H190z' fill='#0e6b3f'/>` + hexes.map(([x,y],i)=>`<polygon points='${hex(x,y,29)}' fill='${['#e5672c','#3b82d6','#3fa34d','#e2b616','#e5508a','#5a3fd6','#5cc0c9','#c49a4a','#9a45b0','#7f98a8'][i]}' stroke='#fff' stroke-width='3' stroke-opacity='.85'/>`).join('') },
+  { title:'グッズ情報まとめボード', short:'グッズ', c:'c-goods', obj:'o-goods', url:'goods/', data:'goods/data.json',
+    desc:'ポケモン、マーベル、原神・ゼンゼロ・スターレイルのグッズとコラボ。発売日と締切をカレンダーで確認できます。',
+    bg:`<rect width='480' height='240' fill='#1f6fd6'/><g fill='#3f8bec'>${[0,1,2,3,4,5].map(i=>`<path d='M${i*80} 0h40v44a20 20 0 0 1-40 0z'/>`).join('')}</g><g fill='#fff' fill-opacity='.95'>${[1,3,5].map(i=>`<path d='M${i*80-40} 0h40v44a20 20 0 0 1-40 0z'/>`).join('')}</g><rect y='206' width='480' height='34' fill='#174f9c'/><rect x='54' y='128' width='70' height='78' rx='6' fill='#ffc83d'/><path d='M83 128h12v78H83zM54 156h70v12H54z' fill='#e0503a'/><path d='M89 128c-26-4-24-26-10-22 7 2 10 12 10 22zm0 0c26-4 24-26 10-22-7 2-10 12-10 22z' fill='#e0503a'/><rect x='352' y='150' width='82' height='56' rx='6' fill='#ff9dbd'/><path d='M352 174h82v10h-82z' fill='#fff'/><circle cx='393' cy='128' r='22' fill='#8ff5e0'/><path d='M371 128h44' stroke='#174f9c' stroke-width='5'/>` },
+  { title:'AI情報ボード', short:'AI情報', c:'c-ai', obj:'o-ai', url:'ai/', data:'ai/data.json',
+    desc:'Claude の使い方とアップデート、ChatGPT・Gemini などのニュース。料金を並べ替えられるモデル比較表もあります。',
+    bg:`<rect width='480' height='240' fill='#7a48d8'/><g fill='none' stroke='#a583f0' stroke-width='4'><path d='M0 60h60l30 30h60M0 190h90l24-24h40M480 40h-70l-30 34h-40M480 200h-60l-30-26h-60'/></g><g fill='#ffd766'><circle cx='150' cy='90' r='7'/><circle cx='154' cy='166' r='7'/><circle cx='340' cy='74' r='7'/><circle cx='330' cy='174' r='7'/></g><path d='M40 96h84a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14H76l-18 16v-16H40a14 14 0 0 1-14-14v-26a14 14 0 0 1 14-14z' fill='#fff'/><path d='M46 114h70M46 131h44' stroke='#b79bff' stroke-width='7' stroke-linecap='round'/><path d='M356 92h84a14 14 0 0 1 14 14v26a14 14 0 0 1-14 14h-18v16l-18-16h-48a14 14 0 0 1-14-14v-26a14 14 0 0 1 14-14z' fill='#2b1660'/><path d='m398 98 5 14 14 5-14 5-5 14-5-14-14-5 14-5z' fill='#ffd766'/>` },
+  { title:'おでかけイベントボード', short:'おでかけ', c:'c-event', obj:'o-event', url:'events/', data:'events/data.json',
+    desc:'小平から約90分以内のお祭り・花火、グルメ、音楽、家族向けイベント。日付やエリアから探せます。',
+    bg:`<rect width='480' height='240' fill='#2a1c4a'/>${burst(86,78,54,'#ffc83d')}${burst(398,66,48,'#ff7aa8')}${burst(160,38,26,'#8ff5e0')}${burst(330,128,24,'#ffa05f')}<path d='M0 206c60-34 120-34 180-10s140 14 300-26v70H0z' fill='#8d2a12'/><path d='M0 222c90-22 180-6 260-4s150-10 220-18v40H0z' fill='#cf4520'/>` },
+  { title:'おうちボードゲーム棚', short:'ボドゲ', c:'c-game', obj:'o-game', url:'boardgames/', data:'boardgames/data.json',
+    desc:'家にあるゲームを人数・時間・年齢で検索。迷ったら🎲で1つ選べます。ルールと遊び方の動画つき。',
+    bg:`<rect width='480' height='240' fill='#e9ab22'/><g>${Array.from({length:32},(_,i)=>{const x=i%8,y=i>>3;return (x+y)%2?`<rect x='${x*60}' y='${y*60}' width='60' height='60' fill='#f3c04a'/>`:''}).join('')}</g><g transform='rotate(-14 92 130)'><rect x='56' y='76' width='72' height='104' rx='9' fill='#fff'/><rect x='64' y='84' width='56' height='88' rx='5' fill='#1f6fd6'/><path d='m92 104 18 24-18 24-18-24z' fill='#ffd766'/></g><g transform='rotate(12 392 130)'><rect x='356' y='76' width='72' height='104' rx='9' fill='#fff'/><rect x='364' y='84' width='56' height='88' rx='5' fill='#12804c'/><circle cx='392' cy='128' r='18' fill='#fff'/></g>` },
+  { title:'今月の支払い', short:'家計簿', c:'c-pay', obj:'o-pay', url:'kakeibo/', note:'合言葉で保護',
+    desc:'月ごとの支払いをすぐ確認。先月との比較や、記録漏れのチェック、現金払いの入力もできます。',
+    bg:`<rect width='480' height='240' fill='#0c7c88'/><circle cx='240' cy='130' r='130' fill='#1592a0'/><g fill='#ffc83d'>${[[64,188],[64,174],[64,160],[112,188],[112,174],[372,188]].map(([x,y])=>`<rect x='${x-22}' y='${y}' width='44' height='12' rx='6' stroke='#b57e00' stroke-width='2'/>`).join('')}</g><path d='M352 40h78v128l-13-9-13 9-13-9-13 9-13-9-13 9z' fill='#fff'/><path d='M366 62h50M366 80h34M366 98h50M366 116h26' stroke='#9fd3d8' stroke-width='7' stroke-linecap='round'/><path d='M398 136h20' stroke='#cf4520' stroke-width='7' stroke-linecap='round'/><g fill='#8fe3d6'><rect x='40' y='96' width='18' height='42' rx='4'/><rect x='66' y='72' width='18' height='66' rx='4'/><rect x='92' y='52' width='18' height='86' rx='4'/></g>` },
+  { title:'ふたりの日本酒帖', short:'日本酒', c:'c-sake', obj:'o-sake', url:'sake/', note:'3,336銘柄',
+    desc:'全国の日本酒を甘口・辛口で検索。祐人と陽奈子がいつ飲んだかと、感想のメモを残せます。',
+    bg:`<rect width='480' height='240' fill='#2f3f78'/><circle cx='240' cy='124' r='104' fill='#3d5196'/><g fill='#f4d98a'><path d='M70 206V96M410 206V96' stroke='#d9b95c' stroke-width='5'/>${[0,1,2,3].map(i=>[70,410].map(x=>`<ellipse cx='${x-15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(32 ${x-15} ${104+i*22})'/><ellipse cx='${x+15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(-32 ${x+15} ${104+i*22})'/>`).join('')).join('')}<ellipse cx='70' cy='84' rx='7' ry='14'/><ellipse cx='410' cy='84' rx='7' ry='14'/></g><rect y='206' width='480' height='34' fill='#222e5c'/>` }
 ];
-const esc = s => String(s).replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
-document.getElementById('boards').innerHTML = BOARDS.map(b => `
-  <a class='board' href='${esc(b.url)}'>
-    <div class='top'><div class='mark'>${b.icon}</div><div><div class='tag'>${esc(b.tag)}</div><h3>${esc(b.title)}</h3></div></div>
-    <p>${esc(b.desc)}</p>
-    <div class='chips'>${b.chips.map(c => `<span class='chip'>${esc(c)}</span>`).join('')}</div>
-    <span class='go'>ボードを開く<span class='arr' aria-hidden='true'>→</span></span>
-  </a>`).join('') + `
-  <div class='soon'><strong>次のボードを準備中</strong><span>新しいボードを作ったら、ここにボタンが増えます。</span></div>`;
-document.getElementById('count').textContent = BOARDS.length + ' ボード';
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';');
+const tier = a => `<div class='tier' style='--n:${a.length}'>${a.map(b => `<a class='${b.c}' href='${b.url}' aria-label='${esc(b.title)}を開く'><svg viewBox='0 0 120 120' aria-hidden='true'><use href='#${b.obj}'/></svg><span>${esc(b.short)}</span></a>`).join('')}</div>`;
+$('#shelf').innerHTML = [BOARDS.slice(0,4), BOARDS.slice(4)].map(tier).join('');
+$('#boards').innerHTML = BOARDS.map((b,i) => `<a class='board ${b.c}' href='${b.url}'>
+  <div class='art'><svg viewBox='0 0 480 240' aria-hidden='true'>${b.bg}<ellipse cx='240' cy='214' rx='74' ry='9' fill='#000' opacity='.22'/><use href='#${b.obj}' x='158' y='46' width='168' height='168'/></svg><span class='new' id='new${i}' hidden></span></div>
+  <div class='txt'><h3>${esc(b.title)}</h3><p>${esc(b.desc)}</p><div class='meta'><span id='meta${i}'>${esc(b.note||'')}</span><span class='go'>開く →</span></div></div></a>`).join('');
+
+/* 件数・更新日・いま見ておきたいこと。読めなくてもメニューはそのまま使える */
+(async () => {
+  const D = await Promise.all(BOARDS.map(b => b.data ? fetch(b.data+'?t='+Date.now()).then(r => r.ok ? r.json() : null).catch(() => null) : null));
+  const t = Board.today(), date = d => { const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric'}); };
+  const end = i => Board.isDate(i.end) ? i.end : i.start;
+  D.forEach((d,i) => {
+    if(!d) return;
+    const items = (d.items||d.builds||[]).filter(x => BOARDS[i].url!=='events/' || !Board.isDate(x.start) || end(x)>=t), u = date(d.updatedAt);
+    $('#meta'+i).textContent = `${items.length}件${u?'・'+u+' 更新':''}`;
+    const n = d.lastRun && Board.isDate(d.lastRun.date) && Board.diff(d.lastRun.date,t)<=7 ? (d.lastRun.added||[]).length : 0;
+    if(n){ $('#new'+i).textContent = `新着 ${n}件`; $('#new'+i).hidden = false; }
+  });
+  const of = url => (D[BOARDS.findIndex(b => b.url===url)]||{});
+  // 週末のイベント：短い催しを先に、家から近い順
+  const wd = new Date(t+'T00:00:00Z').getUTCDay(), sun = Board.addDays(t,(7-wd)%7), sat = wd===0 ? t : Board.addDays(sun,-1);
+  const near = i => { const a=i.train||{}, v=[a.kodaira&&a.kodaira.min, a.hitotsubashi&&a.hitotsubashi.min].filter(Number.isFinite), w=v.length?[Math.min(...v)+15]:[]; if(i.car&&Number.isFinite(i.car.min)) w.push(i.car.min); return w.length?Math.min(...w):999; };
+  const long = i => Board.diff(i.start,end(i))>9 ? 1 : 0;
+  const ev = (of('events/').items||[]).filter(i => Board.isDate(i.start) && i.start<=sun && end(i)>=sat).sort((a,b) => long(a)-long(b) || near(a)-near(b)).slice(0,4)
+    .map(i => ({b: i.start<sat ? '〜'+Board.md(end(i)).replace(/（.*/,'') : Board.md(i.start), t:i.title, u:'events/#'+encodeURIComponent(i.id)}));
+  const gd = (of('goods/').items||[]).filter(i => Board.isDate(i.until) && i.until>=t && Board.diff(t,i.until)<=14).sort((a,b) => a.until.localeCompare(b.until)).slice(0,4)
+    .map(i => ({b:Board.left(i.until), t:i.title, u:'goods/#'+encodeURIComponent(i.id)}));
+  const ai = (of('ai/').items||[]).filter(i => (i.cat==='update'||i.cat==='other') && Board.isDate(i.date)).sort((a,b) => b.date.localeCompare(a.date)).slice(0,4)
+    .map(i => ({b:Board.md(i.date), t:i.title, u:'ai/#'+i.cat}));
+  const box = (c,h,url,rows,none) => `<section class='${c}'><h3>${h}<a href='${url}'>すべて見る</a></h3>${rows.length?`<ul>${rows.map(r => `<li><a href='${esc(r.u)}'><b>${esc(r.b)}</b><span>${esc(r.t)}</span></a></li>`).join('')}</ul>`:`<p>${none}</p>`}</section>`;
+  if(!D.some(Boolean)) return;
+  $('#now').innerHTML = box('c-event','今週末のおでかけ','events/',ev,'今週末のイベントは見つかりませんでした。') + box('c-goods','まもなく締切・終了のグッズ','goods/',gd,'14日以内に締切・終了のグッズはありません。') + box('c-ai','AIの新しいニュース','ai/',ai,'新しいニュースはありません。');
+  $('#nowBox').hidden = false;
+})();
 </script>
 </body>
 </html>

@@ -80,6 +80,11 @@ h1{margin:6px 0 6px;font-weight:900;font-size:clamp(24px,3.6vw,36px);line-height
 .tag.live{color:#fff;background:var(--live)}
 .tag.wk{color:var(--accent-ink);background:var(--accent)}
 .tag.new{color:#fff;background:var(--new)}
+.tag.end{color:#fff;background:#c92a2a}
+.tag.res{color:#b02a5b;background:color-mix(in srgb,#d6336c 14%,var(--surface))}
+.none{color:var(--muted)}
+@media (prefers-color-scheme:dark){.tag.res{color:#ff9dbd}}
+.pill[aria-pressed="true"] .dot{background:currentColor}
 .title{font-weight:700;font-size:15px;line-height:1.4;min-width:0;word-break:break-word}
 .desc{margin:0;font-size:13px;color:var(--muted);min-width:0}
 dl{margin:2px 0 0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12.5px;min-width:0}
@@ -96,6 +101,7 @@ dt{color:var(--muted)} dd{margin:0;min-width:0;word-break:break-word}
 footer{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="../assets/board.css?v=1">
 </head>
 <body>
 <header class="band">
@@ -117,16 +123,27 @@ footer{font-size:12px;color:var(--muted)}
 <div class="wrap">
   <div class="lastrun" id="lastrun" hidden></div>
   <div class="filters">
+    <input id="q" type="search" placeholder="キーワードで絞り込み（例：花火、立川、無料）" aria-label="キーワードで絞り込み">
     <div class="row" id="rowWhen"><span class="lbl">時期</span></div>
     <div class="row" id="rowCat"><span class="lbl">種類</span></div>
+    <div class="row" id="rowReg"><span class="lbl">エリア</span></div>
     <div class="row" id="rowDist"><span class="lbl">移動時間</span></div>
-    <div class="row" id="rowEtc"><span class="lbl">その他</span><input id="q" type="search" placeholder="キーワードで絞り込み（例：花火、立川、無料）" aria-label="キーワードで絞り込み"></div>
+    <div class="row" id="rowEtc"><span class="lbl">その他</span></div>
     <p class="note">移動時間は目安です。🚃 電車は小平駅・一橋学園駅それぞれからの時間で、家から各駅までは徒歩約15分です。🚗 車は家からの時間です。絞り込みは「徒歩15分＋電車の速いほう」と車のうち速いほうで判定します。</p>
+  </div>
+  <details id="calBox"><summary style="cursor:pointer;font-weight:700;padding:4px 2px">📅 カレンダーから日付で探す</summary><section class="bx-cal" id="cal" style="margin-top:8px"></section></details>
+  <section class="bx-due" id="due" hidden></section>
+  <div class="bx-bar">
+    <span id="cnt" role="status"></span>
+    <button class="bx-link" id="clear" type="button" hidden>絞り込みを解除</button>
+    <span style="flex:1"></span>
+    <select class="bx-sel" id="sort" aria-label="並べ替え"><option value="date">開催日順</option><option value="near">家から近い順</option><option value="end">終了が近い順</option></select>
   </div>
   <div id="list"></div>
   <footer>開催日時・料金・中止の有無は変わることがあります。お出かけ前にリンク先の公式情報で確認してください。お気に入り（☆）はこのブラウザに保存されます。</footer>
 </div>
 
+<script src="../assets/board.js?v=1"></script>
 <script>
 const CATS = [
   {k:"all", label:"すべて"},
@@ -136,7 +153,20 @@ const CATS = [
   {k:"family", label:"家族・趣味", c:"var(--c-family)"}
 ];
 const CATNAME = {fest:"お祭り・季節行事", food:"グルメ・マルシェ", music:"音楽・フェス", family:"家族・趣味"};
-const WHENS = [{k:"all",label:"すべて"},{k:"wk",label:"今週末"},{k:"2w",label:"2週間以内"},{k:"month",label:"今月"},{k:"later",label:"来月以降"},{k:"fav",label:"★ お気に入り"}];
+const WHENS = [{k:"all",label:"すべて"},{k:"today",label:"今日"},{k:"tmr",label:"明日"},{k:"wk",label:"今週末"},{k:"2w",label:"2週間以内"},{k:"month",label:"今月"},{k:"later",label:"来月以降"},{k:"fav",label:"★ お気に入り"}];
+const REGIONS = [{k:"all",label:"すべて"},{k:"local",label:"小平・近隣市"},{k:"tama",label:"そのほかの多摩"},{k:"ku",label:"東京23区"},{k:"saitama",label:"埼玉"},{k:"kanagawa",label:"神奈川"},{k:"other",label:"そのほか"}];
+function regionOf(it){
+  const a = it.area||"";
+  if(/小平|東村山|東久留米|西東京|小金井|国分寺|東大和|清瀬/.test(a)) return "local";
+  if(/横浜|川崎|相模原|神奈川|鎌倉|藤沢|厚木|大和市/.test(a)) return "kanagawa";
+  if(/埼玉|さいたま|所沢|川越|狭山市|入間|朝霞|新座|和光|志木|富士見|ふじみ野|飯能|川口|戸田|越谷|三芳/.test(a)) return "saitama";
+  if(/区/.test(a)) return "ku";
+  if(/立川|武蔵|三鷹|府中|調布|国立|昭島|日野|八王子|多摩|稲城|町田|福生|羽村|青梅|あきる野|狛江|瑞穂|奥多摩|日の出/.test(a)) return "tama";
+  return "other";
+}
+const textOf = it => [it.title,it.desc,it.time,it.price,(it.tags||[]).join(" ")].join(" ");
+const isIndoor = it => /屋内|雨の日OK|博物館|科学館|美術館|水族館|展覧会|原画展|百貨店|駅ナカ|ホール|コンサート|オーケストラ|室内楽|ミュージカル|バレエ/.test(textOf(it)+" "+(it.venue||"")) && !/屋外|野外/.test((it.tags||[]).join(" "));
+const isReserve = it => /要予約|予約制|事前予約|事前申込|要申込|申込制|抽選/.test(textOf(it)) && !/予約不要|申込不要/.test(textOf(it));
 const DISTS = [{k:"all",label:"すべて"},{k:"30",label:"〜30分"},{k:"60",label:"〜60分"},{k:"90",label:"〜90分"}];
 const WD = ["日","月","火","水","木","金","土"];
 
@@ -147,7 +177,7 @@ const safeImg = u => /^https:\/\//i.test(String(u||"")) ? String(u) : "";
 const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s||"");
 document.addEventListener("error", e => { const t = e.target; if(t && t.tagName==="IMG" && t.closest(".thumb")) t.closest(".thumb").remove(); }, true);
 
-const state = {when:"all", cat:"all", dist:"all", free:false, q:""};
+const state = {when:"all", cat:"all", reg:"all", dist:"all", free:false, indoor:false, nores:false, day:"", ym:Board.today().slice(0,7), sort:"date", q:""};
 let DATA = {items:[]};
 let favs = new Set();
 try{ favs = new Set(JSON.parse(localStorage.getItem("events-favs-v1")||"[]")); }catch(e){}
@@ -171,6 +201,10 @@ function minMin(it){ const tb=trainBest(it); const v=[tb==null?null:tb+WALK, it.
 function match(it){
   const t=today();
   if(state.cat!=="all" && it.cat!==state.cat) return false;
+  if(state.reg!=="all" && regionOf(it)!==state.reg) return false;
+  if(state.day && !overlaps(it,state.day,state.day)) return false;
+  if(state.when==="today" && !overlaps(it,t,t)) return false;
+  if(state.when==="tmr" && !overlaps(it,addDays(t,1),addDays(t,1))) return false;
   if(state.when==="wk" && !isWk(it)) return false;
   if(state.when==="2w" && !overlaps(it,t,addDays(t,14))) return false;
   if(state.when==="month" && !overlaps(it,t,t.slice(0,8)+"31")) return false;
@@ -178,19 +212,23 @@ function match(it){
   if(state.when==="fav" && !favs.has(it.id)) return false;
   if(state.dist!=="all"){ const m=minMin(it); if(m==null || m>+state.dist) return false; }
   if(state.free && !it.free) return false;
-  if(state.q){ const s=[it.title,it.desc,it.venue,it.area,it.price,it.time,it.src,CATNAME[it.cat],(it.tags||[]).join(" ")].join(" ").toLowerCase(); if(!s.includes(state.q.toLowerCase())) return false; }
+  if(state.indoor && !isIndoor(it)) return false;
+  if(state.nores && isReserve(it)) return false;
+  if(state.q){ const s=[it.title,it.desc,it.venue,it.area,it.price,it.time,it.src,CATNAME[it.cat],(it.tags||[]).join(" ")].join(" "); if(!Board.hit(s, state.q)) return false; }
   return true;
 }
 function pills(el, list, key, counts){
+  const sx = el.scrollLeft, had = el.contains(document.activeElement);
   el.querySelectorAll(".pill").forEach(p=>p.remove());
   list.forEach(o => {
     const b = document.createElement("button");
     b.type="button"; b.className="pill"; b.setAttribute("aria-pressed", String(state[key]===o.k));
     if(o.c) b.style.setProperty("--c", o.c);
     b.innerHTML = (o.c?'<span class="dot"></span>':"") + esc(o.label) + (counts && counts[o.k]!=null ? ` <span class="n">${counts[o.k]}</span>` : "");
-    b.addEventListener("click", () => { state[key]=o.k; render(); });
+    b.addEventListener("click", () => { state[key]=o.k; if(key==="when") state.day=""; render(); });
     el.appendChild(b);
   });
+  el.scrollLeft = sx; if(had){ const on = el.querySelector('[aria-pressed="true"]'); if(on) on.focus({preventScroll:true}); }
 }
 function md(s){ const [y,m,d]=s.split("-"); return {md:`${+m}/${+d}`, w:WD[new Date(Date.UTC(+y,+m-1,+d)).getUTCDay()]}; }
 function dateBlock(it){
@@ -217,31 +255,55 @@ function access(it){
 }
 function card(it){
   const c = CATS.find(x=>x.k===it.cat); const on = favs.has(it.id);
-  const cal=gcal(it), map=gmap(it);
-  return `<article class="card" style="--c:${c?c.c:"var(--accent)"}">
+  const cal=gcal(it), map=gmap(it), n=isDate(it.end)&&it.end>it.start&&it.start<=today()?Board.diff(today(),it.end):99;
+  return `<article class="card" data-card="${esc(it.id)}" style="--c:${c?c.c:"var(--accent)"}">
     ${safeImg(it.img)?`<a class="thumb" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(safeImg(it.img))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`:""}
     ${dateBlock(it)}
-    <div class="tags"><span class="tag cat">${esc(CATNAME[it.cat]||"イベント")}</span>${it.area?`<span class="tag">${esc(it.area)}</span>`:""}${it.free?'<span class="tag free">無料</span>':""}${isLive(it)?'<span class="tag live">開催中</span>':(isWk(it)?'<span class="tag wk">今週末</span>':"")}${isNew(it)?'<span class="tag new">NEW</span>':""}</div>
+    <div class="tags"><span class="tag cat">${esc(CATNAME[it.cat]||"イベント")}</span>${it.area?`<span class="tag">${esc(it.area)}</span>`:""}${it.free?'<span class="tag free">無料</span>':""}${isReserve(it)?'<span class="tag res">予約・抽選あり</span>':""}${n<=7?`<span class="tag end">${esc(Board.left(it.end))}</span>`:""}${isLive(it)?'<span class="tag live">開催中</span>':(isWk(it)?'<span class="tag wk">今週末</span>':"")}${isNew(it)?'<span class="tag new">NEW</span>':""}</div>
     <div class="title">${esc(it.title)}</div>
     ${it.desc?`<p class="desc">${esc(it.desc)}</p>`:""}
-    <dl>${it.time?`<dt>時間</dt><dd>${esc(it.time)}</dd>`:""}${it.venue?`<dt>会場</dt><dd>${esc(it.venue)}</dd>`:""}${it.price?`<dt>料金</dt><dd>${esc(it.price)}</dd>`:""}${access(it)}</dl>
+    <dl><dt>時間</dt><dd>${it.time?esc(it.time):`<span class="none">掲載なし（公式で確認）</span>`}</dd>${it.venue?`<dt>会場</dt><dd>${esc(it.venue)}</dd>`:""}<dt>料金</dt><dd>${it.price?esc(it.price):it.free?"無料":`<span class="none">掲載なし（公式で確認）</span>`}</dd>${access(it)}</dl>
     <div class="foot"><span>出典：${esc(it.src)}</span><span class="links">${map?`<a href="${esc(map)}" target="_blank" rel="noopener">地図</a>`:""}${cal?`<a href="${esc(cal)}" target="_blank" rel="noopener">カレンダーに追加</a>`:""}<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">詳しく見る ↗</a><button class="star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button></span></div>
   </article>`;
 }
 function render(){
   const items = (DATA.items||[]).filter(it=>!isPast(it));
   const cc = {all:items.length}; items.forEach(i=>cc[i.cat]=(cc[i.cat]||0)+1);
-  pills($("#rowWhen"), WHENS, "when", {wk:items.filter(isWk).length, fav:items.filter(i=>favs.has(i.id)).length});
+  pills($("#rowWhen"), WHENS, "when", {today:items.filter(i=>overlaps(i,today(),today())).length, tmr:items.filter(i=>overlaps(i,addDays(today(),1),addDays(today(),1))).length, wk:items.filter(isWk).length, fav:items.filter(i=>favs.has(i.id)).length});
   pills($("#rowCat"), CATS, "cat", cc);
+  const rc={all:items.length}; items.forEach(i=>{ const k=regionOf(i); rc[k]=(rc[k]||0)+1; });
+  pills($("#rowReg"), REGIONS.filter(r=>rc[r.k]), "reg", rc);
   pills($("#rowDist"), DISTS, "dist");
-  const etc=$("#rowEtc"); etc.querySelectorAll(".pill").forEach(p=>p.remove());
-  const fb=document.createElement("button"); fb.type="button"; fb.className="pill"; fb.setAttribute("aria-pressed",String(state.free)); fb.textContent="無料のみ";
-  fb.addEventListener("click",()=>{ state.free=!state.free; render(); }); etc.insertBefore(fb,$("#q"));
+  const etc=$("#rowEtc"), ex=etc.scrollLeft; etc.querySelectorAll(".pill").forEach(p=>p.remove());
+  [["free","無料のみ"],["indoor","☔ 屋内中心（目安）"],["nores","予約・抽選なし"]].forEach(([k,label]) => {
+    const b=document.createElement("button"); b.type="button"; b.className="pill"; b.setAttribute("aria-pressed",String(state[k])); b.textContent=label;
+    b.addEventListener("click",()=>{ state[k]=!state[k]; render(); }); etc.appendChild(b);
+  });
+  etc.scrollLeft = ex;
   const list = items.filter(match).sort((a,b)=>(a.start||"9999").localeCompare(b.start||"9999") || (minMin(a)||999)-(minMin(b)||999));
+  const t = today(), len = i => Board.diff(i.start, endOf(i))+1;
+  // カレンダーの数字は、日付以外の条件に合う短い催しだけ（長期の展示などは毎日出てしまうため）
+  const keep = {day:state.day, when:state.when}; state.day=""; state.when="all";
+  const pool = items.filter(i=>isDate(i.start) && len(i)<=10 && match(i)); Object.assign(state, keep);
+  const last = items.map(endOf).filter(isDate).concat(t).sort().pop().slice(0,7);
+  $("#cal").innerHTML = Board.cal(state.ym, state.day, d=>pool.filter(i=>overlaps(i,d,d)).map(i=>({t:i.title, c:(CATS.find(c=>c.k===i.cat)||{}).c})), t.slice(0,7), last, "数字は10日以内の催しの件数です。日付を押すと、長く続く展示やイルミネーションも含めて、その日に行けるものを表示します。");
+  $("#due").innerHTML = state.day ? "" : Board.due("もうすぐ終わる展示・催し", "10日以内に終了", list.filter(i=>isLive(i) && len(i)>1 && Board.diff(t,endOf(i))<=10).sort((a,b)=>endOf(a).localeCompare(endOf(b))).map(i=>({id:i.id,date:endOf(i),title:i.title})));
+  $("#due").hidden = !$("#due").innerHTML;
+  $("#cnt").innerHTML = `${state.day?esc(Board.md(state.day))+"に行けるもの ":""}<b>${list.length}</b>件 ／ 全${items.length}件`;
+  $("#clear").hidden = !(state.when!=="all"||state.cat!=="all"||state.reg!=="all"||state.dist!=="all"||state.free||state.indoor||state.nores||state.day||state.q);
   const groups = new Map();
-  const live = list.filter(isLive);
-  if(live.length) groups.set("開催中", live);
-  list.filter(i=>!isLive(i)).forEach(i=>{ const k = isDate(i.start) ? `${+i.start.slice(0,4)}年${+i.start.slice(5,7)}月` : "日程未定"; if(!groups.has(k)) groups.set(k,[]); groups.get(k).push(i); });
+  if(state.sort==="near"){ const g=[[30,"家から30分以内"],[45,"45分以内"],[60,"60分以内"],[999,"60分より遠い・時間の記載なし"]]; list.sort((a,b)=>(minMin(a)||999)-(minMin(b)||999)).forEach(i=>{ const k=g.find(x=>(minMin(i)||999)<=x[0])[1]; if(!groups.has(k)) groups.set(k,[]); groups.get(k).push(i); }); }
+  if(state.sort==="end"){ if(list.length) groups.set("終了が近い順", list.sort((a,b)=>(endOf(a)||"9999").localeCompare(endOf(b)||"9999"))); }
+  if(state.sort==="date" && state.day){ const s=list.filter(i=>len(i)<=10), l=list.filter(i=>len(i)>10); if(s.length) groups.set("この日のイベント",s); if(l.length) groups.set("長く開催しているもの",l); }
+  const byDate = state.sort==="date" && !state.day;
+  const live = byDate ? list.filter(isLive) : [];
+  const one = live.filter(i=>len(i)<=10), long = live.filter(i=>len(i)>10).sort((a,b)=>endOf(a).localeCompare(endOf(b)));
+  if(one.length) groups.set("今日やっているイベント", one);
+  const later = list.filter(i=>!isLive(i));
+  if(byDate && !later.length && long.length) groups.set("開催中（長期・終了が近い順）", long);
+  const wk = byDate ? later.filter(isWk) : []; if(wk.length) groups.set("今週末", wk);
+  if(byDate && later.length && long.length) groups.set("開催中（長期・終了が近い順）", long);
+  if(byDate) later.filter(i=>!isWk(i)).forEach(i=>{ const k = isDate(i.start) ? `${+i.start.slice(0,4)}年${+i.start.slice(5,7)}月` : "日程未定"; if(!groups.has(k)) groups.set(k,[]); groups.get(k).push(i); });
   let html="";
   groups.forEach((arr,k)=>{ html += `<section class="sec"><h2>${esc(k)} <span class="n">${arr.length}</span></h2><div class="grid">${arr.map(card).join("")}</div></section>`; });
   if(!html) html = items.length ? `<p class="empty">条件に合うイベントはありません。絞り込みを変えてみてください。</p>` : `<p class="empty">イベント情報を読み込み中です。表示されない場合は、毎週土曜朝3時の更新後にもう一度開いてください。</p>`;
@@ -256,12 +318,18 @@ function header(){
   if(lr && lr.summary){ $("#lastrun").hidden=false; $("#lastrun").innerHTML = `<b>前回の更新（${esc(lr.date)}）</b>：新着 ${(lr.added||[]).length}件。${esc(lr.summary)}`; }
 }
 document.addEventListener("click", e => {
+  const c = e.target.closest("[data-cal]"); if(c){ state.ym = Board.addMonth(state.ym, +c.dataset.cal); state.day=""; render(); return; }
+  const d = e.target.closest("[data-day]"); if(d){ state.day = state.day===d.dataset.day ? "" : d.dataset.day; state.when="all"; render(); return; }
+  const j = e.target.closest("[data-jump]"); if(j){ Board.jump(j.dataset.jump); return; }
+  if(e.target.closest("#clear")){ Object.assign(state,{when:"all",cat:"all",reg:"all",dist:"all",free:false,indoor:false,nores:false,day:"",q:""}); $("#q").value=""; render(); return; }
   const s = e.target.closest(".star"); if(!s) return;
   const id = s.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); render();
 });
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
+$("#sort").addEventListener("change", e => { state.sort=e.target.value; render(); });
+Board.topButton();
 render();
-fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
+fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{ if(d && Array.isArray(d.items)){ DATA=d; header(); render(); if(location.hash.length>1){ try{ Board.jump(decodeURIComponent(location.hash.slice(1))); }catch(e){} } } }).catch(()=>{ $("#list").innerHTML='<p class="empty">データを読み込めませんでした。時間をおいて開き直してください。</p>'; });
 </script>
 </body>
 </html>
