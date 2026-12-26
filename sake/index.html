@@ -152,7 +152,7 @@ footer a,.cred a{color:var(--accent)}
     <h1>ふたりの日本酒帖</h1>
     <p class='lead'>全国の日本酒を甘口・辛口で探して、祐人と陽奈子が飲んだ日と感想を残すページです。</p>
   </div>
-  <button class='sync' id='sync' type='button' data-s='off'><i></i><span>この端末だけに保存中</span></button>
+  <button class='sync' id='sync' type='button' data-s='off'><i></i><span>読み込み中…</span></button>
 </div></header>
 
 <div class='wrap'>
@@ -195,8 +195,8 @@ footer a,.cred a{color:var(--accent)}
 
 <script src='../assets/board.js?v=1'></script>
 <script>
-// 保存先（Apps Script のウェブアプリURL）。空のときは、画面で入力したURLを使う
-const ENDPOINT = '';
+// 共有先（Apps Script のウェブアプリURL）。合言葉はなく、このページを開いた人は誰でも見られて書き込める。空にすると端末だけに保存する
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycby763nUTqAzEavtwFUU6MCGe9ZSABmFcJovvrcRFvXdwVZtSrQUfvKeHGc-s74wStxa/exec';
 const WHO = {y:{n:'祐人', s:'祐', c:'var(--y)'}, h:{n:'陽奈子', s:'陽', c:'var(--h)'}};
 const TL = ['甘口','やや甘口','中間','やや辛口','辛口'], AX = ['華やか','芳醇','重厚','穏やか','ドライ','軽快'];
 const FELT = {1:'甘い',2:'やや甘い',3:'中間',4:'やや辛い',5:'辛い'};
@@ -208,7 +208,7 @@ const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const st = {tab:'find', q:'', t:-1, who:'', area:'', tag:'', sort:'pop', pic:false, n:PAGE, ym:Board.today().slice(0,7), day:'', lw:''};
 let DATA = [], META = {}, byId = new Map(), curId = '';
 
-/* ===== 保存：まず端末の IndexedDB に書き、合言葉があれば共有先とそろえる ===== */
+/* ===== 保存：まず端末の IndexedDB に書き、すぐに共有先とそろえる ===== */
 const docs = new Map();   // キー → {k, v, t:更新時刻, d:削除, dirty:未送信}
 let idb = null;
 const openDb = () => new Promise((ok,ng) => { const r = indexedDB.open('sake-note',1); r.onupgradeneeded = () => r.result.createObjectStore('docs',{keyPath:'k'}); r.onsuccess = () => ok(r.result); r.onerror = () => ng(r.error); });
@@ -218,18 +218,29 @@ async function put(changes){
   try{ await store(list); }catch(e){ toast('保存できませんでした。ブラウザの空き容量やプライベートモードを確認してください'); return false; }
   list.forEach(d => docs.set(d.k,d)); index(); sync(); return true;
 }
-const val = k => { const d = docs.get(k); return d && !d.d ? d.v : null; };
-const kind = p => [...docs.values()].filter(d => !d.d && d.k.startsWith(p+':'));
+// 誰でも書き込めるので、形の合わないデータは表示に使わない
+function good(k, v) {
+  const s = (x, n) => x == null || (typeof x === 'string' && x.length <= n), n = (x, a, b) => x == null || (typeof x === 'number' && x >= a && x <= b);
+  const m = /^(rec|note|want|photo|sake):([\w-]{1,80})$/.exec(k);
+  if (!m || !v || typeof v !== 'object' || !s(v.sakeName, 200)) return false;
+  if (m[1] === 'rec') return (v.who === 'y' || v.who === 'h') && typeof v.grp === 'string' && m[2] === v.grp + '-' + v.who && typeof v.date === 'string' && /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(v.date)
+    && typeof v.sake === 'string' && /^[\w-]{1,80}$/.test(v.sake) && [0, 1, 2, 3, 4, 5].includes(v.rate) && [0, 1, 2, 3, 4, 5].includes(v.felt) && s(v.memo, 2000) && s(v.spec, 80) && s(v.place, 80) && s(v.whoName, 20);
+  if (m[1] === 'note') return typeof v.memo === 'string' && s(v.memo, 2000);
+  if (m[1] === 'photo') return typeof v.src === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(v.src);
+  if (m[1] === 'sake') return typeof v.n === 'string' && v.n !== '' && s(v.n, 60) && s(v.b, 60) && s(v.a, 20) && n(v.t, 0, 100);
+  return true;
+}
+const val = k => { const d = docs.get(k); return d && !d.d && good(k,d.v) ? d.v : null; };
+const kind = p => [...docs.values()].filter(d => !d.d && d.k.startsWith(p+':') && good(d.k,d.v));
 
-const url = () => ENDPOINT || ls.get('sake-url'), pass = () => ls.get('sake-pass');
 let busy = false, again = false;
 function status(s,t){ const b = $('#sync'); b.dataset.s = s; b.querySelector('span').textContent = t; }
-async function call(body, u=url(), p=pass()){
-  const r = await fetch(u,{method:'POST', body:JSON.stringify({...body, pass:p})}); if(!r.ok) throw new Error('共有先につながりませんでした');
-  const j = await r.json(); if(!j.ok){ const e = new Error(j.error==='auth'?'合言葉が違います':j.error); e.auth = j.error==='auth'; throw e; } return j;
+async function call(body){
+  const r = await fetch(ENDPOINT,{method:'POST', body:JSON.stringify(body)}); if(!r.ok) throw new Error('共有先につながりませんでした');
+  const j = await r.json(); if(!j.ok) throw new Error(j.error); return j;
 }
 async function sync(){
-  if(!url() || !pass()){ status('off','この端末だけに保存中'); return; }
+  if(!ENDPOINT){ status('off','この端末だけに保存中'); return; }
   if(busy){ again = true; return; } busy = true; status('busy','共有しています…');
   try{
     let more = true, got = false;
@@ -244,7 +255,7 @@ async function sync(){
       ls.set('sake-rev', j.rev); more = j.more || [...docs.values()].some(d=>d.dirty);
     }
     status('ok','ふたりで共有中'); if(got){ index(); draw(); if($('#dlg').open && !$('#frm').open && !typing()) openSake(curId,true); }
-  }catch(e){ status('err', e.auth ? '合言葉を確認してください' : '共有できていません（端末には保存済み）'); }
+  }catch(e){ status('err','共有できていません（端末には保存済み）'); }
   busy = false; if(again){ again = false; sync(); }
 }
 const typing = () => document.activeElement && document.activeElement.tagName==='TEXTAREA';
@@ -390,10 +401,9 @@ function sakeForm(id){
    `<button class='btn main' type='submit'>${id?'保存':'追加'}</button>${id?`<button class='btn del' type='button' data-delsake>この銘柄を消す</button>`:''}`);
 }
 function shareForm(){
-  form = {kind:'share'}; const on = url() && pass();
-  showForm('ふたりで共有する', `<p>${on?'この端末は共有先につながっています。もう1台でも同じ合言葉を入れると、記録・メモ・写真がそろいます。':'合言葉を入れると、祐人と陽奈子のスマホ・PCで同じ記録を見られます。入れるまでは、この端末だけに保存されます。'}</p>
-   ${ENDPOINT?'':`<label><span class='fl'>共有先のURL</span><input class='in' id='hU' type='url' placeholder='https://script.google.com/macros/s/…/exec' value='${esc(ls.get('sake-url'))}'></label>`}<label><span class='fl'>合言葉</span><input class='in' id='hP' type='password' autocomplete='off' value='${esc(pass())}'></label>`,
-   `<button class='btn main' type='submit'>つなぐ</button>${on?`<button class='btn' type='button' data-unshare>この端末の共有をやめる</button>`:''}<button class='btn' type='button' data-export>記録をファイルに書き出す</button>`);
+  form = {kind:'share'};
+  showForm('記録の共有', ENDPOINT ? `<p>祐人と陽奈子のどのスマホ・PCで開いても、同じ記録・メモ・写真が出ます。設定や合言葉の入力は要りません。</p><p>このページを開いた人は、誰でも記録を見たり変えたりできます。住所など、人に知られたくないことはメモに書かないでください。</p>` : `<p>いまは、この端末だけに保存しています。</p>`,
+   `${ENDPOINT?`<button class='btn main' type='submit'>今すぐ最新にする</button>`:''}<button class='btn' type='button' data-export>記録をファイルに書き出す</button>`);
 }
 $('#fIn').addEventListener('submit', async e => {
   e.preventDefault(); const btn = $('#fIn [type=submit]'); if(btn.disabled) return; btn.disabled = true;
@@ -411,10 +421,7 @@ $('#fIn').addEventListener('submit', async e => {
       const id = form.id||'u'+uid(), v = {n, b:$('#sB').value.trim(), a:$('#sA').value}; if($('#sT').value) v.t = +$('#sT').value;
       if(!await put([['sake:'+id,v]])) return; $('#frm').close(); draw(); openSake(id); toast(form.id?'保存しました':'銘柄を追加しました');
     } else {
-      const u = ENDPOINT || $('#hU').value.trim(), p = $('#hP').value; if(!/^https:\/\/script\.google\.com\/|^http:\/\/localhost[:/]/.test(u)) return fail('共有先のURLを確認してください'); if(!p) return fail('合言葉を入れてください');
-      try{ await call({since:Number.MAX_SAFE_INTEGER, changes:[]}, u, p); }catch(er){ return fail(er.auth?er.message:'共有先につながりませんでした。URLと公開の設定を確認してください'); }
-      if(u!==ls.get('sake-to')){ const all = [...docs.values()].map(d=>({...d,dirty:1})); await store(all); all.forEach(d=>docs.set(d.k,d)); ls.set('sake-rev','0'); ls.set('sake-to',u); } // 共有先が変わったら全部送り直す
-      if(!ENDPOINT) ls.set('sake-url',u); ls.set('sake-pass',p); $('#frm').close(); toast('つながりました'); sync();
+      $('#frm').close(); sync();
     }
   } finally { btn.disabled = false; }
 });
@@ -427,7 +434,6 @@ $('#fIn').addEventListener('click', async e => {
   if(r||f){ const w = (r||f).dataset[r?'rate':'felt'], key = r?'rate':'felt', n = +b.dataset.n; form.p[w][key] = form.p[w][key]===n ? 0 : n; drawP(w); $(`[data-${key}='${w}'] [data-n='${n}']`).focus(); }
   else if('delrec' in b.dataset){ if(!sure(b)) return; if(await put(form.old.map(o=>[o.k,null]))){ $('#frm').close(); draw(); if($('#dlg').open) openSake(form.sake,true); toast('記録を消しました'); } }
   else if('delsake' in b.dataset){ if(bySake.has(form.id)) return fail('飲んだ記録がある銘柄は消せません。先に記録を消してください'); if(!sure(b)) return; if(await put(['sake','note','want','photo'].filter(p=>val(p+':'+form.id)).map(p=>[p+':'+form.id,null]))){ $('#frm').close(); $('#dlg').close(); draw(); toast('銘柄を消しました'); } }
-  else if('unshare' in b.dataset){ ls.del('sake-pass'); $('#frm').close(); sync(); toast('この端末の共有をやめました。記録は端末に残っています'); }
   else if('export' in b.dataset){ const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify([...docs.values()].filter(d=>!d.d).map(({k,v,t})=>({k,v,t})),null,1)],{type:'application/json'})); a.download = `日本酒の記録_${Board.today()}.json`; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),5000); }
 });
 
@@ -472,7 +478,7 @@ document.addEventListener('error', e => { const i = e.target; if(i.tagName==='IM
 let qt; $('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(()=>{ st.q = e.target.value.trim(); st.n = PAGE; drawFind(); },150); });
 [['#fArea','area'],['#fTag','tag'],['#fSort','sort']].forEach(([s,k]) => $(s).addEventListener('change', e => { st[k] = e.target.value; st.n = PAGE; drawFind(); }));
 document.addEventListener('visibilitychange', () => { if(!document.hidden) sync(); });
-setInterval(() => { if(!document.hidden && url() && pass()) sync(); }, 60000);
+setInterval(() => { if(!document.hidden && ENDPOINT) sync(); }, 60000);
 
 (async () => {
   Board.topButton(); draw();
@@ -484,6 +490,9 @@ setInterval(() => { if(!document.hidden && url() && pass()) sync(); }, 60000);
     $('#fTag').innerHTML = `<option value=''>味わい：すべて</option>`+Object.entries(g).sort((a,b)=>b[1]-a[1]).slice(0,40).map(([t,n])=>`<option value='${esc(t)}'>${esc(t)}（${n}）</option>`).join('');
     draw(); const h = location.hash.slice(1); if(h && byId.has(h)) openSake(h);
   }catch(e){ index(); $('#list').innerHTML = `<div class='empty'>銘柄を読み込めませんでした。時間をおいて開き直してください。</div>`; }
+  if(ENDPOINT && idb && ls.get('sake-to')!==ENDPOINT){ // 共有先が変わったら、この端末の記録を全部送り直す
+    const all = [...docs.values()].map(d=>({...d,dirty:1})); try{ await store(all); all.forEach(d=>docs.set(d.k,d)); ls.set('sake-rev','0'); ls.set('sake-to',ENDPOINT); }catch(e){}
+  }
   sync();
 })();
 </script>
