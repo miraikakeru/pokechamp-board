@@ -51,5 +51,23 @@ const Board = (() => {
     b.addEventListener('click', () => scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}));
     addEventListener('scroll', () => { b.hidden = scrollY < 900; }, {passive:true}); document.body.appendChild(b);
   }
-  return {isDate, today, addDays, diff, addMonth, md, ymLabel, left, norm, hit, due, cal, jump, gcal, topButton};
+  // 非表示にしたイベント。ID が変わる翌年以降の開催も隠すため、年・月・回数を除いた名前（または ID）と市区町村でも照合する
+  const HIDE = 'events-hidden-v1';
+  const evArea = i => { const a = String(i.area||'').normalize('NFKC'), m = a.match(/^.+?[市区町村]/); return m ? m[0] : a; };
+  const evName = i => norm(i.title).replace(/(令和|平成)\d+年?度?/g,'').replace(/(19|20)\d\d([-~〜–\/](20)?\d\d)?年?度?/g,'').replace(/['’]\d\d/g,'').replace(/第\d+回/g,'').replace(/vol\.?\s*\d+/g,'').replace(/\d+月(\d+日)?/g,'').replace(/[^\p{L}\p{N}]/gu,'');
+  const evSlug = i => String(i.id||'').replace(/(^|-)(19|20)\d\d(-\d\d)?(?=-|$)/g,'').replace(/^-/,'');
+  const evHide = {
+    key: HIDE,
+    load(){ try{ const a = JSON.parse(localStorage.getItem(HIDE)||'[]'); return Array.isArray(a) ? a.filter(x => x && x.id) : []; }catch(e){ return []; } },
+    save(a){ try{ localStorage.setItem(HIDE, JSON.stringify(a)); return true; }catch(e){ return false; } },
+    entry: i => ({id:i.id, title:i.title, area:i.area||'', at:today()}),
+    same(h, i){
+      if(h.id===i.id) return true;
+      if(evArea(h)!==evArea(i)) return false;
+      const n = evName(h), s = evSlug(h);
+      return (n.length>=3 && n===evName(i)) || (s.length>=6 && s===evSlug(i));
+    },
+    has: (list, i) => list.some(h => evHide.same(h, i))
+  };
+  return {evHide, isDate, today, addDays, diff, addMonth, md, ymLabel, left, norm, hit, due, cal, jump, gcal, topButton};
 })();

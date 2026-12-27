@@ -95,8 +95,31 @@ dt{color:var(--muted)} dd{margin:0;min-width:0;word-break:break-word}
 .links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .links a{color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap}
 .links a:hover{text-decoration:underline}
-.star{border:1px solid var(--line);background:var(--surface);border-radius:8px;width:30px;height:30px;color:var(--muted);font-size:15px;line-height:1;flex:none}
-.star[aria-pressed="true"]{color:var(--star);border-color:var(--star)}
+.acts{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.act{border:1px solid var(--line);background:var(--surface);border-radius:8px;min-height:40px;padding:6px 10px;color:var(--muted);font-size:13px;font-weight:700}
+.act:hover{border-color:var(--accent);color:var(--ink)}
+.star[aria-pressed="true"]{color:var(--ink);border-color:var(--star);background:color-mix(in srgb,var(--star) 20%,var(--surface))}
+.card.fav{border-color:var(--star);box-shadow:0 0 0 1px var(--star)}
+.favs{background:color-mix(in srgb,var(--star) 9%,var(--surface));border:1px solid var(--star);border-radius:12px;padding:12px 14px}
+.favs h2{margin:0 0 6px;font-size:16px;display:flex;align-items:center;gap:8px}
+.favs h2 i{font-style:normal;color:var(--star)}
+.favs h2 .n{font-family:var(--f-data);font-size:12px;color:var(--muted)}
+.favs ul,.hid ul{list-style:none;margin:0;padding:0}
+.favs li{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line)}
+.fv{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-width:0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 10px;align-items:center;padding:8px 2px}
+.fv:hover .t{text-decoration:underline}
+.fv:focus-visible{outline:2px solid var(--accent);border-radius:6px}
+.fv .d{font-family:var(--f-data);font-size:12.5px;font-weight:700;line-height:1.35}
+.fv .d small{display:block;font-size:11px;font-weight:500;color:var(--accent)}
+.fv .t{font-weight:700;line-height:1.4;word-break:break-word}
+.fv .t small{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}
+.mini{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:8px;min-height:36px;padding:4px 10px;font-size:12px;flex:none}
+.hid{font-size:13px;color:var(--muted)}
+.hid summary{cursor:pointer;padding:6px 2px}
+.hid li{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:6px 2px}
+.hid li span{min-width:0;word-break:break-word}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:30;width:max-content;max-width:calc(100vw - 32px);display:flex;gap:14px;align-items:center;background:#2a1610;color:#fff4ec;border-radius:12px;padding:10px 16px;font-size:13px;box-shadow:0 8px 24px -6px rgba(0,0,0,.5)}
+.toast button{border:0;background:none;color:#ffb547;font-weight:700;padding:6px;flex:none}
 .empty{color:var(--muted);background:var(--surface);border:1.5px dashed var(--line);border-radius:12px;padding:20px;text-align:center}
 footer{font-size:12px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -122,6 +145,7 @@ footer{font-size:12px;color:var(--muted)}
 
 <div class="wrap">
   <div class="lastrun" id="lastrun" hidden></div>
+  <section class="favs" id="favs" aria-label="お気に入り" hidden></section>
   <div class="filters">
     <input id="q" type="search" placeholder="キーワードで絞り込み（例：花火、立川、無料）" aria-label="キーワードで絞り込み">
     <div class="row" id="rowWhen"><span class="lbl">時期</span></div>
@@ -140,10 +164,12 @@ footer{font-size:12px;color:var(--muted)}
     <select class="bx-sel" id="sort" aria-label="並べ替え"><option value="date">開催日順</option><option value="near">家から近い順</option><option value="end">終了が近い順</option></select>
   </div>
   <div id="list"></div>
-  <footer>開催日時・料金・中止の有無は変わることがあります。お出かけ前にリンク先の公式情報で確認してください。お気に入り（☆）はこのブラウザに保存されます。</footer>
+  <details class="hid" id="hid" hidden></details>
+  <footer>開催日時・料金・中止の有無は変わることがあります。お出かけ前にリンク先の公式情報で確認してください。お気に入りと非表示は、この端末のこのブラウザに保存されます。</footer>
 </div>
+<div class="toast" id="toast" role="status" hidden></div>
 
-<script src="../assets/board.js?v=1"></script>
+<script src="../assets/board.js?v=2"></script>
 <script>
 const CATS = [
   {k:"all", label:"すべて"},
@@ -180,8 +206,44 @@ document.addEventListener("error", e => { const t = e.target; if(t && t.tagName=
 const state = {when:"all", cat:"all", reg:"all", dist:"all", free:false, indoor:false, nores:false, day:"", ym:Board.today().slice(0,7), sort:"date", q:""};
 let DATA = {items:[]};
 let favs = new Set();
-try{ favs = new Set(JSON.parse(localStorage.getItem("events-favs-v1")||"[]")); }catch(e){}
-const saveFavs = () => { try{ localStorage.setItem("events-favs-v1", JSON.stringify([...favs])); }catch(e){} };
+let hidden = [];
+const loadMarks = () => { try{ favs = new Set(JSON.parse(localStorage.getItem("events-favs-v1")||"[]")); }catch(e){} hidden = Board.evHide.load(); };
+loadMarks();
+const saveFavs = () => { try{ localStorage.setItem("events-favs-v1", JSON.stringify([...favs])); return true; }catch(e){ return false; } };
+const keepStorage = () => { try{ navigator.storage.persist().catch(()=>{}); }catch(e){} };
+let toastT, undo = null;
+function toast(msg, fn){
+  undo = fn||null; clearTimeout(toastT);
+  $("#toast").innerHTML = `<span>${esc(msg)}</span>${fn?'<button type="button" id="undo">元に戻す</button>':""}`;
+  $("#toast").hidden = false; toastT = setTimeout(()=>{ $("#toast").hidden = true; undo = null; }, 7000);
+}
+const SAVE_NG = "保存できませんでした。ブラウザのプライベートモードや保存の設定を確認してください。";
+function toggleFav(id){
+  loadMarks(); favs.has(id) ? favs.delete(id) : favs.add(id);
+  const ok = saveFavs(); keepStorage(); render(); if(!ok) toast(SAVE_NG);
+}
+function hideEvent(id){
+  const it = DATA.items.find(i=>i.id===id); if(!it) return;
+  loadMarks(); const wasFav = favs.delete(id);
+  hidden.push(Board.evHide.entry(it));
+  const ok = Board.evHide.save(hidden); if(wasFav) saveFavs(); keepStorage(); render();
+  toast(ok ? `「${it.title}」を非表示にしました` : SAVE_NG, ok ? ()=>{ unhide(id); if(wasFav){ favs.add(id); saveFavs(); render(); } } : null);
+}
+function unhide(id){ loadMarks(); hidden = hidden.filter(h=>h.id!==id); Board.evHide.save(hidden); render(); }
+function resetFilters(){ Object.assign(state,{when:"all",cat:"all",reg:"all",dist:"all",free:false,indoor:false,nores:false,day:"",q:""}); $("#q").value=""; render(); }
+function favPanel(items){
+  const a = items.filter(i=>favs.has(i.id)).sort((x,y)=>(isLive(x)?endOf(x):x.start||"9999").localeCompare(isLive(y)?endOf(y):y.start||"9999"));
+  $("#favs").hidden = !a.length;
+  $("#favs").innerHTML = a.length ? `<h2><i aria-hidden="true">★</i>お気に入り <span class="n">${a.length}件・日付が近い順</span></h2><ul>${a.map(i=>{
+    const t=today(), one=!isDate(i.end)||i.end===i.start;
+    const d = i.dateLabel||!isDate(i.start) ? esc(i.dateLabel||"日程未定") : isLive(i)&&!one ? `〜${esc(Board.md(i.end))}<small>開催中・${esc(Board.left(i.end))}</small>` : `${esc(Board.md(i.start))}${one?"":"〜"}<small>${i.start===t?"今日":i.start===addDays(t,1)?"明日":`あと${Board.diff(t,i.start)}日`}</small>`;
+    return `<li><button class="fv" type="button" data-show="${esc(i.id)}"><span class="d">${d}</span><span class="t">${esc(i.title)}<small>${esc([i.area,i.venue].filter(Boolean).join("・"))}</small></span></button><button class="mini star" type="button" data-id="${esc(i.id)}" aria-label="${esc(i.title)}をお気に入りから外す">外す</button></li>`; }).join("")}</ul>` : "";
+}
+function hidPanel(){
+  $("#hid").hidden = !hidden.length;
+  $("#hid").innerHTML = `<summary>非表示にしたイベント（${hidden.length}件）</summary><ul>${[...hidden].reverse().map(h=>`<li><span>${esc(h.title||h.id)}</span><button class="mini" type="button" data-unhide="${esc(h.id)}">表示に戻す</button></li>`).join("")}</ul>`;
+}
+addEventListener("storage", e => { if(e.key==="events-favs-v1" || e.key===Board.evHide.key){ loadMarks(); render(); } });
 
 function ymd(d){ return d.toISOString().slice(0,10); }
 function today(){ return ymd(new Date(Date.now()+9*3600e3)); }
@@ -256,18 +318,20 @@ function access(it){
 function card(it){
   const c = CATS.find(x=>x.k===it.cat); const on = favs.has(it.id);
   const cal=gcal(it), map=gmap(it), n=isDate(it.end)&&it.end>it.start&&it.start<=today()?Board.diff(today(),it.end):99;
-  return `<article class="card" data-card="${esc(it.id)}" style="--c:${c?c.c:"var(--accent)"}">
+  return `<article class="card${on?" fav":""}" data-card="${esc(it.id)}" style="--c:${c?c.c:"var(--accent)"}">
     ${safeImg(it.img)?`<a class="thumb" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(safeImg(it.img))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>`:""}
     ${dateBlock(it)}
     <div class="tags"><span class="tag cat">${esc(CATNAME[it.cat]||"イベント")}</span>${it.area?`<span class="tag">${esc(it.area)}</span>`:""}${it.free?'<span class="tag free">無料</span>':""}${isReserve(it)?'<span class="tag res">予約・抽選あり</span>':""}${n<=7?`<span class="tag end">${esc(Board.left(it.end))}</span>`:""}${isLive(it)?'<span class="tag live">開催中</span>':(isWk(it)?'<span class="tag wk">今週末</span>':"")}${isNew(it)?'<span class="tag new">NEW</span>':""}</div>
     <div class="title">${esc(it.title)}</div>
     ${it.desc?`<p class="desc">${esc(it.desc)}</p>`:""}
     <dl><dt>時間</dt><dd>${it.time?esc(it.time):`<span class="none">掲載なし（公式で確認）</span>`}</dd>${it.venue?`<dt>会場</dt><dd>${esc(it.venue)}</dd>`:""}<dt>料金</dt><dd>${it.price?esc(it.price):it.free?"無料":`<span class="none">掲載なし（公式で確認）</span>`}</dd>${access(it)}</dl>
-    <div class="foot"><span>出典：${esc(it.src)}</span><span class="links">${map?`<a href="${esc(map)}" target="_blank" rel="noopener">地図</a>`:""}${cal?`<a href="${esc(cal)}" target="_blank" rel="noopener">カレンダーに追加</a>`:""}<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">詳しく見る ↗</a><button class="star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button></span></div>
+    <div class="foot"><span>出典：${esc(it.src)}</span><span class="links">${map?`<a href="${esc(map)}" target="_blank" rel="noopener">地図</a>`:""}${cal?`<a href="${esc(cal)}" target="_blank" rel="noopener">カレンダーに追加</a>`:""}<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">詳しく見る ↗</a></span></div>
+    <div class="acts"><button class="act star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}">${on?"★ お気に入り済み":"☆ お気に入り"}</button><button class="act" type="button" data-hide="${esc(it.id)}">✕ 非表示</button></div>
   </article>`;
 }
 function render(){
-  const items = (DATA.items||[]).filter(it=>!isPast(it));
+  const items = (DATA.items||[]).filter(it=>!isPast(it) && !Board.evHide.has(hidden,it));
+  favPanel(items); hidPanel();
   const cc = {all:items.length}; items.forEach(i=>cc[i.cat]=(cc[i.cat]||0)+1);
   pills($("#rowWhen"), WHENS, "when", {today:items.filter(i=>overlaps(i,today(),today())).length, tmr:items.filter(i=>overlaps(i,addDays(today(),1),addDays(today(),1))).length, wk:items.filter(isWk).length, fav:items.filter(i=>favs.has(i.id)).length});
   pills($("#rowCat"), CATS, "cat", cc);
@@ -321,9 +385,12 @@ document.addEventListener("click", e => {
   const c = e.target.closest("[data-cal]"); if(c){ state.ym = Board.addMonth(state.ym, +c.dataset.cal); state.day=""; render(); return; }
   const d = e.target.closest("[data-day]"); if(d){ state.day = state.day===d.dataset.day ? "" : d.dataset.day; state.when="all"; render(); return; }
   const j = e.target.closest("[data-jump]"); if(j){ Board.jump(j.dataset.jump); return; }
-  if(e.target.closest("#clear")){ Object.assign(state,{when:"all",cat:"all",reg:"all",dist:"all",free:false,indoor:false,nores:false,day:"",q:""}); $("#q").value=""; render(); return; }
-  const s = e.target.closest(".star"); if(!s) return;
-  const id = s.dataset.id; favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs(); render();
+  if(e.target.closest("#clear")){ resetFilters(); return; }
+  if(e.target.closest("#undo")){ const f = undo; $("#toast").hidden = true; undo = null; if(f) f(); return; }
+  const v = e.target.closest("[data-show]"); if(v){ if(!Board.jump(v.dataset.show)){ resetFilters(); Board.jump(v.dataset.show); } return; }
+  const h = e.target.closest("[data-hide]"); if(h){ hideEvent(h.dataset.hide); return; }
+  const u = e.target.closest("[data-unhide]"); if(u){ unhide(u.dataset.unhide); return; }
+  const s = e.target.closest(".star"); if(s) toggleFav(s.dataset.id);
 });
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt=setTimeout(()=>{ state.q=e.target.value.trim(); render(); },120); });
 $("#sort").addEventListener("change", e => { state.sort=e.target.value; render(); });

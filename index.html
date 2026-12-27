@@ -151,7 +151,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
 </main>
 <footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲーム・家計簿・日本酒を除く）。</div></footer>
 
-<script src='assets/board.js?v=1'></script>
+<script src='assets/board.js?v=2'></script>
 <script>
 /* ボードを増やすときは、この配列に1件追加する。
    c：色のクラス（上の CSS）、obj：置き物の絵の id、bg：一覧の絵の背景（480×240 の SVG）、data：件数と更新日を読むファイル（無ければ省く） */
@@ -192,6 +192,9 @@ $('#boards').innerHTML = BOARDS.map((b,i) => `<a class='board ${b.c}' href='${b.
 /* 件数・更新日・いま見ておきたいこと。読めなくてもメニューはそのまま使える */
 (async () => {
   const D = await Promise.all(BOARDS.map(b => b.data ? fetch(b.data+'?t='+Date.now()).then(r => r.ok ? r.json() : null).catch(() => null) : null));
+  // おでかけページで「非表示」にしたイベントは、このページにも出さない
+  const hid = Board.evHide.load(), evd = D[BOARDS.findIndex(b => b.url==='events/')];
+  if(evd && Array.isArray(evd.items)) evd.items = evd.items.filter(i => !Board.evHide.has(hid, i));
   const t = Board.today(), date = d => { const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric'}); };
   const end = i => Board.isDate(i.end) ? i.end : i.start;
   D.forEach((d,i) => {
