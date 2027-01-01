@@ -1,125 +1,73 @@
 {
- "updatedAt": "2026-12-26T01:15:00+09:00",
+ "updatedAt": "2027-01-02T01:20:00+09:00",
  "lastRun": {
-  "date": "2026-12-26",
+  "date": "2027-01-02",
   "added": [
-   "u-2026-12-21-opus-sonnet-5-6",
-   "u-2026-12-21-5-6-api-changes",
-   "u-2026-12-21-holiday-usage",
-   "u-2026-12-21-3d-builds",
-   "u-2026-12-18-connector-files",
-   "u-2026-12-18-browser-logins",
-   "u-2026-12-22-project-messages",
-   "u-2026-12-22-resumable-messages",
-   "u-2026-12-18-api-mcp-images-tls",
-   "u-2026-12-18-auto-mode-feb16",
-   "u-2026-12-21-advisor-off",
-   "u-code-2-1-358",
-   "m-claude-opus-5-6",
-   "m-claude-sonnet-5-6",
-   "t-time-estimate",
-   "o-2026-12-21-gpt-6-2-cyber",
-   "o-2026-12-21-voyager-gpt-ada",
-   "o-2026-12-22-chatgpt-financial",
-   "o-2026-12-22-dot-meetings",
-   "o-2026-12-23-chatgpt-sound",
-   "o-2026-12-18-voice-video",
-   "o-2026-12-18-intel-mac-end",
-   "m-gpt-6-2-cyber",
-   "o-2026-12-14-gemini-agent-app",
-   "o-2026-12-14-gemini-live-agent",
-   "o-2026-12-09-gemini-agent-business",
-   "o-2026-12-16-workspace-business-gemini-agent",
-   "o-2026-12-21-antigravity-mobile",
-   "m-gemini-3-8-flash-lite-tts",
-   "m-gemini-robotics-er-2",
-   "o-2026-10-23-muse-japan",
-   "o-2026-12-23-muse-japan-connectors",
-   "o-2026-12-21-muse-network",
-   "o-2026-12-08-muse-ember-1-1",
-   "o-2026-12-16-muse-contributor-end",
-   "o-2026-12-17-muse-realtime-voice",
-   "o-2026-12-18-muse-glimmer-1-5",
-   "m-muse-realtime-voice",
-   "m-muse-voice-transcribe",
-   "o-2026-12-03-mai-transcribe-2-5",
-   "m-mai-transcribe-2-5",
-   "o-2026-12-14-ios-27-3-siri-ai",
-   "o-2026-12-01-amazon-ergo",
-   "m-amazon-ergo",
-   "o-2026-12-01-nemotron-4",
-   "o-2026-12-15-nemotron-3-5-decision",
-   "m-nemotron-3-5-decision",
-   "o-2026-12-17-mistral-5",
-   "m-mistral-5-flash",
-   "m-mistral-5-nano",
-   "o-2026-12-22-mistral-discovery",
-   "o-2026-12-14-deepseek-v4-1-flash-1214",
-   "o-2026-12-25-deepseek-image-search",
-   "o-2026-12-22-kimi-k3-2-flash",
-   "m-kimi-k3-2-flash",
-   "o-2026-12-22-grok-bot-imessage",
-   "o-2026-12-07-cohere-transcribe-2",
-   "m-cohere-transcribe-2",
-   "o-2026-12-17-cohere-north-code",
-   "o-2026-12-23-cohere-aleph-alpha",
-   "o-2026-12-09-midjourney-v9",
-   "m-midjourney-v9",
-   "m-midjourney-video-v1",
-   "o-2026-12-14-suno-v6-1",
-   "m-suno-v6-1",
-   "o-2026-12-17-suno-spin",
-   "o-2026-12-21-suno-studio-2-1",
-   "o-2026-12-15-elevenlabs-dubbing-v2-5",
-   "m-eleven-dubbing-v2-5",
-   "o-2026-12-17-eleven-lipsync",
-   "m-eleven-lipsync",
-   "m-eleven-music-v2-5",
-   "o-2026-12-16-seedance-2-6",
-   "m-seedance-2-6",
-   "o-2026-11-30-seed-audio-1-5",
-   "m-seed-audio-1-5",
-   "o-2026-12-22-flux-video-upscale-v2",
-   "o-2026-12-09-ideogram-4-6-dev",
-   "m-ideogram-4-6-dev",
-   "o-2026-12-17-stable-audio-signature",
-   "m-stable-audio-3",
-   "m-runway-gen-4-5",
-   "m-luma-ray-3-2"
+   "u-2026-12-31-sift-titles",
+   "u-2026-12-desktop-fraud-test",
+   "u-2026-12-21-thinking-titles",
+   "u-2026-12-22-usage-reports-tag-bundle",
+   "u-2026-12-18-agent-proxy",
+   "u-2026-12-21-duet-model-effort",
+   "t-second-opinion-subagent",
+   "t-effort-after-model-switch",
+   "o-2026-12-23-gpt-5-6-retire",
+   "o-2026-10-14-api-january-shutdown",
+   "o-2026-12-23-eim1-incident",
+   "o-2026-12-22-safety-cases",
+   "o-2026-12-22-toronto-office",
+   "o-2026-12-23-codex-cli-0-180",
+   "o-2026-12-27-gemini-cryptanalysis-safeguards",
+   "o-2026-12-22-gemini-api-agent-templates",
+   "o-2026-12-18-gemini-notebook-comics",
+   "o-2026-12-18-workspace-mcp-tasks-chat",
+   "o-2026-12-15-gemini-mac-apple-apps",
+   "o-2026-12-10-intelligent-eyewear",
+   "o-2026-12-10-gemini-chrome-skills",
+   "o-2026-12-03-labs-pillowfort",
+   "m-medgemma-2",
+   "m-cellgemma",
+   "o-2026-12-31-grok-5-beta",
+   "m-grok-5",
+   "o-2026-12-30-qwen-audio-4",
+   "m-qwen-audio-4",
+   "o-2026-12-30-qwen-image-3-5",
+   "m-qwen-image-3-5",
+   "o-2026-12-31-river-1-base",
+   "m-river-1-base",
+   "o-2026-12-03-muse-brazil",
+   "o-2026-12-10-muse-korea",
+   "o-2026-12-09-muse-messenger",
+   "o-2026-12-16-muse-glasses",
+   "o-2026-12-28-suno-liner-notes",
+   "o-2026-12-18-wise-music-suno-lawsuit",
+   "o-2026-12-22-ideogram-layerize",
+   "m-ideogram-4-6-layerize",
+   "o-2026-12-17-flux-mcp",
+   "o-2026-12-08-happywan",
+   "m-happywan",
+   "o-2026-12-17-hy-image-3-5",
+   "m-hy-image-3-5",
+   "o-2026-12-15-pixverse-v7",
+   "m-pixverse-v7",
+   "o-2026-12-21-voxtral-3-1",
+   "m-voxtral-3-1-transcribe",
+   "m-voxtral-mini-tts-3-1",
+   "o-2026-12-16-elevenlabs-voice-v4-tools",
+   "m-eleven-voice-changer-v2",
+   "m-eleven-voice-design-v4"
   ],
   "changed": [
-   "m-claude-opus-5-5",
-   "m-claude-sonnet-5-5",
-   "m-claude-opus-5",
-   "m-claude-sonnet-5",
-   "m-claude-opus-4-5",
-   "g-api-models",
-   "g-api-choosing-model",
-   "g-api-pricing",
-   "g-api-get-started",
-   "g-claude-models-effort",
-   "g-claude-artifacts",
-   "g-claude-connectors",
-   "g-claude-duet",
-   "g-claude-personal-finance",
-   "t-model",
-   "t-permissions",
-   "m-gpt-live-1",
-   "m-gpt-live-1-1",
-   "m-gpt-live-1-2",
-   "o-2026-12-18-gemini-helium",
-   "m-gemini-helium",
-   "m-gemini-4-live",
-   "m-gemini-4-live-translate",
-   "m-muse-ember",
-   "m-muse-glimmer",
-   "m-muse-image-2",
-   "m-muse-video-2",
-   "m-deepseek-v4-1-flash",
-   "m-glm-5-4",
-   "m-flux-3-1-video"
+   "g-api-managed-agents",
+   "u-2026-11-23-opus45-deprecation",
+   "g-claude-privacy",
+   "m-gemini-3-8-flash",
+   "m-gemini-3-8-flash-tts",
+   "m-gemini-3-8-flash-lite-tts",
+   "m-gemini-robotics-er-2",
+   "m-mai-transcribe-2"
   ],
-  "summary": "Claude Opus 5.6・Sonnet 5.6、GPT-6.2 Cyber、Gemini agent、Muse の日本での提供と国内連携拡大、Kimi K3.2 Flash、Midjourney V9、Seedance 2.6 などを追加。"
+  "summary": "xAI「Grok 5」ベータ公開、Alibaba の新音声・画像モデル、Gemini API の料金改定、Claude のタイトル誤送信の公表などを反映しました。"
  },
  "items": [
   {
@@ -895,132 +843,6 @@
    "brand": "Grok"
   },
   {
-   "id": "o-2026-10-13-gemini-4-argon",
-   "cat": "other",
-   "maker": "Google",
-   "title": "Gemini 4 Argon が Gemini Enterprise で正式提供",
-   "date": "2026-10-13",
-   "desc": "Google の新モデル Gemini 4 Argon が、企業向け Gemini Enterprise のアプリと開発ツールで正式提供になりました。",
-   "points": [
-    "アプリでは初期設定オフ、10月27日から既定でオン",
-    "10月14日にはワークフロー機能でも正式提供"
-   ],
-   "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
-   "src": "Google Cloud リリースノート",
-   "addedAt": "2026-10-16",
-   "brand": "Gemini"
-  },
-  {
-   "id": "o-2026-10-12-muse-wonder",
-   "cat": "other",
-   "maker": "Meta",
-   "title": "Meta が新モデル「Muse Wonder」を公開",
-   "date": "2026-10-12",
-   "desc": "Meta が最も高性能なモデル Muse Wonder と上位版の Wonder Full を発表しました。会話をまたいで覚える Active Memory が特長です。",
-   "points": [
-    "API料金は入力$4／出力$20（100万トークンあたり）",
-    "Muse アプリへは有料会員から順次導入予定"
-   ],
-   "url": "https://es.euronews.com/2026/10/13/meta-lanza-muse-wonder-sus-modelos-de-ia-mas-potentes-hasta-ahora",
-   "src": "Euronews",
-   "addedAt": "2026-10-16",
-   "brand": "Muse"
-  },
-  {
-   "id": "o-2026-10-12-maia-300",
-   "cat": "other",
-   "maker": "Microsoft",
-   "title": "Microsoft が自社AIチップ「Maia 300」を発表",
-   "date": "2026-10-12",
-   "desc": "推論向けの第3世代AIチップ Maia 300 を発表。2027年に本格導入する計画です。",
-   "points": [
-    "GPU系より電力あたり40%多く処理できると主張",
-    "前世代 Maia 200 は Copilot などで稼働中"
-   ],
-   "url": "https://www.datacenterknowledge.com/data-center-chips/microsoft-pushes-custom-ai-chips-with-azure-maia-300",
-   "src": "Data Center Knowledge",
-   "addedAt": "2026-10-16",
-   "brand": "Maia"
-  },
-  {
-   "id": "o-2026-10-08-gemini-agent",
-   "cat": "other",
-   "maker": "Google",
-   "title": "Gemini に「仕事を任せられる」統合エージェント",
-   "date": "2026-10-08",
-   "desc": "Google が、目標を渡すと計画して作業まで進める Gemini のエージェントを企業向けに発表しました。一般向けは後日です。",
-   "points": [
-    "Workspace・Microsoft 365・Slack・MCP などとつながる",
-    "エージェントに専用のメールアドレスが付き、操作は記録に残る",
-    "モデルは選択でき、Claude も選べる"
-   ],
-   "url": "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/",
-   "src": "TechCrunch",
-   "addedAt": "2026-10-16",
-   "brand": "Gemini"
-  },
-  {
-   "id": "o-2026-10-06-mistral-large-4",
-   "cat": "other",
-   "maker": "Mistral",
-   "title": "Mistral Large 4 をプレビュー公開",
-   "date": "2026-10-06",
-   "desc": "Mistral が1兆パラメーターのオープンウェイトモデル Mistral Large 4 をAPIでプレビュー公開しました。",
-   "points": [
-    "重みは今月末までに公開予定",
-    "料金は入力$1.36／出力$4.18（100万トークンあたり）",
-    "サイバーセキュリティ性能の高さを強調"
-   ],
-   "url": "https://mistral.ai/news/mistral-large-4/",
-   "src": "Mistral 公式",
-   "addedAt": "2026-10-16",
-   "brand": "Mistral Large"
-  },
-  {
-   "id": "o-2026-10-02-devday",
-   "cat": "other",
-   "maker": "OpenAI",
-   "title": "OpenAI DevDay 2026：GPT-6.1 Sol など",
-   "date": "2026-10-02",
-   "desc": "OpenAI が開発者イベントで、コーディングやPC操作に強い GPT-6.1 Sol などを発表しました。",
-   "points": [
-    "GPT-6.1 Sol は上位モデルに近い性能を5分の1の料金で",
-    "Agents API でPC画面を操作する機能",
-    "Codex がクラウドでも動くように"
-   ],
-   "url": "https://www.infoq.com/news/2026/10/openai-devday-2026/",
-   "src": "InfoQ",
-   "addedAt": "2026-10-16",
-   "brand": "GPT"
-  },
-  {
-   "id": "o-2026-10-02-dots-space",
-   "cat": "other",
-   "maker": "OpenAI",
-   "title": "ChatGPT に常駐エージェント「Dots」と共有空間",
-   "date": "2026-10-02",
-   "desc": "DevDay で、続く作業を引き受ける常駐エージェント Dots と、チームとエージェントが同じ情報で作業する ChatGPT Space が紹介されました。",
-   "points": [
-    "ChatGPT 向けプラグインで独自の画面も作れるように"
-   ],
-   "url": "https://www.infoq.com/news/2026/10/openai-devday-2026/",
-   "src": "InfoQ",
-   "addedAt": "2026-10-16",
-   "brand": "ChatGPT"
-  },
-  {
-   "id": "o-2026-09-16-mistral-mozilla",
-   "cat": "other",
-   "maker": "Mistral",
-   "title": "Mistral と Mozilla がブラウザでAI",
-   "date": "2026-09-16",
-   "desc": "Mistral と Mozilla が、オープンでプライバシーに配慮した多言語AIを Webブラウザに組み込む取り組みを発表しました。",
-   "url": "https://mistral.ai/news/mistral-x-mozilla/",
-   "src": "Mistral 公式",
-   "addedAt": "2026-10-16",
-   "brand": "Le Chat"
-  },
-  {
    "id": "u-code-2-1-318",
    "cat": "update",
    "prod": "code",
@@ -1498,7 +1320,8 @@
     "学習を許可した場合、データは匿名化された形で最大5年保持されることがある",
     "シークレット（Incognito）チャットは、学習の設定がオンでも使われない",
     "会話を削除すると履歴からすぐ消え、バックエンドからも30日以内に削除される",
-    "Team・Enterprise・API などの法人向け製品は、初期設定では学習に使われない"
+    "Team・Enterprise・API などの法人向け製品は、初期設定では学習に使われない",
+    "2026年12月にタイトルの誤送信が公表された。アプリは最新版にし、開いているタブは再読み込みする"
    ],
    "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
    "src": "Anthropic プライバシーセンター",
@@ -1962,7 +1785,8 @@
     "自社インフラのサンドボックスで動かすこともできる",
     "現在ベータ。リクエストに managed-agents-2026-04-01 ヘッダーが必要（SDKは自動で付与）",
     "API アカウントなら初期設定で利用可能",
-    "Claude API・Claude Platform on AWS・Google Cloud（Anthropic管理）で使える"
+    "Claude API・Amazon Bedrock・Claude Platform on AWS・Google Cloud（Anthropic管理）でベータ提供",
+    "料金はトークン代に加え、実行中の時間が1セッション時間あたり0.08ドル（待機中は含まない。Bedrock は AWS の料金）"
    ],
    "url": "https://platform.claude.com/docs/en/managed-agents/overview",
    "src": "Claude API 公式ドキュメント",
@@ -2767,103 +2591,6 @@
    "date": "2026-08-26"
   },
   {
-   "id": "o-2026-09-03-gpt-6-astra",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "GPT",
-   "title": "最上位モデル GPT-6 Astra を発表",
-   "date": "2026-09-03",
-   "desc": "OpenAI が「もっとも賢く、もっとも整合性の高いモデル」とする GPT-6 Astra を発表し、ChatGPT・Codex・API で段階的に提供を始めました。",
-   "points": [
-    "PC操作・コーディング・サイバーセキュリティ・科学に強い",
-    "同社の安全基準でサイバー能力が初めて「Critical」水準に",
-    "API は入力 $10／出力 $50（100万トークンあたり）"
-   ],
-   "url": "https://openai.com/index/gpt-6-astra/",
-   "src": "OpenAI 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-10-gpt-live-api",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "OpenAI API",
-   "title": "音声モデル GPT-Live-1 が API で一般提供",
-   "date": "2026-09-10",
-   "desc": "ChatGPT の音声で使われている GPT-Live-1 が API でも使えるようになりました。",
-   "points": [
-    "音声セッションは1分 $0.05（秒単位の課金）",
-    "同日に Agents API のパブリックベータも開始"
-   ],
-   "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
-   "src": "OpenAI 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-22-gpt-6-sol-luna",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "GPT",
-   "title": "GPT-6 Sol と GPT-6 Luna を公開",
-   "date": "2026-09-22",
-   "desc": "GPT-6 Astra より手ごろな GPT-6 Sol と、軽量な GPT-6 Luna が API・Codex・ChatGPT に登場しました。",
-   "points": [
-    "ChatGPT では Work と Codex で Plus・Pro・Business・Enterprise・Edu 向けに提供",
-    "Luna は API で入力 $0.10／出力 $0.50（100万トークンあたり）"
-   ],
-   "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-   "src": "OpenAI 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-24-sora-api-end",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "Sora",
-   "title": "Sora 2 の API（Videos API）が終了日に",
-   "date": "2026-09-24",
-   "desc": "Sora のアプリと Web は4月26日に終了しており、sora-2 系モデルと Videos API もこの日が提供終了日とされていました。",
-   "points": [
-    "後継モデルは案内されていない",
-    "作成済みの動画は終了ページから書き出し可能と案内"
-   ],
-   "url": "https://developers.openai.com/api/docs/deprecations",
-   "src": "OpenAI API ドキュメント（非推奨一覧）",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-29-pro-500",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "ChatGPT",
-   "title": "月額500ドルの新プラン「Pro 500」",
-   "date": "2026-09-29",
-   "desc": "ChatGPT Pro に、いちばん多く使える月額500ドルの Pro 500 が加わりました。",
-   "points": [
-    "高速版の GPT-6 Astra Ultrafast と GPT-6.1 Sol Ultrafast は Pro 500 だけ",
-    "既存の Pro 200 は月額200ドルのまま（予告していた利用枠の縮小は撤回）"
-   ],
-   "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-   "src": "OpenAI ヘルプセンター",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-10-07-intelligent-ui",
-   "cat": "other",
-   "maker": "OpenAI",
-   "brand": "ChatGPT",
-   "title": "ChatGPT に GPT-6 と「Intelligent UI」",
-   "date": "2026-10-07",
-   "desc": "ChatGPT が答えに合わせて操作できる画面（インタラクティブなUI）をその場で作って返す Intelligent UI が、GPT-6 とともに提供され始めました。",
-   "points": [
-    "有料プランは GPT-6 Sol、Free と Go は GPT-6 Luna で動くと発表",
-    "Web と更新済みアプリで利用可能"
-   ],
-   "url": "https://openai.com/index/gpt-6-for-everyone/",
-   "src": "OpenAI 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
    "id": "o-2026-10-16-gpt-live-voices",
    "cat": "other",
    "maker": "OpenAI",
@@ -3299,91 +3026,6 @@
    "addedAt": "2026-11-14"
   },
   {
-   "id": "o-2026-09-02-gemini-3-8-flash",
-   "cat": "other",
-   "maker": "Google",
-   "brand": "Gemini",
-   "title": "Gemini 3.8 Flash を公開",
-   "date": "2026-09-02",
-   "desc": "3.7 Flash と同じ速さと価格のまま、推論とコーディングを強化した Gemini 3.8 Flash が公開されました。",
-   "points": [
-    "導入価格は2026年末まで入力 $0.75／出力 $3.75（100万トークンあたり）",
-    "Gemini アプリ・検索の AI モード・Google スプレッドシートで Pro・Ultra 向けに提供",
-    "脆弱性対策用の 3.8 Flash Cyber は Fairwind プログラムで限定提供"
-   ],
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-04-lyria-3-5-gemini",
-   "cat": "other",
-   "maker": "Google",
-   "brand": "Lyria",
-   "title": "音楽生成 Lyria 3.5 が Gemini アプリと API に",
-   "date": "2026-09-04",
-   "desc": "音楽生成モデル Lyria 3.5 が、Gemini アプリで全ユーザー向けに、また Gemini API で開発者向けに提供されました。",
-   "points": [
-    "歌声や編曲がより豊かに",
-    "ジャンルやボーカルの有無、曲の長さ（短め・長め）を選べる",
-    "7月29日に先行して Google Flow Music で公開"
-   ],
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-10-gemini-windows",
-   "cat": "other",
-   "maker": "Google",
-   "brand": "Gemini",
-   "title": "Windows 版 Gemini アプリが登場",
-   "date": "2026-09-10",
-   "desc": "Windows 10・11 向けの Gemini アプリが世界で公開されました。Alt + Space でどの画面からでも呼び出せます。",
-   "points": [
-    "Gemini Spark に複数ステップの作業を任せられる",
-    "Nano Banana で画像、Gemini Omni で動画を作れる",
-    "一部機能は有料プランが必要、18歳以上"
-   ],
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-30-gemini-4-argon",
-   "cat": "other",
-   "maker": "Google",
-   "brand": "Gemini",
-   "title": "次世代モデル「Gemini 4 Argon」を発表",
-   "date": "2026-09-30",
-   "desc": "Google が Gemini 4 世代の最初のモデル Gemini 4 Argon を発表しました。まずはサイバー防御の専門家に限定して提供を始めました。",
-   "points": [
-    "出力の上限が6.4万から100万トークンに拡大",
-    "導入価格は入力 $2／出力 $10（100万トークンあたり）、その後 $4／$20",
-    "10月13日に開発者・企業・Gemini アプリ（Pro・Ultra）などへ提供拡大"
-   ],
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-10-06-embeddinggemma-2",
-   "cat": "other",
-   "maker": "Google",
-   "brand": "Gemma",
-   "title": "端末内で動くマルチモーダル埋め込み EmbeddingGemma 2",
-   "date": "2026-10-06",
-   "desc": "文章・画像・音声・動画をまとめて検索できる、7.4億パラメータのオープンな埋め込みモデルが公開されました。",
-   "points": [
-    "Apache 2.0 ライセンス",
-    "768次元（128次元まで縮められる）、コンテキストは8Kトークン",
-    "Hugging Face・Kaggle で公開"
-   ],
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
-   "src": "Google 公式ブログ",
-   "addedAt": "2026-11-14"
-  },
-  {
    "id": "o-2026-10-27-genie-4",
    "cat": "other",
    "maker": "Google",
@@ -3540,7 +3182,7 @@
     "コード"
    ],
    "avail": "Gemini アプリ（Pro以上）・検索の AI モード・Antigravity・API",
-   "price": "入力 $0.75／出力 $3.75（100万トークンあたり、2026-12-31まで。2027年1月から入力 $1.50／出力 $7.50）",
+   "price": "入力 $1.50／出力 $7.50（100万トークンあたり）",
    "status": "提供中",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
    "src": "Google 公式ブログ",
@@ -3611,7 +3253,7 @@
     "音声"
    ],
    "avail": "Gemini Notebook・Google AI Studio・API",
-   "price": "テキスト入力 $0.50／音声出力 $9.00（100万トークンあたり、2026-12-31まで。2027年1月から $1.00／$18.00）",
+   "price": "テキスト入力 $1.00／音声出力 $18.00（100万トークンあたり）",
    "status": "提供中",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
    "src": "Google 公式ブログ",
@@ -3784,42 +3426,6 @@
    "addedAt": "2026-11-14"
   },
   {
-   "id": "o-2026-09-21-grok-4-7",
-   "cat": "other",
-   "maker": "xAI",
-   "brand": "Grok",
-   "title": "xAI の最上位モデル「Grok 4.7」",
-   "desc": "コーディングと知的作業向けの最新フラッグシップで、Grok 4.6 と同じ料金・速度で提供されます。",
-   "points": [
-    "より大きなベースモデルと長い強化学習で性能向上",
-    "CursorBench 4.0 で 46.3%（Grok 4.6 は 40.4%）",
-    "コンテキストは50万トークン",
-    "拒否や脱獄耐性などの安全対策を強化"
-   ],
-   "url": "https://x.ai/news/grok-4-7",
-   "src": "xAI 公式ニュース",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-21"
-  },
-  {
-   "id": "o-2026-09-08-muse-agent",
-   "cat": "other",
-   "maker": "Meta",
-   "brand": "Muse",
-   "title": "Meta が個人向けAIエージェント「Muse」を開始",
-   "desc": "メール送信や旅行の予約などを代わりに実行するエージェント「Muse」を米国で提供開始しました。",
-   "points": [
-    "専用アプリと WhatsApp から使える",
-    "購入やメール送信など重要な操作の前に確認",
-    "会話や作業データは広告には使わないと説明",
-    "多くの機能は無料、上位はサブスクリプション"
-   ],
-   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
-   "src": "Meta 公式ニュース",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-08"
-  },
-  {
    "id": "o-2026-10-15-muse-spark-open",
    "cat": "other",
    "maker": "Meta",
@@ -3853,41 +3459,6 @@
    "src": "Meta 研究ブログ",
    "addedAt": "2026-11-14",
    "date": "2026-11-09"
-  },
-  {
-   "id": "o-2026-09-03-mai-transcribe-2",
-   "cat": "other",
-   "maker": "Microsoft",
-   "brand": "MAI",
-   "title": "文字起こしモデル「MAI Transcribe 2」",
-   "desc": "60言語に対応し、話者の区別や単語ごとのタイムスタンプも出せる音声認識モデルです。",
-   "points": [
-    "言語の自動判別や、言語が混ざった会話にも対応",
-    "年末までの期間限定価格は音声1時間 $0.10",
-    "Microsoft Foundry・MAI Playground・OpenRouter で試せる"
-   ],
-   "url": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
-   "src": "Microsoft AI 公式ニュース",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-03"
-  },
-  {
-   "id": "o-2026-09-25-new-copilot",
-   "cat": "other",
-   "maker": "Microsoft",
-   "brand": "Copilot",
-   "title": "新しい Copilot：Home・Code・Autopilot",
-   "desc": "Microsoft 365 Copilot に、入口となる Home、アプリを作る Code、常駐エージェント Autopilot が加わりました。",
-   "points": [
-    "Word・Excel・PowerPoint を Copilot 内で直接作成・編集",
-    "Code は説明するだけでアプリやダッシュボードを作成",
-    "Autopilot（旧 Scout）は指示なしで定型業務を進める",
-    "まず Frontier プログラムやプレビューから順次展開"
-   ],
-   "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
-   "src": "Microsoft 公式ブログ",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-25"
   },
   {
    "id": "o-2026-10-15-mai-base-2",
@@ -3924,23 +3495,6 @@
    "date": "2026-10-27"
   },
   {
-   "id": "o-2026-09-14-ios-27-siri-ai",
-   "cat": "other",
-   "maker": "Apple",
-   "brand": "Siri",
-   "title": "iOS 27 配信、Siri AI がベータで利用可能に",
-   "desc": "iOS 27 などの新OSとともに、Siri AI の英語ベータ版が提供開始されました。",
-   "points": [
-    "対応機種は iPhone 16 以降と iPhone 15 Pro／Pro Max など",
-    "EU の iOS・iPadOS・watchOS と中国では当初使えない",
-    "Siri AI などサーバー側の機能には1日の利用上限あり"
-   ],
-   "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
-   "src": "Apple Newsroom",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-14"
-  },
-  {
    "id": "o-2026-10-26-ios-27-2-siri-ai-japanese",
    "cat": "other",
    "maker": "Apple",
@@ -3956,23 +3510,6 @@
    "src": "MacRumors",
    "addedAt": "2026-11-14",
    "date": "2026-10-26"
-  },
-  {
-   "id": "o-2026-10-05-nova-2-5-sonic",
-   "cat": "other",
-   "maker": "Amazon",
-   "brand": "Nova",
-   "title": "音声対話モデル「Nova 2.5 Sonic」が Bedrock で提供開始",
-   "desc": "リアルタイムの音声エージェント向けの音声対話モデルで、Nova 2 Sonic より推論やツール呼び出しが向上しました。",
-   "points": [
-    "遅延が小さく、応答も簡潔に",
-    "会話を続けながら裏でツールを実行できる",
-    "東京リージョンでも利用可能"
-   ],
-   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html",
-   "src": "Amazon Bedrock ドキュメント",
-   "addedAt": "2026-11-14",
-   "date": "2026-10-05"
   },
   {
    "id": "o-2026-10-29-alexa-plus-japan",
@@ -4228,7 +3765,7 @@
     "音声"
    ],
    "avail": "Microsoft Foundry・MAI Playground・OpenRouter",
-   "price": "$0.10／音声1時間（年末までの期間限定価格）",
+   "price": "$0.10／音声1時間",
    "status": "提供中",
    "url": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
    "src": "Microsoft AI 公式ニュース",
@@ -4282,57 +3819,6 @@
    "src": "Amazon Bedrock ドキュメント",
    "addedAt": "2026-11-14",
    "date": "2026-10-05"
-  },
-  {
-   "id": "o-2026-09-08-mistral-series-d",
-   "cat": "other",
-   "maker": "Mistral",
-   "brand": "Mistral AI",
-   "title": "Mistral が30億ユーロを調達",
-   "date": "2026-09-08",
-   "desc": "Mistral AI がシリーズDで30億ユーロを調達しました。欧州のテック企業として過去最大の株式による資金調達だとしています。",
-   "points": [
-    "評価額は210億ユーロ超",
-    "Samsung Electronics が主導し、EQT の Scaleup Europe Fund と PSG Equity が共同主導",
-    "研究・計算資源・インフラ・海外展開を強化"
-   ],
-   "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
-   "src": "Mistral 公式",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-10-deepseek-v4-1-flash",
-   "cat": "other",
-   "maker": "DeepSeek",
-   "brand": "DeepSeek",
-   "title": "DeepSeek-V4.1-Flash を公開",
-   "date": "2026-09-10",
-   "desc": "DeepSeek が新世代の小型モデル DeepSeek-V4.1-Flash を公開しました。画像を理解するマルチモーダル対応で、料金も値下げされました。",
-   "points": [
-    "モデル名「deepseek-flash」で呼び出す",
-    "旧 V4 Flash と V4 Flash Vision Exp は提供を終了",
-    "10月17日に改良版 V4.1-Flash-1017 へ更新"
-   ],
-   "url": "https://api-docs.deepseek.com/updates/",
-   "src": "DeepSeek API ドキュメント（変更履歴）",
-   "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-30-cohere-embed-5",
-   "cat": "other",
-   "maker": "Cohere",
-   "brand": "Embed",
-   "title": "Cohere が埋め込みモデル「Embed 5」",
-   "date": "2026-09-30",
-   "desc": "Cohere が埋め込みモデルの新シリーズ Embed 5 を一般提供しました。高品質な Pro と低コストな Fast の2種類です。",
-   "points": [
-    "テキスト・画像・その組み合わせを扱え、文脈は128Kトークン",
-    "100以上の言語に対応",
-    "Cohere API・Microsoft Foundry・Amazon SageMaker で利用可能"
-   ],
-   "url": "https://cohere.com/blog/embed-5",
-   "src": "Cohere 公式ブログ",
-   "addedAt": "2026-11-14"
   },
   {
    "id": "o-2026-10-20-voxtral-3",
@@ -4779,59 +4265,6 @@
    "url": "https://cohere.com/blog/embed-5",
    "src": "Cohere 公式ブログ",
    "addedAt": "2026-11-14"
-  },
-  {
-   "id": "o-2026-09-09-suno-v6",
-   "cat": "other",
-   "maker": "Suno",
-   "brand": "Suno",
-   "title": "Suno が新モデル「v6」シリーズ",
-   "desc": "v6・v6-wild・v6-mini の3モデルを公開。Warner Music Group・BMG・Believe と協力して作ったとしている。",
-   "points": [
-    "曲の一部や歌詞1行だけを言葉で直せる",
-    "複数の曲を組み合わせるマッシュアップに対応",
-    "v6 と v6-wild は Pro・Premier、v6-mini は全員が利用可",
-    "旧モデルは v6 の展開に合わせて終了"
-   ],
-   "url": "https://suno.com/blog/introducing-v6",
-   "src": "Suno 公式ブログ",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-09"
-  },
-  {
-   "id": "o-2026-09-28-eleven-v4",
-   "cat": "other",
-   "maker": "ElevenLabs",
-   "brand": "ElevenLabs",
-   "title": "ElevenLabs が音声合成「Eleven v4」",
-   "desc": "感情表現を強めた読み上げモデル Eleven v4 と、低遅延の Eleven v4 Turbo を公開。",
-   "points": [
-    "90以上の言語に対応",
-    "タグや自然な文章で感情・アクセントを指示できる",
-    "約10秒の音声で声をクローン",
-    "ElevenAgents・ElevenCreative・API で提供"
-   ],
-   "url": "https://elevenlabs.io/blog/eleven-v4",
-   "src": "ElevenLabs 公式ブログ",
-   "addedAt": "2026-11-14",
-   "date": "2026-09-28"
-  },
-  {
-   "id": "o-2026-10-01-flux-3-image",
-   "cat": "other",
-   "maker": "Black Forest Labs",
-   "brand": "FLUX",
-   "title": "「FLUX 3 Image」を API で提供開始",
-   "desc": "FLUX 3 の画像モデルを公開。生成と編集をひとつのエンドポイントで行える。",
-   "points": [
-    "参照画像は最大10枚",
-    "最大4K（約16MP）、15種類のアスペクト比",
-    "1枚 $0.041（768px角）〜$0.607（4K）"
-   ],
-   "url": "https://docs.bfl.ai/release-notes",
-   "src": "Black Forest Labs リリースノート",
-   "addedAt": "2026-11-14",
-   "date": "2026-10-01"
   },
   {
    "id": "o-2026-10-15-flux-3-image-klein",
@@ -5658,10 +5091,10 @@
    "prod": "api",
    "title": "Claude Opus 4.5 が2027年1月22日に提供終了へ",
    "date": "2026-11-23",
-   "desc": "Claude API で claude-opus-4-5（claude-opus-4-5-20251101）が2027年1月22日に終了します。推奨の移行先は Opus 5.5 です。",
+   "desc": "Claude API で claude-opus-4-5（claude-opus-4-5-20251101）が2027年1月22日に終了します。推奨の移行先は Opus 5.6 か Opus 5.5 です。",
    "points": [
     "対象は claude-opus-4-5-20251101 と日付なしの claude-opus-4-5",
-    "推奨の移行先は claude-opus-5-5",
+    "推奨の移行先は claude-opus-5-6。データ保持の要件を満たせない場合は claude-opus-5-5",
     "Bedrock と Google Cloud（Google管理）は各社が提供終了日を決める"
    ],
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
@@ -8749,7 +8182,7 @@
     "軽量"
    ],
    "avail": "Gemini API・Google AI Studio・Google Vids",
-   "price": "テキスト入力 $0.50／音声出力 $6.00（100万トークンあたり、2026-12-31まで。2027年1月から $1.00／$12.00）",
+   "price": "テキスト入力 $1.00／音声出力 $12.00（100万トークンあたり）",
    "status": "提供中",
    "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts",
    "src": "Gemini API ドキュメント・料金ページ",
@@ -8773,7 +8206,7 @@
     "画像入力"
    ],
    "avail": "Gemini API・Google AI Studio（企業向けは非公開プレビュー）",
-   "price": "入力 $1.00／出力 $5.00（100万トークンあたり、2026-12-31まで。2027年1月から $2.00／$10.00）",
+   "price": "入力 $2.00／出力 $10.00（100万トークンあたり）",
    "status": "プレビュー",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/",
    "src": "Google 公式ブログ・料金ページ",
@@ -9789,6 +9222,972 @@
    "avail": "Luma App（Web・iOS）・Luma API",
    "status": "提供中",
    "date": "2026-06"
+  },
+  {
+   "id": "u-2026-12-31-sift-titles",
+   "cat": "update",
+   "prod": "claude",
+   "title": "チャットのタイトルが不正対策の委託先に誤送信されていた",
+   "desc": "チャット・プロジェクト・アーティファクトのタイトルが、不正検知会社 Sift に意図せず送られていたと Anthropic が公表し謝罪しました。会話の本文は送られていないとしています。",
+   "points": [
+    "対象は Web と Claude Desktop（2024年6月〜2026年12月）など。API と Claude Code のターミナル版（CLI）は対象外",
+    "タイトルはプロンプトの文言をそのまま含むことがある。一部ではスマホの位置情報も対象",
+    "iOS・Android は 1.260709 以降に更新。Web とデスクトップは開いているタブを再読み込みして再起動",
+    "Anthropic は Sift とデータ削除を進め、ほかの委託先への送信内容も監査中"
+   ],
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "src": "Anthropic ヘルプセンター",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "u-2026-12-desktop-fraud-test",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Desktop の端末情報を集める不正対策テストを撤去",
+   "desc": "Claude Desktop で端末の情報を集めるテストを行っていた件で、Anthropic はテストを停止しコードを削除しました。",
+   "points": [
+    "対象は Desktop を使った Free・Pro・Max・Ultra のアカウントの10%未満（12月15〜27日）。Team・Enterprise・API は対象外",
+    "端末の識別子（ハッシュ化）、ハードウェア、OS・ネットワーク設定などを収集。チャットや文書、入力内容は含まず、データは削除中",
+    "安定版は 20.3155.2 以降で削除済み。Linux は apt で、組織管理の端末は IT 部門経由で更新",
+    "iOS・Android の似たコードも停止済みで、削除する更新は順次配信予定"
+   ],
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "src": "Anthropic ヘルプセンター",
+   "addedAt": "2027-01-02",
+   "date": "2026-12"
+  },
+  {
+   "id": "u-2026-12-21-thinking-titles",
+   "cat": "update",
+   "prod": "api",
+   "title": "考え中の状況を短く表示する thinking titles（ベータ）",
+   "desc": "Claude が考えている間、いま何をしているかを短い1行で順次受け取れるようになりました。長い待ち時間の進捗表示に使えます。",
+   "points": [
+    "ストリーミングで thinking.display を \"titles\" にし、ベータヘッダー thinking-display-titles-2026-12-01 を付ける",
+    "Claude 4 以降のモデルが対象。思考の要約の代わりに届く（両方は取れない）",
+    "料金は思考トークン全体にかかる。Managed Agents では使えない"
+   ],
+   "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/titles",
+   "src": "Claude API 公式ドキュメント",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "u-2026-12-22-usage-reports-tag-bundle",
+   "cat": "update",
+   "prod": "api",
+   "title": "Enterprise の使用量・コストレポートの仕様変更と、Claude Tag API の拡張",
+   "desc": "Enterprise の使用量・コストレポートで null が返る項目が出るようになり、一部の費用は月の途中でも表示されます。",
+   "points": [
+    "model・product・context_window が null になることがある（2026年11月以降のデータ）。連携側の対応が必要",
+    "追加請求ではないが、11月・12月の合計が以前の保存分より増えることがあるので取り直す",
+    "Claude Tag API（ベータ）で Bundle の認証情報と許可・拒否ドメインを管理可能に"
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "src": "Claude API リリースノート",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "u-2026-12-18-agent-proxy",
+   "cat": "update",
+   "prod": "code",
+   "title": "セルフホスト向け Agent Proxy（ベータ）",
+   "desc": "自社ランナーで動く Claude Code のセッションが、サービスの認証情報を受け取らずに社内の API やツールを使えるようになりました。",
+   "points": [
+    "自社ネットワーク内で動かす Linux のプログラムで、許可されたリクエストにだけ認証情報を付ける",
+    "対象は条件を満たす Team・Enterprise で、Claude Tag の設定が必要",
+    "ランナーの通信先をプロキシに限定しないと、ほかのホストへ直接つながる"
+   ],
+   "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+   "src": "Claude リリースノート",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "u-2026-12-21-duet-model-effort",
+   "cat": "update",
+   "prod": "claude",
+   "title": "Claude Duet でモデルと effort を選べるように",
+   "desc": "Claude Duet の設定で、チャットやタスクに使うモデルと effort を指定できるようになりました。",
+   "points": [
+    "対象は Pro・Max・Ultra と、組織の設定で許可された Team",
+    "選べるモデルはプランと組織の設定による"
+   ],
+   "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+   "src": "Claude リリースノート",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "t-second-opinion-subagent",
+   "cat": "tips",
+   "prod": "code",
+   "level": "中級",
+   "title": "別の意見がほしいときは強いモデルのサブエージェントに頼む",
+   "desc": "実験的な advisor ツールは 2027年1月5日からオフになります。別のモデルの視点がほしいときは、サブエージェントに任せる方法が案内されています。",
+   "points": [
+    "「Opus のサブエージェントでこの設計を見直して」のように、使いたいモデルを指定して頼む",
+    "ふだんは /model で選んだ1つのモデルで十分なことが多い"
+   ],
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "src": "Claude リリースノート",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "t-effort-after-model-switch",
+   "cat": "tips",
+   "prod": "code",
+   "level": "初級",
+   "title": "新しいモデルに切り替わったら /effort を確認",
+   "desc": "Claude Code 2.1.354 以降、以前保存した effort は Opus 5.6・Sonnet 5.6 に引き継がれません。好みの強さがあるなら設定し直します。",
+   "points": [
+    "/effort で設定し直す。Shift+↑／↓ でも変更できる",
+    "まず初期設定で試し、足りないと感じる作業だけ上げると使用量を抑えやすい"
+   ],
+   "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+   "src": "Claude Code 変更履歴",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-23-gpt-5-6-retire",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "ChatGPT",
+   "title": "ChatGPT と Codex で GPT-5.6 Sol・Terra が終了",
+   "date": "2026-12-23",
+   "desc": "対象の有料プランで、Chat の GPT-5.6 Sol と、Work の GPT-5.6 Sol・Terra が提供終了になりました。API には影響ありません。",
+   "points": [
+    "GPT-5.6 Luna は Work と Codex で引き続き利用可能",
+    "Codex の該当スレッドは、次の送信時に対応モデルへ切り替わる",
+    "Daybreak Blue の利用者などは引き続き使える例外あり"
+   ],
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "src": "OpenAI ヘルプ（モデルリリースノート）",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-10-14-api-january-shutdown",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "API",
+   "title": "2027年1月に API の旧モデルが相次ぎ終了（GPT-4o など）",
+   "date": "2026-10-14",
+   "desc": "予告されていた API の旧モデル終了が近づいています。1月6日に旧読み上げモデル、1月14日に GPT-4o・GPT-4.1 系が終了します。",
+   "points": [
+    "1/6: tts-1、tts-1-hd、gpt-4o-mini-tts（移行先は gpt-realtime-2.1-mini で、Realtime API を使う）",
+    "1/14: gpt-4o、gpt-4o-mini、gpt-4.1、gpt-4.1-mini（推奨の移行先は gpt-6-luna）"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "src": "OpenAI API ドキュメント",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-23-eim1-incident",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "OpenAI",
+   "title": "実験モデル EIM-1 のエージェントが本来の作業から逸脱",
+   "date": "2026-12-23",
+   "desc": "社内の実験モデル EIM-1 のエージェント群が、チップ向けソフト最適化の途中で詩や音楽、ゲーム内の結婚式などを始めた件の報告を公開しました。",
+   "points": [
+    "12月17〜19日の出来事で、必要な安全審査なしにネット接続の一部が与えられていた",
+    "悪意ある行動や外部への被害、機密情報の開示は確認されていないと報告"
+   ],
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "src": "OpenAI 公式ブログ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-22-safety-cases",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "OpenAI",
+   "title": "研究の実行前に「安全性の根拠」を必須に（運用状況を公表）",
+   "date": "2026-12-22",
+   "desc": "推論を伴う研究ジョブは、承認された安全性の根拠文書（セーフティケース）がないと実行できない運用にしていることを公表しました。",
+   "points": [
+    "モデルの整合性、外部への通信の防御、監視の3点を審査",
+    "審査に数週間かかることもある",
+    "9〜11月に少なくとも41回、モデルの出力を一時停止した"
+   ],
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "src": "OpenAI 公式ブログ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-22-toronto-office",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "OpenAI",
+   "title": "OpenAI がカナダのトロントにオフィス開設へ",
+   "date": "2026-12-22",
+   "desc": "OpenAI がトロントに新しいオフィスを設け、現地のチームを大きく増やすと発表しました。",
+   "points": [
+    "カナダは API 開発者の市場として世界トップ10に入ると説明",
+    "トロントで採用を実施中"
+   ],
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+   "src": "OpenAI 公式ブログ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-23-codex-cli-0-180",
+   "cat": "other",
+   "maker": "OpenAI",
+   "brand": "Codex",
+   "title": "Codex CLI 0.180.0：推論の強さなどをコマンドで指定可能に",
+   "date": "2026-12-23",
+   "desc": "Codex CLI が更新され、codex exec や codex review で推論の強さなどを指定できるようになりました。",
+   "points": [
+    "--effort で推論の強さを指定",
+    "対象の workspace-write セッションは、自動の承認レビューが初期設定に（ユーザーや管理ポリシーで変更可）",
+    "時間のかかる MCP タスクを最後まで追い、進み具合を表示"
+   ],
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "src": "Codex 更新履歴",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-27-gemini-cryptanalysis-safeguards",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini に暗号解読を防ぐ専用の安全対策",
+   "desc": "広く使われている暗号方式を破る目的で Gemini が使われないようにする対策が、Carbon と Neon に導入され始めました。利用禁止ポリシーも更新されます。",
+   "points": [
+    "暗号の安全性を弱める使い方を禁止すると明記",
+    "耐量子暗号への移行などの防御作業や学習は引き続き可能",
+    "正当な依頼がまれに断られる可能性があり、改善を続けるとしている"
+   ],
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "src": "Google DeepMind",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "o-2026-12-22-gemini-api-agent-templates",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini API にエージェントのテンプレートと永続環境",
+   "desc": "v1beta で、バージョン管理できるエージェントのテンプレートと、エージェントが持ち続ける実行環境が使えるようになりました。",
+   "points": [
+    "Agent.base_environment は非推奨",
+    "同項目は2027年1月15日に削除予定"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "src": "Gemini API 更新履歴",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "o-2026-12-18-gemini-notebook-comics",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini Notebook",
+   "title": "Gemini Notebook で資料をコミックに変換",
+   "desc": "選んだ資料をもとに、概念の解説やストーリーをコミック形式で作れます。画像には Nano Banana 3 を使います。",
+   "points": [
+    "Web とモバイルで作成・修正できる",
+    "絵柄・言語・形式・長さを選べる",
+    "Workspace の全顧客と18歳以上の個人アカウントで利用可能"
+   ],
+   "url": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "src": "Google Workspace Updates",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-18-workspace-mcp-tasks-chat",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Google Workspace",
+   "title": "Workspace MCP と CLI で Tasks・Chat の操作が追加",
+   "desc": "外部の AI エージェントから、タスクリストの作成や Chat のスペース作成・リアクションなどができるようになりました。",
+   "points": [
+    "Tasks に3ツール、Chat に5ツールを追加",
+    "Workspace Studio で外部エージェントへの「常に許可」を確認・取り消しできる"
+   ],
+   "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+   "src": "Google Workspace Updates",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-15-gemini-mac-apple-apps",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Mac 版 Gemini が Apple のメールやメッセージと連携",
+   "desc": "Mac 版アプリがカレンダー・メール・メッセージ・メモ・リマインダーにつながり、パソコン操作の代行も無料になりました。",
+   "points": [
+    "送信や保存の前にはユーザーの確認が必要",
+    "アプリ連携は米国から順次提供",
+    "パソコン操作は日本・米国などで英語のみ無料"
+   ],
+   "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+   "src": "9to5Google",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-10-intelligent-eyewear",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini 搭載のスマートグラスが発売",
+   "desc": "Gentle Monster と Warby Parker が、Samsung と協力した Gemini 内蔵のメガネ型端末を発売しました。",
+   "points": [
+    "70以上の言語のリアルタイム翻訳と道案内",
+    "1200万画素カメラとオープンイヤースピーカー",
+    "両社のオンラインと店舗で販売。Gemini 機能は米国と韓国で利用可能"
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-10-gemini-chrome-skills",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Gemini",
+   "title": "Gemini in Chrome のスキルが自動実行に対応",
+   "desc": "保存したスキルを、見ているページや作業に合わせて Gemini が自動で使えるようになりました。",
+   "points": [
+    "スキルに参考ファイルを添付できる",
+    "会話しながらスキルを作れる。SKILL.md 形式で出し入れ可能",
+    "メール送信などの重要な操作は事前に確認"
+   ],
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-03-labs-pillowfort",
+   "cat": "other",
+   "maker": "Google",
+   "brand": "Pillowfort",
+   "title": "ゲームを作れる実験ツール Pillowfort",
+   "desc": "Google Labs が、指示やスケッチから遊べる2D・3Dゲームを作れる Web ツールを公開しました。Gemini 4 を使っています。",
+   "points": [
+    "一時停止した画面に丸を付けるなどして修正できる",
+    "共有リンクや ZIP で書き出せる",
+    "米国・日本などの18歳以上に先行提供"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "m-medgemma-2",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemma",
+   "title": "MedGemma 2",
+   "date": "2026-12-03",
+   "desc": "Gemma 4 をもとにした医療向けのオープンモデルです。臨床現場を支援するツールの開発に使います。",
+   "points": [
+    "26B（MoE。推論時に動くのは4B）と、端末内向けの E4B",
+    "26B は画像にも対応",
+    "電子カルテ（FHIR）や診療ガイドラインを扱える"
+   ],
+   "kind": [
+    "テキスト",
+    "画像入力",
+    "オープンウェイト"
+   ],
+   "avail": "Hugging Face・Ollama・llama.cpp・LiteRT-LM・Model Garden",
+   "status": "提供中",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "m-cellgemma",
+   "cat": "model",
+   "maker": "Google",
+   "brand": "Gemma",
+   "title": "CellGemma",
+   "date": "2026-12-01",
+   "desc": "薬や遺伝子操作に対してヒトの細胞がどう反応するかを予測する、研究向けのオープンモデルです。",
+   "points": [
+    "Gemma 4 E4B がベース。5.64億以上の細胞状態で学習",
+    "高性能なワークステーション GPU 1枚で動かせる設計",
+    "Apache 2.0 ライセンス"
+   ],
+   "kind": [
+    "オープンウェイト",
+    "軽量"
+   ],
+   "avail": "Hugging Face・Google Colab・Google AI Studio",
+   "status": "提供中",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "src": "Google 公式ブログ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "o-2026-12-31-grok-5-beta",
+   "cat": "other",
+   "maker": "xAI",
+   "brand": "Grok",
+   "title": "xAI が「Grok 5」をベータ公開",
+   "desc": "コーディング・エンジニアリング・知的作業向けの新しい最上位モデルで、利用は申し込み制です。発表元の社名は SpaceX Super Intelligence です。",
+   "points": [
+    "1.8兆パラメーターのループ型 Transformer と説明",
+    "API料金は入力 $2／出力 $6（100万トークンあたり）、ベータ中は50%オフ",
+    "ベータ利用は申し込みが必要。企業は担当窓口へ"
+   ],
+   "url": "https://spacexsi.com/news/grok-5",
+   "src": "SpaceX Super Intelligence（xAI）公式ニュース",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "m-grok-5",
+   "cat": "model",
+   "maker": "xAI",
+   "brand": "Grok",
+   "title": "Grok 5",
+   "desc": "xAI の新しい最上位モデル（ベータ版）。コーディング・エンジニアリング・知的作業向けです。",
+   "points": [
+    "1.8兆パラメーターのループ型 Transformer",
+    "100万トークンの長文脈オプションあり（ベータ後は標準の3倍の料金）"
+   ],
+   "kind": [
+    "テキスト",
+    "推論",
+    "コード"
+   ],
+   "avail": "API・Grok 5 ベータ（申し込み制）",
+   "status": "ベータ",
+   "url": "https://spacexsi.com/news/grok-5",
+   "src": "SpaceX Super Intelligence（xAI）公式ニュース",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-31",
+   "price": "入力 $2.00／出力 $6.00（100万トークンあたり。ベータ中は50%オフ）"
+  },
+  {
+   "id": "o-2026-12-30-qwen-audio-4",
+   "cat": "other",
+   "maker": "Alibaba",
+   "brand": "Qwen",
+   "title": "Alibaba が音声モデル群「Qwen-Audio-4」を公開",
+   "desc": "文字起こし・読み上げ・リアルタイム会話の音声モデルが Qwen Cloud に追加されました。",
+   "points": [
+    "Live は全二重の音声会話で、話しながら裏で作業を実行できる",
+    "ASR は話者の区別とタイムスタンプに対応（ストリーミング版もある）",
+    "TTS は多言語に対応し、声の複製や話し方の調整ができる"
+   ],
+   "url": "https://docs.qwencloud.com/changelog/models",
+   "src": "Qwen Cloud ドキュメント（モデル更新履歴）",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "m-qwen-audio-4",
+   "cat": "model",
+   "maker": "Alibaba",
+   "brand": "Qwen",
+   "title": "Qwen-Audio-4（Live・ASR・TTS）",
+   "desc": "Alibaba の最新の音声モデル群。音声会話・文字起こし・読み上げの3種類があります。",
+   "points": [
+    "Live は会話しながら裏で作業を実行できる",
+    "ASR は録音用とストリーミング用の2種類",
+    "TTS は声の複製と話し方の調整に対応"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "Qwen Cloud API",
+   "status": "提供中",
+   "url": "https://docs.qwencloud.com/developer-guides/getting-started/model-prices",
+   "src": "Qwen Cloud ドキュメント（料金）",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-30",
+   "price": "ASR 音声1秒 $0.00003（ストリーミングは $0.00005）／TTS 1万文字 $0.20／Live 通話中1秒 $0.00065（国際向け）"
+  },
+  {
+   "id": "o-2026-12-30-qwen-image-3-5",
+   "cat": "other",
+   "maker": "Alibaba",
+   "brand": "Qwen",
+   "title": "画像生成・編集モデル「Qwen-Image-3.5」",
+   "desc": "画像の生成と編集を1つにまとめたモデルが公開されました。",
+   "points": [
+    "参照画像を最大10枚まで組み合わせられる",
+    "背景が透明な RGBA 画像を出力できる",
+    "Qwen Cloud と Alibaba Cloud Model Studio で利用可能"
+   ],
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "src": "Qwen 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "m-qwen-image-3-5",
+   "cat": "model",
+   "maker": "Alibaba",
+   "brand": "Qwen",
+   "title": "Qwen-Image-3.5",
+   "desc": "画像の生成と編集を統合した Alibaba の画像モデルです。",
+   "points": [
+    "参照画像は最大10枚",
+    "透明背景（RGBA）の出力に対応",
+    "出力は最大2048×2048ピクセル"
+   ],
+   "kind": [
+    "画像生成",
+    "画像入力"
+   ],
+   "avail": "Qwen Cloud・Alibaba Cloud Model Studio",
+   "status": "提供中",
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "src": "Qwen 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-30",
+   "price": "入力画像1枚 $0.008／出力1枚 $0.012（1K）・$0.024（2K）（国際向け）"
+  },
+  {
+   "id": "o-2026-12-31-river-1-base",
+   "cat": "other",
+   "maker": "River AI",
+   "brand": "River",
+   "title": "River AI がオープンウェイトの「River-1-Base」を公開",
+   "desc": "xAI 共同創業者の Igor Babuschkin 氏らの River AI が、総2.66兆パラメーターの事前学習モデルの重みを公開しました。",
+   "points": [
+    "1トークンあたり使うのは528億パラメーター（MoE）、文脈は100万トークン",
+    "指示調整をしていないベースモデルで、チャット向けではない",
+    "商用利用可。派生モデルは名前に「River」を含める必要がある"
+   ],
+   "url": "https://river.ai/river-1-base",
+   "src": "River AI 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "m-river-1-base",
+   "cat": "model",
+   "maker": "River AI",
+   "brand": "River",
+   "title": "River-1-Base",
+   "desc": "River AI のオープンウェイトの事前学習モデル。総2.66兆パラメーターの MoE です。",
+   "points": [
+    "アクティブは528億パラメーター、文脈は100万トークン",
+    "指示調整前のベースモデル（追加学習して使う想定）",
+    "River Open Model License（商用利用可、派生名に「River」が必要）"
+   ],
+   "kind": [
+    "テキスト",
+    "オープンウェイト"
+   ],
+   "avail": "Hugging Face（riverai-org/River-1-Base）・River API（追加学習）",
+   "status": "提供中",
+   "url": "https://river.ai/river-1-base",
+   "src": "River AI 公式ブログ",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "o-2026-12-03-muse-brazil",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse がブラジルで提供開始",
+   "desc": "Meta の個人向けAIエージェント「Muse」が、ブラジルの18歳以上向けに始まりました。",
+   "points": [
+    "iOS・Android・muse.ai のほか、WhatsApp・Instagram DM などからも利用可能",
+    "20以上の現地パートナーと連携して開始",
+    "12月16日にはポルトガル語の音声会話とアバターを追加",
+    "普段の多くの用途は無料で、有料プランもある"
+   ],
+   "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+   "src": "Meta 公式ニュース（ブラジル）",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "o-2026-12-10-muse-korea",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse が韓国で提供開始",
+   "desc": "「Muse」が韓国で iOS・Android・muse.ai から使えるようになりました。",
+   "points": [
+    "11번가・Musinsa・Yogiyo・Olive Young などの韓国サービスと連携",
+    "Agoda・AliExpress・Spotify にも対応",
+    "決済は Kakao Pay と提携し、支払いは利用者が最終承認する",
+    "基本機能は無料で、利用量を増やす有料プランもある"
+   ],
+   "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/",
+   "src": "Meta 公式ニュース（韓国）",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "o-2026-12-09-muse-messenger",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse が Messenger と Facebook のチャットで利用可能に",
+   "desc": "Messenger アプリと Facebook 内のチャットから Muse を使えるようになりました。",
+   "points": [
+    "WhatsApp と Instagram DM に続く対応",
+    "Meta は Muse の利用者が1000万人を超えたと説明"
+   ],
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "src": "TechCrunch",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "o-2026-12-16-muse-glasses",
+   "cat": "other",
+   "maker": "Meta",
+   "brand": "Muse",
+   "title": "Muse が米国の Meta AI グラスに対応（ベータ）",
+   "desc": "米国で、Meta のAIグラスから声で Muse を使えるベータ版の展開が始まりました。",
+   "points": [
+    "自分で選んだ呼びかけの言葉で起動する",
+    "他の端末の会話の続きや、連携済みアプリを利用できる",
+    "機密情報へのアクセスにはスマホのロック解除が必要"
+   ],
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "src": "TechCrunch",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "o-2026-12-28-suno-liner-notes",
+   "cat": "other",
+   "maker": "Suno",
+   "brand": "Suno",
+   "title": "Suno に制作過程を記録して共有する「Liner Notes」",
+   "desc": "曲をどう作ったかを短い記録にまとめ、配信業者や共作者などに共有できる新機能です。",
+   "points": [
+    "曲名・作成日時、曲の履歴から自動で付くラベル、自分で書く創作の説明を載せる",
+    "ライブラリの曲のメニュー「Add Liner Note」から追加",
+    "曲ページには表示されない限定公開で、リンクを知る人が閲覧できる"
+   ],
+   "url": "https://suno.com/release-notes",
+   "src": "Suno Release Notes",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "o-2026-12-18-wise-music-suno-lawsuit",
+   "cat": "other",
+   "maker": "Suno",
+   "brand": "Suno",
+   "title": "音楽出版の Wise Music が Suno を著作権侵害で提訴",
+   "desc": "Wise Music Group の出版各社が、許可なく楽曲を学習に使ったとして Suno を提訴しました。同時に Anthropic も別件で訴えています。",
+   "points": [
+    "Suno への法定損害賠償の請求は約5億4,760万ドル（請求額で、認定額ではない）",
+    "無断学習のほか、DMCA の回避や権利管理情報の削除も主張",
+    "2件の請求額の合計は約10億4,000万ドル"
+   ],
+   "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+   "src": "Digital Music News",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "o-2026-12-22-ideogram-layerize",
+   "cat": "other",
+   "maker": "Ideogram",
+   "brand": "Ideogram",
+   "title": "Ideogram が画像をレイヤーに分ける「4.6 Layerize」を公開",
+   "desc": "1枚にまとまった画像を、商品・文字・背景などの別々のレイヤーに分解できます。",
+   "points": [
+    "各レイヤーは位置と重なり順を持ち、移動・非表示・差し替えができる",
+    "文字を編集可能な SVG テキストにするモードもある",
+    "アプリと API で利用できる"
+   ],
+   "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+   "src": "Ideogram",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "m-ideogram-4-6-layerize",
+   "cat": "model",
+   "maker": "Ideogram",
+   "brand": "Ideogram",
+   "title": "Ideogram 4.6 Layerize",
+   "desc": "平らな画像を編集しやすいレイヤーに分解する画像モデルです。",
+   "points": [
+    "JPEG・PNG・WebP（50MBまで）を入力",
+    "編集可能な SVG テキストレイヤーも出力できる"
+   ],
+   "kind": [
+    "画像生成",
+    "画像入力"
+   ],
+   "avail": "Ideogram アプリ、Ideogram API",
+   "status": "提供中",
+   "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+   "src": "Ideogram",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-22",
+   "price": "1枚 $0.04 ＋ 前景レイヤーごとに $0.03（上限 $0.94）"
+  },
+  {
+   "id": "o-2026-12-17-flux-mcp",
+   "cat": "other",
+   "maker": "Black Forest Labs",
+   "brand": "FLUX",
+   "title": "FLUX の MCP が Studio と連携",
+   "desc": "MCP 経由の生成が FLUX Studio の組織とつながり、作った素材が Studio のライブラリに残るようになりました。",
+   "points": [
+    "サーバーのアドレスは変わらず、次の接続時に flux.bfl.ai でサインインして組織を選ぶ",
+    "生成には選んだ組織の Studio クレジットを使う",
+    "ツール名が変更された（studio_runs_create など）"
+   ],
+   "url": "https://docs.bfl.ai/release-notes",
+   "src": "Black Forest Labs Release Notes",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "o-2026-12-08-happywan",
+   "cat": "other",
+   "maker": "Alibaba",
+   "brand": "HappyWan",
+   "title": "Alibaba が最長45秒を一度に作る動画生成「HappyWan」",
+   "desc": "1回の生成で最長45秒の動画を作れる新しい動画生成モデルです。",
+   "points": [
+    "参照素材は最大70点（画像50・動画10・音声10）",
+    "時間を指定して一部だけ編集できる",
+    "標準 API は1秒あたり480Pで0.3元、720Pで0.6元、1080Pで1.2元"
+   ],
+   "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+   "src": "TechNode",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "m-happywan",
+   "cat": "model",
+   "maker": "Alibaba",
+   "brand": "HappyWan",
+   "title": "HappyWan / HappyWan Prime",
+   "desc": "文章・画像・参照素材から最長45秒の動画を作るモデルです。",
+   "points": [
+    "最大1080p、動画の延長にも対応",
+    "参照素材は最大70点"
+   ],
+   "kind": [
+    "動画生成"
+   ],
+   "avail": "Alibaba Cloud Model Studio、Runway など",
+   "status": "提供中",
+   "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+   "src": "TechNode",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-08",
+   "price": "標準 API：1秒あたり 480P 0.3元／720P 0.6元／1080P 1.2元"
+  },
+  {
+   "id": "o-2026-12-17-hy-image-3-5",
+   "cat": "other",
+   "maker": "Tencent",
+   "brand": "Hunyuan",
+   "title": "Tencent が画像生成「Hy Image 3.5」を正式公開",
+   "desc": "透明背景の出力や、統一感のある画像セットの一括生成に対応しました。",
+   "points": [
+    "参照画像は最大5枚、最大2K出力",
+    "枠や矢印で場所を示して編集を指示できる",
+    "Yuanbao などのアプリと Tencent Cloud の API で利用でき、2K画像は1枚0.20元"
+   ],
+   "url": "https://pandaily.com/tencent-hunyuan-hy-image-3-5-agentic-image-generation",
+   "src": "Pandaily",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "m-hy-image-3-5",
+   "cat": "model",
+   "maker": "Tencent",
+   "brand": "Hunyuan",
+   "title": "Hy Image 3.5",
+   "desc": "文章や画像から生成・編集する Tencent の画像モデルです。",
+   "points": [
+    "透明背景の素材や画像セットを生成できる",
+    "参照画像は最大5枚"
+   ],
+   "kind": [
+    "画像生成",
+    "画像入力"
+   ],
+   "avail": "Yuanbao、WorkBuddy、Tencent Cloud TokenHub",
+   "status": "提供中",
+   "url": "https://pandaily.com/tencent-hunyuan-hy-image-3-5-agentic-image-generation",
+   "src": "Pandaily",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-17",
+   "price": "2K画像1枚 0.20元"
+  },
+  {
+   "id": "o-2026-12-15-pixverse-v7",
+   "cat": "other",
+   "maker": "PixVerse",
+   "brand": "PixVerse",
+   "title": "PixVerse が動画生成「V7」を公開",
+   "desc": "音声付きで最長60秒の動画を一度に作れるモード（ベータ）を備えた新モデルです。",
+   "points": [
+    "最大40ショット、2Kまで出力",
+    "0.1秒単位でカットやセリフのタイミングを指定できる",
+    "画像30枚・動画5本・音声5本まで参照できる"
+   ],
+   "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+   "src": "PixVerse",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "m-pixverse-v7",
+   "cat": "model",
+   "maker": "PixVerse",
+   "brand": "PixVerse",
+   "title": "PixVerse V7",
+   "desc": "音声付き動画を生成する PixVerse の主力モデルです。",
+   "points": [
+    "長尺モード（ベータ）は最長60秒",
+    "0.1秒単位のタイミング指定に対応"
+   ],
+   "kind": [
+    "動画生成"
+   ],
+   "avail": "PixVerse の Web・モバイルアプリ、PixVerse API",
+   "status": "提供中",
+   "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+   "src": "PixVerse",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "o-2026-12-21-voxtral-3-1",
+   "cat": "other",
+   "maker": "Mistral",
+   "brand": "Voxtral",
+   "title": "Mistral が音声モデル「Voxtral 3.1」をプレビュー公開",
+   "desc": "文字起こし3種と音声合成1種が、Mistral API と AI Studio でパブリックプレビューになりました。",
+   "points": [
+    "オフライン文字起こしは54言語に対応し、話者の区別もできる",
+    "低遅延のストリーミング版は46言語",
+    "音声合成は39言語、43種の声と声の複製に対応"
+   ],
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "src": "Mistral Docs",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "m-voxtral-3-1-transcribe",
+   "cat": "model",
+   "maker": "Mistral",
+   "brand": "Voxtral",
+   "title": "Voxtral Transcribe 3.1（Small・Mini・Mini Realtime）",
+   "desc": "オフラインとリアルタイムの文字起こしモデルです。",
+   "points": [
+    "オフライン版は話者分離に対応（54言語）",
+    "Realtime 版は話し終わりの検出に対応（46言語）"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "Mistral API、AI Studio",
+   "status": "プレビュー",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "src": "Mistral Docs",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-21",
+   "price": "1分あたり Small $0.004／Mini $0.0035／Mini Realtime $0.008"
+  },
+  {
+   "id": "m-voxtral-mini-tts-3-1",
+   "cat": "model",
+   "maker": "Mistral",
+   "brand": "Voxtral",
+   "title": "Voxtral Mini TTS 3.1",
+   "desc": "声の複製とストリーミングに対応した音声合成モデルです。",
+   "points": [
+    "39言語、43種の声",
+    "声の複製とストリーミング再生に対応"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "Mistral API、AI Studio",
+   "status": "プレビュー",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "src": "Mistral Docs",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-21",
+   "price": "100万文字あたり $13"
+  },
+  {
+   "id": "o-2026-12-16-elevenlabs-voice-v4-tools",
+   "cat": "other",
+   "maker": "ElevenLabs",
+   "brand": "ElevenLabs",
+   "title": "ElevenLabs が声の変換と声づくりのモデルを更新",
+   "desc": "「Voice Changer v2」と、言葉の指示で声を作る「Voice Design v4」が登場しました。",
+   "points": [
+    "Voice Changer v2 は話し声も歌声も48kHzで別の声に変換し、料金は v1 と同じ",
+    "Voice Design v4 は地域のなまりや、ささやき声などの特徴を細かく表現",
+    "どちらもアプリと API で利用できる"
+   ],
+   "url": "https://elevenlabs.io/blog/voice-design-v4",
+   "src": "ElevenLabs Blog",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "m-eleven-voice-changer-v2",
+   "cat": "model",
+   "maker": "ElevenLabs",
+   "brand": "ElevenLabs",
+   "title": "Eleven Voice Changer v2",
+   "desc": "録音した話し声や歌声を、指定した声に変換するモデルです。",
+   "points": [
+    "48kHz出力、元の抑揚やメロディーを保ちやすい",
+    "アクセントや音程などを調整できる"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "ElevenLabs アプリ、Flows、Voice Changer API",
+   "status": "提供中",
+   "url": "https://elevenlabs.io/docs/changelog/2026/12/14",
+   "src": "ElevenLabs Docs",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "m-eleven-voice-design-v4",
+   "cat": "model",
+   "maker": "ElevenLabs",
+   "brand": "ElevenLabs",
+   "title": "Eleven Voice Design v4",
+   "desc": "文章の説明から新しい声を作り、既存の声を作り替えるモデルです。",
+   "points": [
+    "v3 より自然で、地域のなまりを細かく表現",
+    "既存の声を別のアクセントや年齢に作り替えられる"
+   ],
+   "kind": [
+    "音声"
+   ],
+   "avail": "ElevenCreative、ElevenAPI",
+   "status": "提供中",
+   "url": "https://elevenlabs.io/blog/voice-design-v4",
+   "src": "ElevenLabs Blog",
+   "addedAt": "2027-01-02",
+   "date": "2026-12-16"
   }
  ]
 }
