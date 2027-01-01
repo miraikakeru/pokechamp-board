@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-26T01:08:03+09:00",
+ "updatedAt": "2027-01-02T01:10:35+09:00",
  "regulation": "M-D（12/2〜3/3）",
  "season": "M-9（12/2〜1/6）",
  "notes": {
   "single": {
    "rank": "M-9シングル（12/2〜1/6）は開催中です。シーズン終了後に、最終300位以内の構築を追加します。M-8までの最終結果は、上のレギュ切り替えで「M-C」を選ぶと見られます。",
-   "tourney": "マンスリーチャレンジ 2026.12（12/18〜12/21）の構築記事から、順位と6体を確認できたものを載せています。",
+   "tourney": "マンスリーチャレンジ 2026.12（12/18〜12/21）の構築記事から、順位と6体を確認できたものを載せています（一部だけ分かるものは、分かるポケモンだけ）。最終1位はメガボーマンダ＋メガフラエッテの「柔靭サイクル」、3位はメガルカリオZ＋メガリザードンXの構築です。",
    "offline": "M-Dのオフ会は、結果と構築が公開されたら追加します。"
   },
   "double": {
    "rank": "M-9ダブル（12/2〜1/6）は開催中です。シーズン終了後に、最終300位以内の構築を追加します。M-8までの最終結果は、上のレギュ切り替えで「M-C」を選ぶと見られます。",
-   "tourney": "M-Dの大会は、海外オンラインのShaymin's Xmas Showdown（12/21・422人）を新しく載せました。cyanVGがメガボーマンダ＋ヒードランで優勝し、準優勝はエルフーンとレジドラゴを使ったメガリザードンY＋メガメタグロスです。上位8名ではオオニューラが6名、ゴリランダーとドドゲザン、イダイトウが4名ずつと多めでした。ほかに、シンガポールのプレミアボールリーグ（12/12、Jude Leeがメガフラエッテ＋メガガブリアスで優勝。6体を確認できた4名だけ）、Victory Road主催のオンライン大会2つ、Maddo's Cup #14、国内のくろたま山オンライン（チーム戦）の優勝メンバーの構築を載せています。グローバルチャレンジⅢ（12/25-28）は開催中です。結果公開後に追加します。",
+   "tourney": "グローバルチャレンジ2027 Ⅲ（12/25-28）の結果を載せました。リバティノートとVictory Roadで6体を確認できた86名です。メガシンカの印は、持ち物を確認できた個体だけに付けています。1位はSlushi2k（Kian Campbell）で、エルフーン・リザードン・フラエッテの並びでした。Ⅱに続く1位です。2位はメガボーマンダ＋ヒードラン、3位はメガボーマンダ＋メガライチュウYでした。載せた構築ではオオニューラが46名、ドドゲザンが35名、イダイトウが38名と多く、新しく解禁されたレジドラゴも12名が使っていました。ほかに、海外オンラインのShaymin's Xmas Showdown（12/21）、シンガポールのプレミアボールリーグ（12/12）、VRディセンバーチャレンジ2大会などを載せています。VRジャニュアリーチャレンジ #1（1/2-3）、てるチャレ #7 Online（1/10）、アトランタとシドニーのリージョナル（1/16-17）：結果公開後に追加します。",
    "offline": "M-Dのオフ会は、結果と構築が公開されたら追加します。"
   }
  },
@@ -6994,542 +6994,6 @@
    "detailAt": "2026-12-07"
   },
   {
-   "id": "s-m8-278",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "278位",
-   "sub": "2264",
-   "title": "メガガブリアスZ＋メガメタグロス",
-   "who": "Cerise",
-   "mons": [
-    "カバルドン",
-    "キラフロル",
-    "アシレーヌ",
-    "*ガブリアスZ",
-    "*メタグロス",
-    "ヒスイダイケンキ"
-   ],
-   "url": "https://fakewaves7.hatenablog.com/entry/2026/12/02/092958",
-   "src": "はてなブログ",
-   "sets": [
-    {
-     "item": "たべのこし",
-     "ability": "すなおこし",
-     "nature": "わんぱく",
-     "moves": [
-      "じしん",
-      "あくび",
-      "まもる",
-      "なまける"
-     ],
-     "stats": {
-      "H": 215,
-      "A": 132,
-      "B": 165,
-      "C": 79,
-      "D": 113,
-      "S": 68
-     },
-     "pts": {
-      "H": 32,
-      "B": 12,
-      "D": 21,
-      "S": 1
-     },
-     "memo": "選出はほぼなし。偽装や相手の選出を読みにくくする役"
-    },
-    {
-     "item": "きあいのタスキ",
-     "ability": "どくげしょう",
-     "nature": "おくびょう",
-     "moves": [
-      "ヘドロばくだん",
-      "マッドショット",
-      "ステルスロック",
-      "どくびし"
-     ],
-     "stats": {
-      "H": 159,
-      "A": 67,
-      "B": 111,
-      "C": 182,
-      "D": 101,
-      "S": 151
-     },
-     "pts": {
-      "H": 1,
-      "B": 1,
-      "C": 32,
-      "S": 32
-     },
-     "memo": "初手に出して場を荒らす役割"
-    },
-    {
-     "item": "オボンのみ",
-     "ability": "げきりゅう",
-     "nature": "れいせい",
-     "moves": [
-      "うたかたのアリア",
-      "ムーンフォース",
-      "クイックターン",
-      "アクアジェット"
-     ],
-     "stats": {
-      "H": 187,
-      "A": 94,
-      "B": 101,
-      "C": 165,
-      "D": 159,
-      "S": 72
-     },
-     "pts": {
-      "H": 32,
-      "B": 7,
-      "C": 4,
-      "D": 23
-     },
-     "memo": "相手のアシレーヌ対策。ルカリオZの通りを安定させる役割"
-    },
-    {
-     "item": "ガブリアスナイトZ",
-     "ability": "さめはだ",
-     "nature": "おくびょう",
-     "moves": [
-      "りゅうせいぐん",
-      "かえんほうしゃ",
-      "まもる",
-      "みがわり"
-     ],
-     "stats": {
-      "H": 185,
-      "A": 135,
-      "B": 115,
-      "C": 132,
-      "D": 105,
-      "S": 169
-     },
-     "pts": {
-      "H": 2,
-      "C": 32,
-      "S": 32
-     },
-     "memo": "毒びしと組ませるため守るを採用。高速メガを上から抑える"
-    },
-    {
-     "item": "メタグロスナイト",
-     "ability": "かたいツメ",
-     "nature": "いじっぱり",
-     "moves": [
-      "バレットパンチ",
-      "かみなりパンチ",
-      "れいとうパンチ",
-      "サイコノイズ"
-     ],
-     "stats": {
-      "H": 169,
-      "A": 209,
-      "B": 170,
-      "C": 112,
-      "D": 130,
-      "S": 157
-     },
-     "pts": {
-      "H": 14,
-      "A": 25,
-      "S": 27
-     },
-     "memo": "カバルドンやアマルルガに対して崩れず選出できる"
-    },
-    {
-     "item": "ラムのみ",
-     "ability": "きれあじ",
-     "nature": "いじっぱり",
-     "moves": [
-      "秘剣・千重波",
-      "せいけん",
-      "ふいうち",
-      "つるぎのまい"
-     ],
-     "stats": {
-      "H": 187,
-      "A": 176,
-      "B": 100,
-      "C": 108,
-      "D": 85,
-      "S": 117
-     },
-     "pts": {
-      "H": 22,
-      "A": 32,
-      "S": 12
-     },
-     "memo": "ブラッキー・スターミー・イエッサンに投げる枠。剣舞で崩しに寄せる"
-    }
-   ],
-   "detail": "ok",
-   "detailAt": "2026-12-07"
-  },
-  {
-   "id": "s-m8-282",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "282位",
-   "sub": "2264",
-   "title": "メガグソクムシャ＋メガサーナイト",
-   "who": "ばなこ",
-   "mons": [
-    "メタモン",
-    "*グソクムシャ",
-    "ブリジュラス",
-    "ガブリアス",
-    "*サーナイト",
-    "アシレーヌ"
-   ],
-   "url": "https://banatarou.hatenadiary.org/entry/2026/12/04/154714",
-   "src": "はてなブログ",
-   "sets": [
-    {},
-    {},
-    {},
-    {},
-    {
-     "memo": "フェアリー枠2枚採用でカイリュー・ボーマンダの選出を抑制"
-    },
-    {
-     "item": "ラムのみ",
-     "moves": [
-      "うたかたのアリア",
-      "めいそう",
-      "アンコール"
-     ],
-     "memo": "残り素早さでミラーに可能な限り強く"
-    }
-   ],
-   "detail": "partial",
-   "detailAt": "2026-12-07"
-  },
-  {
-   "id": "s-m8-286",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "286位",
-   "sub": "2263",
-   "title": "メガキラフロル＋メガグソクムシャ",
-   "who": "ななぱん",
-   "mons": [
-    "*キラフロル",
-    "ミミッキュ",
-    "サザンドラ",
-    "ニンフィア",
-    "*グソクムシャ",
-    "ガブリアス"
-   ],
-   "url": "https://nanapanman77.hatenablog.com/entry/2026/12/02/230318",
-   "src": "はてなブログ",
-   "sets": [
-    {
-     "item": "メガストーン",
-     "memo": "H余り、B余り、C特化、S特化。ビビヨンが一定数いるため最速にする必要"
-    },
-    {
-     "item": "いのちのたま",
-     "ability": "ばけのかわ",
-     "moves": [
-      "じゃれつく"
-     ],
-     "memo": "Aガチ特化、Sは準速。ミラーマッチで負けないよう準速"
-    },
-    {
-     "item": "こだわりスカーフ",
-     "moves": [
-      "あくのはどう",
-      "りゅうせいぐん"
-     ],
-     "memo": "CS特化。火力は足りないがあくのはどうの怯みで対応"
-    },
-    {
-     "item": "たべのこし",
-     "moves": [
-      "ねがいごと",
-      "あくび"
-     ],
-     "memo": "HB特化、D余り。残飯ニンフ型。ねがいごとでグソクムシャとガブリアスを回復"
-    },
-    {
-     "item": "メガストーン",
-     "moves": [
-      "インファイト",
-      "アイアンヘッド",
-      "とんぼがえり"
-     ],
-     "memo": "Hは奇数で特化、Aガチ特化、D余り。S下降補正で下から蜻蛉したい"
-    },
-    {
-     "item": "オボンのみ",
-     "moves": [
-      "ドラゴンテール"
-     ],
-     "memo": "HD特化でアシレーヌのムンフォを確定耐え"
-    }
-   ],
-   "detail": "ok",
-   "detailAt": "2026-12-07"
-  },
-  {
-   "id": "s-m8-290",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "290位",
-   "sub": "2261",
-   "title": "メガキラフロル＋メガスコヴィラン",
-   "who": "Echoes",
-   "mons": [
-    "*キラフロル",
-    "カバルドン",
-    "ボーマンダ",
-    "デカヌチャン",
-    "ヒスイダイケンキ",
-    "*スコヴィラン"
-   ],
-   "url": "https://suicune.hatenablog.jp/entry/2026/12/02/222218",
-   "src": "はてなブログ",
-   "sets": [
-    {
-     "item": "キラフロルナイト",
-     "nature": "ひかえめ",
-     "moves": [
-      "パワージェム",
-      "ヘドロばくだん",
-      "だいちのちから",
-      "みがわり"
-     ],
-     "memo": "火力優先で控えめ。大地の力は鋼を確定で殴る。最後は交代読みの身代わり"
-    },
-    {
-     "item": "ゴツゴツメット",
-     "nature": "わんぱく",
-     "moves": [
-      "こおりのキバ"
-     ],
-     "memo": "HB振り。HDはメタグロス・グソクムシャに負けて不採用。氷の牙は身代わりボーマンダ・ガブZ対策"
-    },
-    {
-     "item": "こだわりスカーフ",
-     "ability": "いかく",
-     "nature": "ひかえめ",
-     "moves": [
-      "りゅうのはどう",
-      "りゅうせいぐん",
-      "エアスラッシュ"
-     ],
-     "memo": "特殊型。物理技は使いこなせないため見送り。4つ目は記事から特定できず"
-    },
-    {
-     "item": "ふうせん",
-     "nature": "ようき",
-     "moves": [
-      "デカハンマー",
-      "アンコール",
-      "ステルスロック",
-      "岩石封じ"
-     ],
-     "memo": "ASぶっぱ。風船でドラゴン・地面技を無効化しつつ動く。最終日は岩石封じをウッドハンマーに変更"
-    },
-    {
-     "item": "ラムのみ",
-     "moves": [
-      "千重波",
-      "アクアカッター",
-      "アンコール",
-      "まもる"
-     ],
-     "memo": "不意打ちを外しまもるを採用し読ませる。千重波は確定技。準速ガルドより速い調整"
-    },
-    {
-     "item": "スコヴィラナイト",
-     "moves": [
-      "放射",
-      "ギガドレイン",
-      "やどりぎのタネ",
-      "みがわり"
-     ],
-     "memo": "H→C特化、C→特化、S→2振り。ブリジュラス流星群の確定耐え。放射とギガドレインは確定"
-    }
-   ],
-   "detail": "ok",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "s-m8-291",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "291位",
-   "sub": "2261",
-   "title": "メガギャラドス＋メガミミロップ＋メガピクシー",
-   "who": "ちょうろう",
-   "mons": [
-    "クレッフィ",
-    "スコヴィラン",
-    "*ギャラドス",
-    "*ミミロップ",
-    "ポットデス",
-    "*ピクシー"
-   ],
-   "url": "https://note.com/chooroooo777/n/ne6c4cc80f8cc",
-   "src": "note",
-   "sets": [
-    {
-     "item": "ひかりのねんど"
-    },
-    {
-     "item": "たべのこし"
-    },
-    {
-     "item": "ギャラドスナイト"
-    },
-    {
-     "item": "ミミロップナイト"
-    },
-    {
-     "item": "しろいハーブ"
-    },
-    {
-     "item": "ピクシナイト"
-    }
-   ],
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "s-m8-292",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "292位",
-   "sub": "2261",
-   "title": "メガグソクムシャ＋メガゲンガー",
-   "who": "なべぐらむ",
-   "mons": [
-    "*グソクムシャ",
-    "*ゲンガー",
-    "イエッサン♂",
-    "ウォッシュロトム",
-    "セグレイブ",
-    "ガブリアス"
-   ],
-   "url": "https://pokesol.app/u/nbgrm/articles/16ca119e313d265e",
-   "src": "ポケノート",
-   "sets": [
-    {
-     "item": "グソクムシャナイト"
-    },
-    {
-     "item": "ゲンガナイト"
-    },
-    {
-     "item": "きあいのタスキ"
-    },
-    {
-     "item": "たべのこし"
-    },
-    {
-     "item": "いのちのたま"
-    },
-    {
-     "item": "ハバンのみ"
-    }
-   ],
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "s-m8-296",
-   "fmt": "single",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "296位",
-   "sub": "2261",
-   "title": "メガカイリュー＋メガハッサム",
-   "who": "siratokoyomi",
-   "mons": [
-    "ゲッコウガ",
-    "*カイリュー",
-    "*ハッサム",
-    "ガブリアス",
-    "ピクシー",
-    "ギルガルド"
-   ],
-   "url": "https://negayama020202.hatenablog.com/entry/2026/12/02/201033",
-   "src": "はてなブログ",
-   "sets": [
-    {
-     "item": "きあいのタスキ",
-     "moves": [
-      "どくびし",
-      "マッドショット",
-      "れいとうビーム",
-      "ヘドロウェーブ"
-     ],
-     "memo": "初手で投げて毒びしを撒く。CSぶっぱ、Hは余り。ブリジュラス・キラフロル等への対策を技で分担"
-    },
-    {
-     "item": "カイリュナイト",
-     "ability": "マルチスケイル",
-     "moves": [
-      "はねやすめ",
-      "かえんほうしゃ",
-      "りゅうせいぐん",
-      "10まんボルト"
-     ],
-     "memo": "HB特化でイダイトウ♂のおかはまいりをマルスケ込み確3。S最速イエッサン♂抜き。Cは余り"
-    },
-    {
-     "item": "ハッサムナイト",
-     "nature": "わんぱく",
-     "memo": "HBD振り。非メガ時はブラッキーのイカサマ、メガ時はアシレーヌの泡沫のアリアを耐える振り。後攻とんぼ返り"
-    },
-    {
-     "item": "こだわりスカーフ",
-     "moves": [
-      "じしん",
-      "ぎゃくりん",
-      "ステルスロック",
-      "ほのおのキバ"
-     ],
-     "memo": "ASぶっぱ、Hは余り。メガルカリオZの上から地震でワンパンできるスイープ性能を重視"
-    },
-    {
-     "item": "たべのこし",
-     "memo": "Bぶっぱ、H奇数ぶっぱ、S余り（アシレーヌ意識）。カイリューと組むサイクル要員。積み対策・ストッパー"
-    },
-    {
-     "item": "いのちのたま",
-     "memo": "ASは最速ぶっぱ、Hは余り。メガフラエッテなどを崩す鋼枠。初手に合わせて相手を崩す火力"
-    }
-   ],
-   "detail": "partial",
-   "detailAt": "2026-12-08"
-  },
-  {
    "id": "d-m8-9",
    "fmt": "double",
    "kind": "rank",
@@ -8767,91 +8231,6 @@
    "detailAt": "2026-12-11"
   },
   {
-   "id": "d-m8-300",
-   "fmt": "double",
-   "kind": "rank",
-   "grp": "ランクマ M-8 最終",
-   "date": "2026-11-04",
-   "dateEnd": "2026-12-02",
-   "place": "300位",
-   "sub": "2174",
-   "title": "メガガブリアス＋メガリザードンX",
-   "who": "レンゲ",
-   "mons": [
-    "プテラ",
-    "*ガブリアス",
-    "オオニューラ",
-    "リキキリン",
-    "ドドゲザン",
-    "*リザードンX"
-   ],
-   "url": "https://note.com/safe_quince5476/n/n4f8cbb501faa",
-   "src": "note",
-   "sets": [
-    {
-     "item": "オボンのみ",
-     "moves": [
-      "いわなだれ",
-      "ちょうはつ",
-      "ワイドガード",
-      "あまごい"
-     ],
-     "memo": "選出画面でおいかぜを警戒させ、オオニューラとリキキリンの役割を隠す偽装役。ガチトリル相手は裏で耐久しつつ挑発と岩雪崩で妨害。HBS表記"
-    },
-    {
-     "item": "ガブリアスナイト",
-     "moves": [
-      "りゅうのはどう",
-      "だいちのちから",
-      "かえんほうしゃ",
-      "パワージェム"
-     ],
-     "memo": "HC特化。特殊型にして読まれにくくしたメガ枠。だいちのちからは中速でタイプ一致の特殊技として扱える"
-    },
-    {
-     "item": "くろいてっきゅう",
-     "ability": "どくしゅ",
-     "moves": [
-      "ねこだまし",
-      "どくづき",
-      "インファイト",
-      "なげつける"
-     ],
-     "memo": "HA特化・Sは最遅。初手ねこだましでトリックルームを通す軸。H振りで高火力技を耐える。なげつけるはゴーストへの貴重な打点"
-    },
-    {
-     "item": "きあいのタスキ",
-     "moves": [
-      "トリックルーム",
-      "サイコキネシス",
-      "10まんボルト",
-      "ハイパーボイス"
-     ],
-     "memo": "HC特化。トリックルームを展開する役。きあいのタスキで強い一撃に耐え、削り役を担う"
-    },
-    {
-     "item": "いのちのたま",
-     "ability": "まけんき",
-     "moves": [
-      "ふいうち"
-     ],
-     "memo": "HA特化・Sは最遅。中盤のエース。トリックルーム下の火力と、終了後もふいうちで狙える点を評価"
-    },
-    {
-     "item": "リザードナイトX",
-     "moves": [
-      "ドラゴンクロー",
-      "フレアドライブ",
-      "かみくだく",
-      "りゅうのまい"
-     ],
-     "memo": "HA特化。物理型にして意表を突くメガ枠。岩・水・電気技を受けてもカウンターを狙える"
-    }
-   ],
-   "detail": "ok",
-   "detailAt": "2026-12-11"
-  },
-  {
    "id": "d-m8-1",
    "fmt": "double",
    "kind": "rank",
@@ -9808,314 +9187,6 @@
    "detailAt": "2026-12-12"
   },
   {
-   "id": "d-27-stuttgart-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "優勝",
-   "sub": "10-2",
-   "title": "メガライチュウY＋メガボーマンダ",
-   "who": "Koen van Cann（オランダ）",
-   "mons": [
-    "*ライチュウY",
-    "*ボーマンダ",
-    "ドドゲザン",
-    "ヒスイウインディ",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/bxz66AXQ",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-stuttgart-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "準優勝",
-   "sub": "10-2",
-   "title": "メガリザードンY",
-   "who": "Frederik Høj Nielsen（デンマーク）",
-   "mons": [
-    "*リザードンY",
-    "アシレーヌ",
-    "ガオガエン",
-    "コノヨザル",
-    "リキキリン",
-    "フシギバナ"
-   ],
-   "url": "https://vrpastes.com/UuV912MJ",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-stuttgart-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト4",
-   "sub": "11-1",
-   "title": "メガカイリュー＋メガフラエッテ",
-   "who": "Antoine Guyader（フランス）",
-   "mons": [
-    "*カイリュー",
-    "*フラエッテ",
-    "イダイトウ",
-    "ガオガエン",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/WkSFgQnZ",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "d-27-stuttgart-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト4",
-   "sub": "10-2",
-   "title": "メガユキメノコ＋メガボーマンダ",
-   "who": "Federico Camporesi（イタリア）",
-   "mons": [
-    "*ユキメノコ",
-    "*ボーマンダ",
-    "イダイトウ",
-    "ドドゲザン",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/qjujvJhb",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "d-27-stuttgart-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト8",
-   "sub": "11-1",
-   "title": "メガリザードンY",
-   "who": "Luca Ceribelli（イタリア）",
-   "mons": [
-    "*リザードンY",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "フシギバナ",
-    "ドサイドン"
-   ],
-   "url": "https://vrpastes.com/CUowlpXa",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "d-27-stuttgart-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガムクホーク＋メガキラフロル",
-   "who": "Matteo Ghisini（イタリア）",
-   "mons": [
-    "*ムクホーク",
-    "*キラフロル",
-    "ドドゲザン",
-    "ウルガモス",
-    "ドラパルト",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/P4GwgJBj",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "d-27-stuttgart-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガユキメノコ＋メガガブリアスZ",
-   "who": "Louis Fontvieille（フランス）",
-   "mons": [
-    "*ユキメノコ",
-    "*ガブリアスZ",
-    "ドドゲザン",
-    "オオニューラ",
-    "ドヒドイデ",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/4H9VZivp",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "d-27-stuttgart-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "シュトゥットガルト・リージョナル（1,031人・11/28-29）",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガリザードンY＋メガボーマンダ",
-   "who": "Marcus Koh（シンガポール）",
-   "mons": [
-    "*リザードンY",
-    "*ボーマンダ",
-    "イダイトウ",
-    "オオニューラ",
-    "リキキリン",
-    "バンバドロ"
-   ],
-   "url": "https://vrpastes.com/vC44n2vH",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "id": "s-mcs11-223",
-   "fmt": "single",
-   "kind": "tourney",
-   "grp": "マンスリーチャレンジ 2026.11（シングル公式大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-23",
-   "place": "223位",
-   "sub": "",
-   "title": "MC版ライチュウYサイクル",
-   "who": "takamoon_1020",
-   "mons": [
-    "*ライチュウY",
-    "アーマーガア",
-    "ガブリアス",
-    "ブラッキー",
-    "ミミッキュ",
-    "*スターミー"
-   ],
-   "url": "https://pokesol.app/u/takamoon_1020/articles/b071f7c36a403032",
-   "src": "ポケノート",
-   "detail": "none",
-   "detailAt": "2026-12-08"
-  },
-  {
-   "fmt": "single",
-   "grp": "M-C 環境上位の並び（Game8）",
-   "id": "s-tr-kabamanda",
-   "kind": "trend",
-   "mons": [
-    "カバルドン",
-    "*ボーマンダ",
-    "ブリジュラス",
-    "*ルカリオZ",
-    "マスカーニャ",
-    "アシレーヌ"
-   ],
-   "place": "流行",
-   "src": "Game8",
-   "sub": "M-C",
-   "title": "カバルドン＋メガボーマンダ",
-   "url": "https://game8.jp/pokemon-champions/779319",
-   "who": "サイクル寄り",
-   "detail": "none",
-   "detailAt": "2026-10-19",
-   "date": "2026-10-24"
-  },
-  {
-   "fmt": "single",
-   "grp": "M-C 環境上位の並び（Game8）",
-   "id": "s-tr-gorilucario",
-   "kind": "trend",
-   "mons": [
-    "*ルカリオZ",
-    "カイリュー",
-    "エンペルト",
-    "セグレイブ",
-    "ゴリランダー",
-    "キラフロル"
-   ],
-   "place": "流行",
-   "src": "Game8",
-   "sub": "M-C",
-   "title": "ゴリランダー＋メガルカリオZ",
-   "url": "https://game8.jp/pokemon-champions/779319",
-   "who": "グラスフィールド展開",
-   "detail": "none",
-   "detailAt": "2026-10-19",
-   "date": "2026-10-24"
-  },
-  {
-   "fmt": "single",
-   "grp": "M-C 環境上位の並び（Game8）",
-   "id": "s-tr-segriza",
-   "kind": "trend",
-   "mons": [
-    "セグレイブ",
-    "*リザードンY",
-    "アーマーガア",
-    "ガブリアス",
-    "*メタグロス",
-    "ミミッキュ"
-   ],
-   "place": "流行",
-   "src": "Game8",
-   "sub": "M-C",
-   "title": "セグレイブ＋メガリザードンY",
-   "url": "https://game8.jp/pokemon-champions/779319",
-   "who": "対面寄り",
-   "detail": "none",
-   "detailAt": "2026-10-19",
-   "date": "2026-10-24"
-  },
-  {
-   "fmt": "single",
-   "grp": "M-C 環境上位の並び（Game8）",
-   "id": "s-tr-iegen",
-   "kind": "trend",
-   "mons": [
-    "*ゲンガー",
-    "ガブリアス",
-    "ブラッキー",
-    "アーマーガア",
-    "イエッサン♂",
-    "アシレーヌ"
-   ],
-   "place": "流行",
-   "src": "Game8",
-   "sub": "M-C",
-   "title": "イエッサン＋メガゲンガー",
-   "url": "https://game8.jp/pokemon-champions/779319",
-   "who": "かげふみ",
-   "detail": "none",
-   "detailAt": "2026-10-19",
-   "date": "2026-10-24"
-  },
-  {
    "fmt": "double",
    "grp": "WCS2026（前レギュ M-B）",
    "id": "d-t-wcs1",
@@ -10239,588 +9310,6 @@
    ],
    "detail": "partial",
    "detailAt": "2026-10-19"
-  },
-  {
-   "fmt": "single",
-   "grp": "国内オフ会（レギュ M-C）",
-   "id": "s-off-kopm",
-   "kind": "offline",
-   "mons": [
-    "*ライチュウY",
-    "アーマーガア",
-    "ゲンガー",
-    "ガブリアス",
-    "*ギャラドス",
-    "バイバニラ"
-   ],
-   "place": "4位",
-   "src": "ポケノート",
-   "sub": "64人規模",
-   "title": "キング・オブ・ポケマッチ",
-   "url": "https://pokesol.app/u/nereeze/articles/4267a8e210ecb89d",
-   "who": "ネリジオ ／ 10/4",
-   "sets": [
-    {
-     "item": "メガストーンY",
-     "moves": [
-      "でんじほう",
-      "まもる"
-     ],
-     "memo": "HDは臆病ブリジュラスの流星群確定耐え、Sは最速マスカーニャ抜き、残りC"
-    },
-    {
-     "item": "たべのこし",
-     "ability": "ミラーアーマー",
-     "moves": [
-      "アイアンヘッド"
-     ],
-     "memo": "HB11n・陽気イダイトウのB+1おはかまいり耐え、HDは臆病ガブリアスZの火炎放射耐え"
-    },
-    {
-     "item": "きあいのタスキ",
-     "moves": [
-      "こごえるかぜ",
-      "ヘドロばくだん"
-     ],
-     "memo": "CSぶっぱ。ライチュウが誘うガブリアスをこごえるかぜで崩す"
-    },
-    {
-     "item": "こだわりスカーフ",
-     "memo": "Bは陽気イダイトウのおはかまいり87.5%耐え、Sは最速"
-    },
-    {
-     "item": "メガストーン",
-     "nature": "ようき",
-     "moves": [
-      "りゅうのまい"
-     ],
-     "memo": "通れば勝ちなので陽気AS"
-    },
-    {}
-   ],
-   "detail": "partial",
-   "detailAt": "2026-10-19",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-1",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "優勝",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "アルカナ",
-   "mons": [
-    "ペリッパー",
-    "ブリジュラス",
-    "オーロンゲ",
-    "リザードン",
-    "ガブリアス",
-    "メタグロス"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-10-23",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-2",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "準優勝",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "もすかてる",
-   "mons": [
-    "ブリジュラス",
-    "ペリッパー",
-    "メタグロス",
-    "イダイトウ♀",
-    "イエッサン♂",
-    "ボーマンダ"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-10-23",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-3a",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "3位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "りと",
-   "mons": [
-    "ゲンガー",
-    "ガオガエン",
-    "ゴリランダー",
-    "ブリジュラス",
-    "コノヨザル",
-    "ニョロトノ"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-10-23",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-3b",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "3位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "アーニャ",
-   "mons": [
-    "イダイトウ♂",
-    "オオニューラ",
-    "ドドゲザン",
-    "ボーマンダ",
-    "フラエッテ",
-    "ゴリランダー"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-10-23",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-5a",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "モロ",
-   "mons": [
-    "グソクムシャ",
-    "ムクホーク",
-    "イエッサン♀",
-    "グレンアルマ",
-    "ドラパルト",
-    "ミロカロス"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-10-23",
-   "date": "2026-10-04"
-  },
-  {
-   "id": "d-teru5off-5b",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "みんてぃあ",
-   "mons": [
-    "ユキメノコ",
-    "オオニューラ",
-    "ゴリランダー",
-    "ウルガモス",
-    "カイリュー",
-    "イダイトウ♂"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "date": "2026-10-04",
-   "detail": "none",
-   "detailAt": "2026-10-24"
-  },
-  {
-   "id": "d-teru5off-5c",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "トヨタ",
-   "mons": [
-    "サザンドラ",
-    "サーナイト",
-    "コータス",
-    "ガブリアス",
-    "イエッサン♀",
-    "オオニューラ"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "date": "2026-10-04",
-   "detail": "none",
-   "detailAt": "2026-10-24"
-  },
-  {
-   "id": "d-teru5off-5d",
-   "fmt": "double",
-   "kind": "offline",
-   "grp": "てるチャレChampions #5 Offline（249人・10/4）",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #5 Offline",
-   "who": "シゲル",
-   "mons": [
-    "フラエッテ",
-    "ボーマンダ",
-    "オオニューラ",
-    "サーフゴー",
-    "ゴリランダー",
-    "ガオガエン"
-   ],
-   "url": "https://liberty-note.com/2026/10/16/terurun-challenge-champions-5-offline-result/",
-   "src": "リバティノート",
-   "date": "2026-10-04",
-   "detail": "none",
-   "detailAt": "2026-10-24"
-  },
-  {
-   "id": "d-27-laic-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト4",
-   "sub": "10-2",
-   "title": "メガバンギラス＋メガボーマンダ",
-   "who": "Yuma Kinugawa（日本）",
-   "mons": [
-    "*バンギラス",
-    "*ボーマンダ",
-    "オオニューラ",
-    "ドリュウズ",
-    "ミロカロス",
-    "ヤバソチャ"
-   ],
-   "url": "https://vrpastes.com/R21M7cNq",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-laic-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト4",
-   "sub": "10-2",
-   "title": "メガライチュウY＋メガムクホーク",
-   "who": "Samuel Pereira（スペイン）",
-   "mons": [
-    "*ライチュウY",
-    "*ムクホーク",
-    "ヒスイウインディ",
-    "サーフゴー",
-    "ミロカロス",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/257lMMUZ",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-laic-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト8",
-   "sub": "11-1",
-   "title": "メガフラエッテ＋メガボーマンダ",
-   "who": "Kandai Nagatome（日本）",
-   "mons": [
-    "*フラエッテ",
-    "*ボーマンダ",
-    "ガオガエン",
-    "イダイトウ",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/RoFSCs7j",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-laic-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト8",
-   "sub": "11-1",
-   "title": "メガライチュウY＋メガフラエッテ",
-   "who": "Louis Markl（ドイツ）",
-   "mons": [
-    "*ライチュウY",
-    "*フラエッテ",
-    "ガオガエン",
-    "イダイトウ",
-    "ウルガモス",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/AtsFbnpg",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-laic-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガライチュウY＋メガカイリュー",
-   "who": "Daniel Núñez（メキシコ）",
-   "mons": [
-    "*ライチュウY",
-    "*カイリュー",
-    "イダイトウ",
-    "ドドゲザン",
-    "ニンフィア",
-    "ガブリアス"
-   ],
-   "url": "https://vrpastes.com/VvrE3XM7",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-laic-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラテンアメリカ・インターナショナル（652人・11/20-22）",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガライチュウY＋メガムクホーク",
-   "who": "Adam Cherfaoui（フランス）",
-   "mons": [
-    "*ライチュウY",
-    "*ムクホーク",
-    "ヒスイウインディ",
-    "サーフゴー",
-    "ミロカロス",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/jBAV6Hkn",
-   "src": "Victory Road（海外大会）",
-   "date": "2026-11-20",
-   "dateEnd": "2026-11-22",
-   "detail": "none",
-   "detailAt": "2026-11-27"
-  },
-  {
-   "id": "d-27-lasvegas-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "優勝",
-   "sub": "10-2",
-   "title": "メガマフォクシー＋メガガブリアスZ",
-   "who": "Raghav Malaviya（インド）",
-   "mons": [
-    "*マフォクシー",
-    "*ガブリアスZ",
-    "ドドゲザン",
-    "コータス",
-    "リキキリン",
-    "フシギバナ"
-   ],
-   "url": "https://vrpastes.com/F5kRAPjF",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "準優勝",
-   "sub": "10-2",
-   "title": "メガユキメノコ＋ガオガエン",
-   "who": "Ian Holdeman（アメリカ）",
-   "mons": [
-    "*ユキメノコ",
-    "ガオガエン",
-    "オオニューラ",
-    "ミロカロス",
-    "ガブリアス",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/KjYwCyBR",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト4",
-   "sub": "10-2",
-   "title": "メガユキメノコ＋メガボーマンダ",
-   "who": "Conner Pietrusinski（アメリカ）",
-   "mons": [
-    "*ユキメノコ",
-    "*ボーマンダ",
-    "イダイトウ♂",
-    "ドドゲザン",
-    "ウルガモス",
-    "オオニューラ"
-   ],
-   "url": "https://vrpastes.com/B9IDSbZx",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト4",
-   "sub": "10-2",
-   "title": "メガリザードンY＋リキキリン",
-   "who": "Joseph Ugarte（アメリカ）",
-   "mons": [
-    "*リザードンY",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "フシギバナ",
-    "ガブリアス"
-   ],
-   "url": "https://vrpastes.com/P0zg3rZO",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガマフォクシー＋メガフラエッテ",
-   "who": "Benny Vasquez（グアテマラ）",
-   "mons": [
-    "*マフォクシー",
-    "*フラエッテ",
-    "ドドゲザン",
-    "ガオガエン",
-    "オオニューラ",
-    "ヤバソチャ"
-   ],
-   "url": "https://vrpastes.com/YJw7Gobm",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガユキメノコ＋メガライチュウY",
-   "who": "Ethan Rauchwerk（アメリカ）",
-   "mons": [
-    "*ユキメノコ",
-    "*ライチュウY",
-    "オオニューラ",
-    "ミロカロス",
-    "グレンアルマ",
-    "イエッサン♀"
-   ],
-   "url": "https://vrpastes.com/tJSiCvnR",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガリザードンY＋ガオガエン",
-   "who": "Thomas Irwin（アメリカ）",
-   "mons": [
-    "*リザードンY",
-    "ガオガエン",
-    "オオニューラ",
-    "ミロカロス",
-    "ドラパルト",
-    "ゴリランダー"
-   ],
-   "url": "https://vrpastes.com/1Do2Ew49",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
-  },
-  {
-   "id": "d-27-lasvegas-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ラスベガス・リージョナル（12/5-6）",
-   "date": "2026-12-05",
-   "dateEnd": "2026-12-06",
-   "place": "ベスト8",
-   "sub": "10-2",
-   "title": "メガラグラージ＋メガゲンガー",
-   "who": "Devyn Powers（アメリカ）",
-   "mons": [
-    "*ラグラージ",
-    "*ゲンガー",
-    "ペリッパー",
-    "オーロンゲ",
-    "ブリジュラス",
-    "カイリュー"
-   ],
-   "url": "https://vrpastes.com/AlLuPe7k",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-12"
   },
   {
    "id": "d-27-vr1-1",
@@ -12490,974 +10979,6 @@
    "detailAt": "2026-12-24"
   },
   {
-   "id": "d-27-frankfurt-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "フランクフルト・リージョナル（1,173人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "2位",
-   "sub": "11-2",
-   "title": "メガガブリアスZ",
-   "who": "Sebastian Liu Li（オランダ）",
-   "mons": [
-    "*ガブリアスZ",
-    "ニンフィア",
-    "ガオガエン",
-    "リキキリン",
-    "オオニューラ",
-    "コータス"
-   ],
-   "url": "https://www.vrpastes.com/NhlrlXgj",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-26"
-  },
-  {
-   "id": "d-27-frankfurt-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "フランクフルト・リージョナル（1,173人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "3位",
-   "sub": "12-1",
-   "title": "メガリザードンY＋メガニャオニクス♀",
-   "who": "Yvar Vlieger（オランダ）",
-   "mons": [
-    "*リザードンY",
-    "*ニャオニクス♀",
-    "ジャラランガ",
-    "ドドゲザン",
-    "オオニューラ",
-    "イエッサン♂"
-   ],
-   "url": "https://www.vrpastes.com/CUOQUyX6",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-26"
-  },
-  {
-   "id": "d-27-frankfurt-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "フランクフルト・リージョナル（1,173人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "4位",
-   "sub": "11-2",
-   "title": "メガカイリュー＋メガフラエッテ",
-   "who": "Eden Batchelor（イギリス）",
-   "mons": [
-    "*カイリュー",
-    "*フラエッテ",
-    "ガオガエン",
-    "サーフゴー",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/Nju1SM1s",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-26"
-  },
-  {
-   "id": "d-27-frankfurt-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "フランクフルト・リージョナル（1,173人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "5位",
-   "sub": "11-2",
-   "title": "メガゲンガー",
-   "who": "Anthony Liuzzo（フランス）",
-   "mons": [
-    "*ゲンガー",
-    "ビビヨン",
-    "ガオガエン",
-    "ジャラランガ",
-    "ニョロトノ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/LCkUQ27y",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-27"
-  },
-  {
-   "id": "d-27-brisbane-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ブリスベン・リージョナル（360人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "2位",
-   "sub": "9-2",
-   "title": "メガボーマンダ＋メガフラエッテ",
-   "who": "Haruki Sato（日本）",
-   "mons": [
-    "*ボーマンダ",
-    "*フラエッテ",
-    "イダイトウ♂",
-    "ドドゲザン",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/VmT8Luin",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-27"
-  },
-  {
-   "id": "d-27-brisbane-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ブリスベン・リージョナル（360人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "3位",
-   "sub": "9-2",
-   "title": "メガガブリアス＋メガフラエッテ",
-   "who": "Jude Lee（シンガポール）",
-   "mons": [
-    "*ガブリアス",
-    "*フラエッテ",
-    "ガオガエン",
-    "ドドゲザン",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/qNrmweT3",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-27"
-  },
-  {
-   "id": "d-27-brisbane-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ブリスベン・リージョナル（360人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "4位",
-   "sub": "9-2",
-   "title": "メガフラエッテ",
-   "who": "Joshua Sutherland-Smith（オーストラリア）",
-   "mons": [
-    "*フラエッテ",
-    "ペリッパー",
-    "ガオガエン",
-    "ブリジュラス",
-    "オオニューラ",
-    "イダイトウ♂"
-   ],
-   "url": "https://www.vrpastes.com/WQhawNfD",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-brisbane-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ブリスベン・リージョナル（360人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "5位",
-   "sub": "10-1",
-   "title": "メガゲンガー＋メガフラエッテ",
-   "who": "Matthew Henry（オーストラリア）",
-   "mons": [
-    "*ゲンガー",
-    "*フラエッテ",
-    "ガオガエン",
-    "ドドゲザン",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/EWYbW1vI",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-brisbane-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "ブリスベン・リージョナル（360人・9/26-27）",
-   "date": "2026-09-26",
-   "dateEnd": "2026-09-27",
-   "place": "6位",
-   "sub": "9-2",
-   "title": "メガボーマンダ",
-   "who": "Daniel Walker（オーストラリア）",
-   "mons": [
-    "*ボーマンダ",
-    "ニョロトノ",
-    "グレンアルマ",
-    "ブリジュラス",
-    "オオニューラ",
-    "イエッサン♀"
-   ],
-   "url": "https://www.vrpastes.com/EwdbwWrt",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "1位",
-   "sub": "4-1",
-   "title": "メガライチュウX＋メガグソクムシャ",
-   "who": "Panyawut Noijan（タイ）",
-   "mons": [
-    "*ライチュウX",
-    "*グソクムシャ",
-    "オオニューラ",
-    "ブリジュラス",
-    "ペリッパー",
-    "イダイトウ♀"
-   ],
-   "url": "https://www.vrpastes.com/ZChlMwfg",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "2位",
-   "sub": "4-1",
-   "title": "メガリザードンY",
-   "who": "Pannavich Ucharatana（タイ）",
-   "mons": [
-    "*リザードンY",
-    "ガブリアス",
-    "オオニューラ",
-    "ドドゲザン",
-    "エルフーン",
-    "イダイトウ♂"
-   ],
-   "url": "https://www.vrpastes.com/IR58bsca",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "3位",
-   "sub": "4-1",
-   "title": "メガリザードンY＋メガガブリアスZ",
-   "who": "Witsarut Buadit（タイ）",
-   "mons": [
-    "*リザードンY",
-    "*ガブリアスZ",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ペリッパー",
-    "フシギバナ"
-   ],
-   "url": "https://www.vrpastes.com/96OgDplq",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "4位",
-   "sub": "4-1",
-   "title": "メガライチュウX＋メガグソクムシャ",
-   "who": "Nattanon Wongwiwatchai（タイ）",
-   "mons": [
-    "*ライチュウX",
-    "*グソクムシャ",
-    "オオニューラ",
-    "ブリジュラス",
-    "ペリッパー",
-    "イダイトウ♀"
-   ],
-   "url": "https://www.vrpastes.com/o9FsPisa",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "5位",
-   "sub": "4-1",
-   "title": "メガゲンガー＋メガガブリアスZ",
-   "who": "Phatthrawat Wichiendilok（タイ）",
-   "mons": [
-    "*ゲンガー",
-    "*ガブリアスZ",
-    "ガオガエン",
-    "ドドゲザン",
-    "アシレーヌ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/lNVRYPkU",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "6位",
-   "sub": "4-1",
-   "title": "メガリザードンY",
-   "who": "Patipat Panyaying（タイ）",
-   "mons": [
-    "*リザードンY",
-    "ガブリアス",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ペリッパー",
-    "フシギバナ"
-   ],
-   "url": "https://www.vrpastes.com/XQrKN82z",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "7位",
-   "sub": "4-1",
-   "title": "メガボーマンダ＋メガバンギラス",
-   "who": "Kachasup Ieamsiri（タイ）",
-   "mons": [
-    "*ボーマンダ",
-    "*バンギラス",
-    "ドリュウズ",
-    "アーマーガア",
-    "オオニューラ",
-    "イエッサン♂"
-   ],
-   "url": "https://www.vrpastes.com/wYl3FTvd",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-thailand-pbl-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "タイ・プレミアボールリーグ（10/24）",
-   "date": "2026-10-24",
-   "place": "8位",
-   "sub": "3-2",
-   "title": "メガゲンガー",
-   "who": "Krittapas Augchariyajinda（タイ）",
-   "mons": [
-    "*ゲンガー",
-    "ジャラランガ",
-    "ガオガエン",
-    "ドドゲザン",
-    "ウルガモス",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/f3qa5bst",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "1位",
-   "sub": "4-1",
-   "title": "メガライチュウY＋メガバクーダ",
-   "who": "Chiu Chih-Hung（台湾）",
-   "mons": [
-    "*ライチュウY",
-    "*バクーダ",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/ZwP8gK1a",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "2位",
-   "sub": "3-2",
-   "title": "メガライチュウX＋メガグソクムシャ",
-   "who": "Chiu Pai-Sheng（台湾）",
-   "mons": [
-    "*ライチュウX",
-    "*グソクムシャ",
-    "オオニューラ",
-    "ブリジュラス",
-    "ペリッパー",
-    "イダイトウ♀"
-   ],
-   "url": "https://www.vrpastes.com/AFL36NMA",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "3位",
-   "sub": "5-0",
-   "title": "メガフラエッテ＋メガボーマンダ",
-   "who": "Jhuo Yu-Fong（台湾）",
-   "mons": [
-    "*フラエッテ",
-    "*ボーマンダ",
-    "オオニューラ",
-    "ドドゲザン",
-    "イダイトウ♂",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/JULorvEH",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "4位",
-   "sub": "3-2",
-   "title": "メガゲンガー",
-   "who": "Wu Meng-Hang（台湾）",
-   "mons": [
-    "*ゲンガー",
-    "ビビヨン",
-    "ガオガエン",
-    "ブリジュラス",
-    "ニョロトノ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/3OLfV1VT",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "5位",
-   "sub": "5-0",
-   "title": "メガサーナイト＋メガカメックス",
-   "who": "Tai Hung-Yu（台湾）",
-   "mons": [
-    "*サーナイト",
-    "*カメックス",
-    "オオニューラ",
-    "リキキリン",
-    "ヤバソチャ",
-    "イエッサン♀"
-   ],
-   "url": "https://www.vrpastes.com/KudZCp7m",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "6位",
-   "sub": "4-1",
-   "title": "メガリザードンY＋メガガブリアスZ",
-   "who": "Chen Hsin-Han（台湾）",
-   "mons": [
-    "*リザードンY",
-    "*ガブリアスZ",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ペリッパー",
-    "フシギバナ"
-   ],
-   "url": "https://www.vrpastes.com/YmBXY1jN",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "7位",
-   "sub": "4-1",
-   "title": "メガゲンガー＋メガガブリアスZ",
-   "who": "Wei Yi-Lun（台湾）",
-   "mons": [
-    "*ゲンガー",
-    "*ガブリアスZ",
-    "ガオガエン",
-    "ドドゲザン",
-    "カバルドン",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/A7XLtA3z",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-taiwan-pbl-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "台湾・プレミアボールリーグ（116人・11/7-8）",
-   "date": "2026-11-07",
-   "dateEnd": "2026-11-08",
-   "place": "8位",
-   "sub": "3-2",
-   "title": "メガライチュウY＋メガマフォクシー",
-   "who": "Tsou Shao-Ling（台湾）",
-   "mons": [
-    "*ライチュウY",
-    "*マフォクシー",
-    "ガオガエン",
-    "ドドゲザン",
-    "ガブリアス",
-    "ヤバソチャ"
-   ],
-   "url": "https://www.vrpastes.com/QWUcOxqE",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-malaysia-pbl-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "1位",
-   "sub": "5-0",
-   "title": "メガライチュウY＋メガボーマンダ",
-   "who": "Sow Wei Harng（マレーシア）",
-   "mons": [
-    "*ライチュウY",
-    "*ボーマンダ",
-    "オオニューラ",
-    "ドドゲザン",
-    "ニンフィア",
-    "イダイトウ♂"
-   ],
-   "url": "https://www.vrpastes.com/b6GbMOxC",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-28"
-  },
-  {
-   "id": "d-27-malaysia-pbl-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "2位",
-   "sub": "3-2",
-   "title": "メガスコヴィラン＋メガメタグロス",
-   "who": "Jamie Tan（マレーシア）",
-   "mons": [
-    "*スコヴィラン",
-    "*メタグロス",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ペリッパー",
-    "ガブリアス"
-   ],
-   "url": "https://www.vrpastes.com/qMaZjmZi",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "3位",
-   "sub": "5-0",
-   "title": "メガライチュウY＋メガムクホーク",
-   "who": "Lucas Ren Sreenivasan（マレーシア）",
-   "mons": [
-    "*ライチュウY",
-    "*ムクホーク",
-    "ヒスイウインディ",
-    "サーフゴー",
-    "アシレーヌ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/i4kkv9oG",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "4位",
-   "sub": "4-1",
-   "title": "メガライチュウY＋メガバクーダ",
-   "who": "Leong Yew Sun（マレーシア）",
-   "mons": [
-    "*ライチュウY",
-    "*バクーダ",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/raAK3bIy",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "5位",
-   "sub": "4-1",
-   "title": "メガライチュウY＋メガボーマンダ",
-   "who": "Lukman Hakim（マレーシア）",
-   "mons": [
-    "*ライチュウY",
-    "*ボーマンダ",
-    "バシャーモ",
-    "リキキリン",
-    "エルフーン",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/XSgnTPcI",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "6位",
-   "sub": "4-1",
-   "title": "メガスコヴィラン＋メガメタグロス",
-   "who": "Brandon Chia（マレーシア）",
-   "mons": [
-    "*スコヴィラン",
-    "*メタグロス",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ペリッパー",
-    "ガブリアス"
-   ],
-   "url": "https://www.vrpastes.com/nG0zOApQ",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "7位",
-   "sub": "3-2",
-   "title": "メガムクホーク＋メガユキメノコ",
-   "who": "Lim Yu Hao（マレーシア）",
-   "mons": [
-    "*ムクホーク",
-    "*ユキメノコ",
-    "グレンアルマ",
-    "ドドゲザン",
-    "エルフーン",
-    "キラフロル"
-   ],
-   "url": "https://www.vrpastes.com/BLXQJrxZ",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-malaysia-pbl-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "マレーシア・プレミアボールリーグ（11/21）",
-   "date": "2026-11-21",
-   "place": "8位",
-   "sub": "3-2",
-   "title": "メガゲンガー",
-   "who": "Kevin Ngim（マレーシア）",
-   "mons": [
-    "*ゲンガー",
-    "オオニューラ",
-    "ガオガエン",
-    "ドドゲザン",
-    "カバルドン",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/8jdlgt5H",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "1位",
-   "sub": "4-1",
-   "title": "メガリザードンY",
-   "who": "Ng Shiu Chung（香港）",
-   "mons": [
-    "*リザードンY",
-    "ドサイドン",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "フシギバナ"
-   ],
-   "url": "https://www.vrpastes.com/ZdeXv6dX",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "2位",
-   "sub": "4-1",
-   "title": "メガライチュウY＋メガバクーダ",
-   "who": "Fu Chi Yuen（香港）",
-   "mons": [
-    "*ライチュウY",
-    "*バクーダ",
-    "ガオガエン",
-    "リキキリン",
-    "ニンフィア",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/Hif5RHXB",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "3位",
-   "sub": "4-1",
-   "title": "メガリザードンY",
-   "who": "Edward Fan（アメリカ）",
-   "mons": [
-    "*リザードンY",
-    "ガブリアス",
-    "ガオガエン",
-    "ドヒドイデ",
-    "ニンフィア",
-    "フシギバナ"
-   ],
-   "url": "https://www.vrpastes.com/M03tqVnN",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "4位",
-   "sub": "4-1",
-   "title": "メガリザードンY＋メガフシギバナ",
-   "who": "Angel Cheang（香港）",
-   "mons": [
-    "*リザードンY",
-    "*フシギバナ",
-    "オーロンゲ",
-    "ブリジュラス",
-    "ニョロトノ",
-    "デスバーン"
-   ],
-   "url": "https://www.vrpastes.com/UpLbVgHT",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "5位",
-   "sub": "5-0",
-   "title": "メガバクーダ＋メガカメックス",
-   "who": "Wong Siu Wah（香港）",
-   "mons": [
-    "*バクーダ",
-    "*カメックス",
-    "グレンアルマ",
-    "イエッサン♀",
-    "オオニューラ",
-    "ゴリランダー"
-   ],
-   "url": "https://www.vrpastes.com/vYERKh3p",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "6位",
-   "sub": "5-0",
-   "title": "メガリザードンY＋メガフラエッテ",
-   "who": "Cheung Man Fung（香港）",
-   "mons": [
-    "*リザードンY",
-    "*フラエッテ",
-    "イダイトウ♂",
-    "ドドゲザン",
-    "エルフーン",
-    "ガブリアス"
-   ],
-   "url": "https://www.vrpastes.com/TjC9DFin",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "7位",
-   "sub": "4-1",
-   "title": "メガリザードンY＋メガメタグロス",
-   "who": "Lai Chi Ho（香港）",
-   "mons": [
-    "*リザードンY",
-    "*メタグロス",
-    "ピクシー",
-    "ブリジュラス",
-    "ペリッパー",
-    "ガブリアス"
-   ],
-   "url": "https://www.vrpastes.com/3m5pDzXP",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-27-hongkong-pbl-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "香港・プレミアボールリーグ（12/5）",
-   "date": "2026-12-05",
-   "reg": "M-C",
-   "place": "8位",
-   "sub": "4-1",
-   "title": "メガカエンジシ＋メガガブリアスZ",
-   "who": "Pan Si Ming（香港）",
-   "mons": [
-    "*カエンジシ",
-    "*ガブリアスZ",
-    "ガオガエン",
-    "コータス",
-    "ニンフィア",
-    "リキキリン"
-   ],
-   "url": "https://www.vrpastes.com/lwnQrct2",
-   "src": "Victory Road（海外大会）",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
    "id": "d-27-maddo14-1",
    "fmt": "double",
    "kind": "tourney",
@@ -14186,190 +11707,6 @@
    ],
    "detail": "ok",
    "detailAt": "2026-12-27"
-  },
-  {
-   "id": "d-teru6on-1",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "優勝",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "からす",
-   "mons": [
-    "リザードン",
-    "フシギバナ",
-    "ガブリアス",
-    "ニンフィア",
-    "ガオガエン",
-    "ギルガルド"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-teru6on-2",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "準優勝",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "IbiVGC",
-   "mons": [
-    "ガオガエン",
-    "サーナイト",
-    "リキキリン",
-    "イエッサン♀",
-    "バクーダ",
-    "オオニューラ"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-teru6on-3",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "3位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "しゅうか",
-   "mons": [
-    "ゲンガー",
-    "ライチュウ",
-    "ジャラランガ",
-    "ウルガモス",
-    "ゴリランダー",
-    "ガオガエン"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-teru6on-4",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "3位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "ちゃっぴー",
-   "mons": [
-    "ドドゲザン",
-    "イエッサン♀",
-    "ニンフィア",
-    "リザードン",
-    "ボーマンダ",
-    "イダイトウ♂"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-teru6on-5",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "ななし",
-   "mons": [
-    "カイリュー",
-    "ドドゲザン",
-    "イダイトウ♂",
-    "オオニューラ",
-    "ゴリランダー",
-    "マフォクシー"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-29"
-  },
-  {
-   "id": "d-teru6on-6",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "ゆーま",
-   "mons": [
-    "リザードン",
-    "フラエッテ",
-    "エルフーン",
-    "ガブリアス",
-    "イダイトウ♂",
-    "ドドゲザン"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-30"
-  },
-  {
-   "id": "d-teru6on-7",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "りっど",
-   "mons": [
-    "エルフーン",
-    "ドドゲザン",
-    "イダイトウ♂",
-    "ガブリアス",
-    "フラエッテ",
-    "リザードン"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-30"
-  },
-  {
-   "id": "d-teru6on-8",
-   "fmt": "double",
-   "kind": "tourney",
-   "grp": "てるチャレChampions #6 Online（80人・11/14）",
-   "date": "2026-11-14",
-   "place": "5位",
-   "sub": "",
-   "title": "てるチャレChampions #6 Online",
-   "who": "Uch",
-   "mons": [
-    "ボーマンダ",
-    "フラエッテ",
-    "ゴリランダー",
-    "ガオガエン",
-    "イダイトウ♂",
-    "オオニューラ"
-   ],
-   "url": "https://liberty-note.com/2026/12/22/terurun-challenge-champions-6-online-result/",
-   "src": "リバティノート",
-   "detail": "none",
-   "detailAt": "2026-12-30"
   },
   {
    "id": "s-m8-11",
@@ -17139,6 +14476,2028 @@
    ],
    "detail": "partial",
    "detailAt": "2026-12-27"
+  },
+  {
+   "id": "d-gc3-1",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "1位",
+   "sub": "1863",
+   "title": "Slushi2k",
+   "who": "@slushi2k",
+   "mons": [
+    "エルフーン",
+    "リザードン",
+    "フラエッテ",
+    "ガブリアス",
+    "イダイトウ♂",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/slushi2k/status/2137420790719242520",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-2",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "2位",
+   "sub": "1861",
+   "title": "Edu",
+   "who": "@MeninoJardim",
+   "mons": [
+    "ゴリランダー",
+    "*ボーマンダ",
+    "ヒードラン",
+    "アシレーヌ",
+    "リキキリン",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/MeninoJardim/status/2137487771472429501",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-3",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "3位",
+   "sub": "1858",
+   "title": "KizVgc",
+   "who": "@KizVgc",
+   "mons": [
+    "*ボーマンダ",
+    "*ライチュウY",
+    "ニンフィア",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/KizVgc/status/2137409838212862065",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-4",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "4位",
+   "sub": "1850",
+   "title": "Nikolaj",
+   "who": "@NikolajHoej",
+   "mons": [
+    "リキキリン",
+    "*リザードンY",
+    "コノヨザル",
+    "ガオガエン",
+    "フシギバナ",
+    "アシレーヌ"
+   ],
+   "url": "https://x.com/NikolajHoej/status/2137499003474653613",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-5",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "5位",
+   "sub": "1840",
+   "title": "Sahil",
+   "who": "@shaikhvgc786",
+   "mons": [
+    "ニンフィア",
+    "ドドゲザン",
+    "*アブソルZ",
+    "ビビヨン",
+    "*スコヴィラン",
+    "イダイトウ♂"
+   ],
+   "url": "https://x.com/shaikhvgc786/status/2137451067340447893",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-8",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "8位",
+   "sub": "1833",
+   "title": "apronvgc",
+   "who": "@apronvgc",
+   "mons": [
+    "ドサイドン",
+    "フシギバナ",
+    "*リザードンY",
+    "リキキリン",
+    "アシレーヌ",
+    "ガオガエン"
+   ],
+   "url": "https://x.com/apronvgc/status/2137554935021703550",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-10",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "10位",
+   "sub": "1832",
+   "title": "Alex Underhill",
+   "who": "@LexiconVGC",
+   "mons": [
+    "ガオガエン",
+    "アシレーヌ",
+    "*リザードンY",
+    "リキキリン",
+    "レジドラゴ",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/LexiconVGC/status/2137412222259511719",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-14",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "14位",
+   "sub": "1826",
+   "title": "Collin",
+   "who": "@BattleRoom",
+   "mons": [
+    "リキキリン",
+    "オオニューラ",
+    "アシレーヌ",
+    "リザードン",
+    "ガオガエン",
+    "レジドラゴ"
+   ],
+   "url": "https://x.com/BattleRoom/status/2137410685797630457",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-17",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "17位",
+   "sub": "1823",
+   "title": "Joe-J",
+   "who": "@JoeJ_LIVE",
+   "mons": [
+    "バンギラス",
+    "ドリュウズ",
+    "ミロカロス",
+    "サーフゴー",
+    "ムクホーク",
+    "ヤバソチャ"
+   ],
+   "url": "https://x.com/JoeJ_LIVE/status/2137413578097361398",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-25",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "25位",
+   "sub": "1814",
+   "title": "MeLuCa",
+   "who": "@MeLuCaVGC",
+   "mons": [
+    "フシギバナ",
+    "リザードン",
+    "イダイトウ♂",
+    "オオニューラ",
+    "リキキリン",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/MeLuCaVGC/status/2137406030359470430",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-29",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "29位",
+   "sub": "1811",
+   "title": "E36 バルドル",
+   "who": "@barudoru",
+   "mons": [
+    "イエッサン♀",
+    "オオニューラ",
+    "グレンアルマ",
+    "マスカーニャ",
+    "ガオガエン",
+    "サーナイト"
+   ],
+   "url": "https://x.com/barudoru/status/2137428661372702983",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-32",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "32位",
+   "sub": "1810",
+   "title": "Chongjun P",
+   "who": "@ChongjunVGC",
+   "mons": [
+    "バンギラス",
+    "ドリュウズ",
+    "ミロカロス",
+    "ヤバソチャ",
+    "ムクホーク",
+    "サーフゴー"
+   ],
+   "url": "https://x.com/ChongjunVGC/status/2137452086329799012",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-33",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "33位",
+   "sub": "1810",
+   "title": "ほこ",
+   "who": "@kanzaki_hoko",
+   "mons": [
+    "アシレーヌ",
+    "グレンアルマ",
+    "イエッサン♀",
+    "ボーマンダ",
+    "オオニューラ",
+    "レジドラゴ"
+   ],
+   "url": "https://x.com/kanzaki_hoko/status/2137504924330332668",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-34",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "34位",
+   "sub": "1810",
+   "title": "Eric Rios",
+   "who": "@riopaser",
+   "mons": [
+    "ボーマンダ",
+    "ブリジュラス",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "オオニューラ",
+    "ニンフィア"
+   ],
+   "url": "https://x.com/riopaser/status/2137460537667490047",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-36",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "36位",
+   "sub": "1809",
+   "title": "さしす",
+   "who": "@sasisu_memo",
+   "mons": [
+    "リキキリン",
+    "ドドゲザン",
+    "リザードン",
+    "イダイトウ♂",
+    "オオニューラ",
+    "レジドラゴ"
+   ],
+   "url": "https://x.com/sasisu_memo/status/2137421657795068008",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-39",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "39位",
+   "sub": "1808",
+   "title": "DIZ",
+   "who": "@DIZVGC",
+   "mons": [
+    "オオニューラ",
+    "ドドゲザン",
+    "ボーマンダ",
+    "ゴリランダー",
+    "フラエッテ",
+    "イダイトウ♂"
+   ],
+   "url": "https://x.com/DIZVGC/status/2137423070663155984",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-45",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "45位",
+   "sub": "1806",
+   "title": "ベテ",
+   "who": "@colonel_vete",
+   "mons": [
+    "オーロンゲ",
+    "ブリジュラス",
+    "ガブリアス",
+    "ペリッパー",
+    "メタグロス",
+    "スコヴィラン"
+   ],
+   "url": "https://x.com/colonel_vete/status/2137461960052732316",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-48",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "48位",
+   "sub": "1805",
+   "title": "ちゃっぴー",
+   "who": "@chappi_1129",
+   "mons": [
+    "ボーマンダ",
+    "ウルガモス",
+    "ニンフィア",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "ガブリアス"
+   ],
+   "url": "https://x.com/chappi_1129/status/2137414277908812019",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-58",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "58位",
+   "sub": "1804",
+   "title": "てつや",
+   "who": "@osachan207",
+   "mons": [
+    "バンギラス",
+    "ドリュウズ",
+    "エルフーン",
+    "リキキリン",
+    "オトスパス",
+    "リザードン"
+   ],
+   "url": "https://x.com/osachan207/status/2137424414597955673",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-68",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "68位",
+   "sub": "1802",
+   "title": "アンセナ",
+   "who": "@iruto_ansena",
+   "mons": [
+    "レジドラゴ",
+    "エルフーン",
+    "サーフゴー",
+    "ウェーニバル",
+    "ライチュウ",
+    "ガオガエン"
+   ],
+   "url": "https://x.com/iruto_ansena/status/2137421119619813652",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-69",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "69位",
+   "sub": "1802",
+   "title": "ちゅり",
+   "who": "@ChuritaLon",
+   "mons": [
+    "ヘイラッシャ",
+    "シャリタツ",
+    "キラフロル",
+    "グソクムシャ",
+    "レジドラゴ",
+    "リキキリン"
+   ],
+   "url": "https://x.com/ChuritaLon/status/2137432880024535429",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-72",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "72位",
+   "sub": "1801",
+   "title": "BTzzz",
+   "who": "@BTrickroomZ",
+   "mons": [
+    "フラエッテ",
+    "ライチュウ",
+    "ドドゲザン",
+    "オオニューラ",
+    "ガオガエン",
+    "ゴリランダー"
+   ],
+   "url": "https://x.com/BTrickroomZ/status/2137469713869644284",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-75",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "75位",
+   "sub": "1801",
+   "title": "すいか",
+   "who": "@mihono_suica",
+   "mons": [
+    "サーナイト",
+    "ボーマンダ",
+    "イエッサン♀",
+    "レジドラゴ",
+    "オオニューラ",
+    "グレンアルマ"
+   ],
+   "url": "https://x.com/mihono_suica/status/2137446071005847843",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-77",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "77位",
+   "sub": "1801",
+   "title": "Yuki*",
+   "who": "@Yukipoke6",
+   "mons": [
+    "カイリュー",
+    "オオニューラ",
+    "ドドゲザン",
+    "イダイトウ♂",
+    "フラエッテ",
+    "ウルガモス"
+   ],
+   "url": "https://x.com/Yukipoke6/status/2137421622990754290",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-79",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "79位",
+   "sub": "1801",
+   "title": "そらりあ",
+   "who": "@38_dessert",
+   "mons": [
+    "カイリュー",
+    "ブリジュラス",
+    "ガオガエン",
+    "メタグロス",
+    "ミミッキュ",
+    "レジエレキ"
+   ],
+   "url": "https://x.com/38_dessert/status/2137462210364645709",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-80",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "80位",
+   "sub": "1801",
+   "title": "シャンディ",
+   "who": "@ChandyHolmes609",
+   "mons": [
+    "ボーマンダ",
+    "メタグロス",
+    "イエッサン♀",
+    "グレンアルマ",
+    "オオニューラ",
+    "アシレーヌ"
+   ],
+   "url": "https://x.com/ChandyHolmes609/status/2137417588196172238",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-82",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "82位",
+   "sub": "1800",
+   "title": "Gonsa",
+   "who": "@gonsa2024",
+   "mons": [
+    "ライチュウ",
+    "ボーマンダ",
+    "アシレーヌ",
+    "オオニューラ",
+    "グレンアルマ",
+    "イエッサン♀"
+   ],
+   "url": "https://x.com/gonsa2024/status/2137442977228439904",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-87",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "87位",
+   "sub": "1799",
+   "title": "Newcon8",
+   "who": "@Newcon8",
+   "mons": [
+    "エルフーン",
+    "リザードン",
+    "ボーマンダ",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/Newcon8/status/2137412124104355931",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-90",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "90位",
+   "sub": "1799",
+   "title": "かのは",
+   "who": "@kanohapoke",
+   "mons": [
+    "ライチュウ",
+    "アシレーヌ",
+    "ゴリランダー",
+    "カイリュー",
+    "ヤミラミ",
+    "レジスチル"
+   ],
+   "url": "https://x.com/kanohapoke/status/2137477967655907772",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-92",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "92位",
+   "sub": "1799",
+   "title": "あっど",
+   "who": "@add_poke_vgc",
+   "mons": [
+    "ドリュウズ",
+    "バンギラス",
+    "リキキリン",
+    "ボーマンダ",
+    "アーマーガア",
+    "アシレーヌ"
+   ],
+   "url": "https://x.com/add_poke_vgc/status/2137482894574768369",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-93",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "93位",
+   "sub": "1798",
+   "title": "ケイ",
+   "who": "@kkkei_poke",
+   "mons": [
+    "レジエレキ",
+    "レジドラゴ",
+    "リキキリン",
+    "バクーダ",
+    "ゴリランダー",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/kkkei_poke/status/2137367291901956264",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-100",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "100位",
+   "sub": "1798",
+   "title": "キム",
+   "who": "@kim0227poke",
+   "mons": [
+    "ムクホーク",
+    "レジエレキ",
+    "ニンフィア",
+    "リキキリン",
+    "ガオガエン",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/kim0227poke/status/2137453762583359551",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-103",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "103位",
+   "sub": "1798",
+   "title": "すどう",
+   "who": "@sudo_00",
+   "mons": [
+    "ドドゲザン",
+    "ゴリランダー",
+    "イダイトウ♂",
+    "エルフーン",
+    "ムクホーク",
+    "ヒードラン"
+   ],
+   "url": "https://x.com/sudo_00/status/2137462967524634990",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-106",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "106位",
+   "sub": "1797",
+   "title": "アガノ",
+   "who": "@agano_pokemon",
+   "mons": [
+    "バンギラス",
+    "ドリュウズ",
+    "ボーマンダ",
+    "ドラパルト",
+    "ミロカロス",
+    "ブリジュラス"
+   ],
+   "url": "https://x.com/agano_pokemon/status/2137506708922802364",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-109",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "109位",
+   "sub": "1797",
+   "title": "ぺかちう",
+   "who": "@p_yuri_key",
+   "mons": [
+    "メタグロス",
+    "リザードン",
+    "エルフーン",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "ガブリアス"
+   ],
+   "url": "https://x.com/p_yuri_key/status/2137424527885848643",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-110",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "110位",
+   "sub": "1797",
+   "title": "翔さん",
+   "who": "@kato_shohei",
+   "mons": [
+    "ゲンガー",
+    "ガオガエン",
+    "ゴリランダー",
+    "アシレーヌ",
+    "ジャラランガ",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/kato_shohei/status/2137468577032941982",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-120",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "120位",
+   "sub": "1796",
+   "title": "かげとら",
+   "who": "@ShadowTiger2902",
+   "mons": [
+    "リキキリン",
+    "ガルーラ",
+    "シャリタツ",
+    "ヘイラッシャ",
+    "コータス",
+    "ニンフィア"
+   ],
+   "url": "https://x.com/ShadowTiger2902/status/2137413022549528622",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-123",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "123位",
+   "sub": "1796",
+   "title": "PRAGE",
+   "who": "@Rosenkreutz_VGC",
+   "mons": [
+    "カイリュー",
+    "イダイトウ♂",
+    "オオニューラ",
+    "ドドゲザン",
+    "アシレーヌ",
+    "ガブリアス"
+   ],
+   "url": "https://x.com/Rosenkreutz_VGC/status/2137415666416423122",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-128",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "128位",
+   "sub": "1795",
+   "title": "ほそや",
+   "who": "@genmuPCG",
+   "mons": [
+    "ボーマンダ",
+    "オオニューラ",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "ゴリランダー",
+    "ガオガエン"
+   ],
+   "url": "https://x.com/genmuPCG/status/2137468815210664407",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-130",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "130位",
+   "sub": "1795",
+   "title": "COM*",
+   "who": "@com_maipm",
+   "mons": [
+    "オオニューラ",
+    "サーナイト",
+    "イエッサン♀",
+    "グレンアルマ",
+    "カメックス",
+    "ヤバソチャ"
+   ],
+   "url": "https://x.com/com_maipm/status/2137500935962399177",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-133",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "133位",
+   "sub": "1795",
+   "title": "デスニート",
+   "who": "@DEATH_NEET_VGC",
+   "mons": [
+    "オオニューラ",
+    "ミロカロス",
+    "グレンアルマ",
+    "イエッサン♀",
+    "サーナイト",
+    "ジジーロン"
+   ],
+   "url": "https://x.com/DEATH_NEET_VGC/status/2137459015869517890",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-134",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "134位",
+   "sub": "1795",
+   "title": "Olivia",
+   "who": "@aboxoftimbits",
+   "mons": [
+    "ウルガモス",
+    "オオニューラ",
+    "ドドゲザン",
+    "ユキメノコ",
+    "イダイトウ♂",
+    "ボーマンダ"
+   ],
+   "url": "https://x.com/aboxoftimbits/status/2137444261985464744",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-138",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "138位",
+   "sub": "1794",
+   "title": "白阿",
+   "who": "@kreide1119",
+   "mons": [
+    "リキキリン",
+    "ドドゲザン",
+    "ゴリランダー",
+    "ガオガエン",
+    "ケケンカニ",
+    "バクーダ"
+   ],
+   "url": "https://x.com/kreide1119/status/2137417332553334832",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-142",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "142位",
+   "sub": "1794",
+   "title": "カトレア",
+   "who": "@Katreapoke",
+   "mons": [
+    "ブリジュラス",
+    "イダイトウ♂",
+    "クレッフィ",
+    "ニンフィア",
+    "カイリュー",
+    "フシギバナ"
+   ],
+   "url": "https://x.com/Katreapoke/status/2137464428027400348",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-145",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "145位",
+   "sub": "1794",
+   "title": "パラつじ",
+   "who": "@HTJUTsCu7rX3brj",
+   "mons": [
+    "エルフーン",
+    "レジドラゴ",
+    "リザードン",
+    "ボーマンダ",
+    "オオニューラ",
+    "イダイトウ♂"
+   ],
+   "url": "https://x.com/HTJUTsCu7rX3brj/status/2137432192070631912",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-150",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "150位",
+   "sub": "1793",
+   "title": "だいすけ",
+   "who": "@DN51840610",
+   "mons": [
+    "エルフーン",
+    "ヒードラン",
+    "イダイトウ♂",
+    "フラエッテ",
+    "ガブリアス",
+    "ユキメノコ"
+   ],
+   "url": "https://x.com/DN51840610/status/2137448075010683306",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-153",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "153位",
+   "sub": "1793",
+   "title": "ピカソ",
+   "who": "@pikaso_poke",
+   "mons": [
+    "バンギラス",
+    "ドリュウズ",
+    "ヤバソチャ",
+    "グライオン",
+    "ミロカロス",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/pikaso_poke/status/2137472653674135744",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-156",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "156位",
+   "sub": "1793",
+   "title": "ベルモット",
+   "who": "@Berumotto565651",
+   "mons": [
+    "ボーマンダ",
+    "ブリジュラス",
+    "オオニューラ",
+    "イダイトウ♂",
+    "アシレーヌ",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/Berumotto565651/status/2137457242857435622",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-157",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "157位",
+   "sub": "1793",
+   "title": "ちゃぐま",
+   "who": "@chaguma_poke90",
+   "mons": [
+    "フラエッテ",
+    "ゴリランダー",
+    "ガオガエン",
+    "イエッサン♀",
+    "イダイトウ♂",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/chaguma_poke90/status/2137412319848317174",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-158",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "158位",
+   "sub": "1793",
+   "title": "南ぷりずむ",
+   "who": "@prism4763",
+   "mons": [
+    "カイリュー",
+    "ドドゲザン",
+    "イダイトウ♂",
+    "オオニューラ",
+    "リキキリン",
+    "リザードン"
+   ],
+   "url": "https://x.com/prism4763/status/2137443994363899916",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-159",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "159位",
+   "sub": "1793",
+   "title": "KI",
+   "who": "@Aisia32",
+   "mons": [
+    "マフォクシー",
+    "イダイトウ♂",
+    "レジドラゴ",
+    "オオニューラ",
+    "クチート",
+    "リキキリン"
+   ],
+   "url": "https://x.com/Aisia32/status/2137474682698006741",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-164",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "164位",
+   "sub": "1792",
+   "title": "4c",
+   "who": "@4cr0ssthe1ine",
+   "mons": [
+    "マフォクシー",
+    "ガブリアス",
+    "ゴリランダー",
+    "アシレーヌ",
+    "オオニューラ",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/4cr0ssthe1ine/status/2139000275939803270",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-165",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "165位",
+   "sub": "1792",
+   "title": "Mitsu",
+   "who": "@Etsukocccc",
+   "mons": [
+    "ヘイラッシャ",
+    "マフォクシー",
+    "ドドゲザン",
+    "シャリタツ",
+    "ニンフィア",
+    "オオニューラ"
+   ],
+   "url": "https://x.com/Etsukocccc/status/2137476875413012639",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-168",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "168位",
+   "sub": "1792",
+   "title": "こーひーぷりん",
+   "who": "@coffeepudding_2",
+   "mons": [
+    "リザードン",
+    "フシギバナ",
+    "サーフゴー",
+    "ペリッパー",
+    "ブリジュラス",
+    "オーロンゲ"
+   ],
+   "url": "https://x.com/coffeepudding_2/status/2137431713286701439",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-170",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "170位",
+   "sub": "1792",
+   "title": "おちゃ",
+   "who": "@Ocha8823",
+   "mons": [
+    "ガブリアス",
+    "リザードン",
+    "ニョロトノ",
+    "グソクムシャ",
+    "オーロンゲ",
+    "ブリジュラス"
+   ],
+   "url": "https://x.com/Ocha8823/status/2137413020381008235",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-171",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "171位",
+   "sub": "1791",
+   "title": "RYO",
+   "who": "@ryo_041589",
+   "mons": [
+    "グソクムシャ",
+    "カイリュー",
+    "ブリジュラス",
+    "オオニューラ",
+    "ペリッパー",
+    "イダイトウ♂"
+   ],
+   "url": "https://x.com/ryo_041589/status/2137431348340277454",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-175",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "175位",
+   "sub": "1791",
+   "title": "レン",
+   "who": "@LonPhop",
+   "mons": [
+    "ボーマンダ",
+    "オオニューラ",
+    "ブリジュラス",
+    "イダイトウ♂",
+    "アシレーヌ",
+    "ドドゲザン"
+   ],
+   "url": "https://x.com/LonPhop/status/2137514327288819768",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-176",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "176位",
+   "sub": "1791",
+   "title": "だいご",
+   "who": "@hurakuta",
+   "mons": [
+    "メタグロス",
+    "レジドラゴ",
+    "イッカネズミ",
+    "イダイトウ♂",
+    "メガニウム",
+    "レジエレキ"
+   ],
+   "url": "https://x.com/hurakuta/status/2137431601307160618",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-183",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "183位",
+   "sub": "1790",
+   "title": "まるうぇあ",
+   "who": "@rna1war3_poke",
+   "mons": [
+    "リザードン",
+    "メタグロス",
+    "レジドラゴ",
+    "グレンアルマ",
+    "オオニューラ",
+    "イエッサン♀"
+   ],
+   "url": "https://x.com/rna1war3_poke/status/2137474977150710029",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-189",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "189位",
+   "sub": "1790",
+   "title": "猪狩",
+   "who": "@ikari_poke",
+   "mons": [
+    "フラエッテ",
+    "ガオガエン",
+    "ヤバソチャ",
+    "ガブリアス",
+    "イエッサン♂",
+    "レジエレキ"
+   ],
+   "url": "https://x.com/ikari_poke/status/2137433948783612104",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-193",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "193位",
+   "sub": "1790",
+   "title": "ももかわ",
+   "who": "@Momokawa1002",
+   "mons": [
+    "バンギラス",
+    "ボーマンダ",
+    "ドリュウズ",
+    "オオニューラ",
+    "ヘイラッシャ",
+    "ヤバソチャ"
+   ],
+   "url": "https://x.com/Momokawa1002/status/2137413411453665745",
+   "src": "X（リバティノート掲載）"
+  },
+  {
+   "id": "d-gc3-22",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "22位",
+   "sub": "1815",
+   "title": "オトスパス入りバンギラス＆ドリュウズ構築",
+   "who": "ハクシュウ",
+   "mons": [
+    "オオニューラ",
+    "オトスパス",
+    "サーフゴー",
+    "*バンギラス",
+    "ドリュウズ",
+    "*ボーマンダ"
+   ],
+   "url": "https://note.com/hakushu_t/n/n56cc1ed6fd33",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-38",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "38位",
+   "sub": "1808",
+   "title": "帰ってきた！俺たちのキルルアニマルパレード",
+   "who": "キルル",
+   "mons": [
+    "オオニューラ",
+    "ボーマンダ",
+    "マリルリ",
+    "ドドゲザン",
+    "カイリュー",
+    "リザードン"
+   ],
+   "url": "https://note.com/laty/n/nb5b6e91a63c5",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-47",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "47位",
+   "sub": "1806",
+   "title": "リザードンスタン＆パルデアから来たカイリュー",
+   "who": "Ishidai",
+   "mons": [
+    "カイリュー",
+    "オオニューラ",
+    "ドドゲザン",
+    "*リザードンY",
+    "ガブリアス",
+    "アシレーヌ"
+   ],
+   "url": "https://note.com/serene_mink3663/n/n1df77055e051",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-74",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "74位",
+   "sub": "1801",
+   "title": "対面リザムクホ",
+   "who": "Online",
+   "mons": [
+    "*ムクホーク",
+    "*リザードンY",
+    "キラフロル",
+    "エルフーン",
+    "イダイトウ♂",
+    "ガブリアス"
+   ],
+   "url": "https://note.com/online_poke/n/n3c35d76fdde5",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-83",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "83位",
+   "sub": "1800",
+   "title": "キリンKBSガチトリル",
+   "who": "かつみ",
+   "mons": [
+    "リザードン",
+    "エルフーン",
+    "オオニューラ",
+    "ドドゲザン",
+    "イダイトウ♂",
+    "リキキリン"
+   ],
+   "url": "https://note.com/catmevgc/n/n5a2ff0adb056",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-89",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "89位",
+   "sub": "1799",
+   "title": "グローバルチャレンジⅢ予選抜け構築",
+   "who": "とり。",
+   "mons": [
+    "フラエッテ",
+    "ガオガエン",
+    "ゴリランダー",
+    "ボーマンダ",
+    "オオニューラ",
+    "グレンアルマ"
+   ],
+   "url": "https://note.com/fakekotori/n/n7a45d0958698",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-91",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "91位",
+   "sub": "1799",
+   "title": "メガサーナイトガチトリル",
+   "who": "じぇらーる",
+   "mons": [
+    "リキキリン",
+    "ミロカロス",
+    "ガオガエン",
+    "イエッサン♀",
+    "*サーナイト",
+    "コータス"
+   ],
+   "url": "https://note.com/jeraru1105/n/n32bb9709a1ad",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-95",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "95位",
+   "sub": "1798",
+   "title": "晴雷轟地マンダスタン",
+   "who": "Resu",
+   "mons": [
+    "リザードン",
+    "ヒードラン",
+    "ボーマンダ",
+    "ニンフィア",
+    "レジエレキ",
+    "ガブリアス"
+   ],
+   "url": "https://note.com/resu976/n/n3b02627295ca",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-105",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "105位",
+   "sub": "1797",
+   "title": "ボーマンダ＆リザードンBig6",
+   "who": "てんてい",
+   "mons": [
+    "ガブリアス",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "エルフーン",
+    "ボーマンダ",
+    "リザードン"
+   ],
+   "url": "https://note.com/tasty_elk922/n/nf7adc679b66e",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-122",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "122位",
+   "sub": "1796",
+   "title": "メガサーナイト+サイコシードトリックルームイエッサン",
+   "who": "グリーン",
+   "mons": [
+    "*ボーマンダ",
+    "オオニューラ",
+    "ドドゲザン",
+    "イダイトウ♂",
+    "*サーナイト",
+    "イエッサン♀"
+   ],
+   "url": "https://note.com/joyful_abelia998/n/ndf5f2880d2d7",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-127",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "127位",
+   "sub": "1795",
+   "title": "クリスマスイブから組み始めた雨グソクムシャ",
+   "who": "うえすと",
+   "mons": [
+    "カイリュー",
+    "ペリッパー",
+    "ヤミラミ",
+    "ラグラージ",
+    "ブリジュラス",
+    "グソクムシャ"
+   ],
+   "url": "https://note.com/westgleen/n/n1f7e29042ada",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-135",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "135位",
+   "sub": "1795",
+   "title": "ゲンガー+御三家サイクル滅び",
+   "who": "アラニン",
+   "mons": [
+    "*ゲンガー",
+    "ゴリランダー",
+    "ガオガエン",
+    "アシレーヌ",
+    "オオニューラ",
+    "ライチュウ"
+   ],
+   "url": "https://note.com/alaninepoke/n/ne08d462a7013",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-136",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "136位",
+   "sub": "1795",
+   "title": "バシャーモ入りメタビート",
+   "who": "としお",
+   "mons": [
+    "*ボーマンダ",
+    "ニンフィア",
+    "ドドゲザン",
+    "イダイトウ♂",
+    "*ライチュウY",
+    "バシャーモ"
+   ],
+   "url": "https://note.com/toshio_hama/n/n744b17547dc7",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-144",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "144位",
+   "sub": "1794",
+   "title": "雨ブリグソク",
+   "who": "ナルサス",
+   "mons": [
+    "ペリッパー",
+    "ブリジュラス",
+    "イダイトウ♀",
+    "ヤバソチャ",
+    "*グソクムシャ",
+    "カイリュー"
+   ],
+   "url": "https://note.com/mel_555_dw/n/n7454fa3e4e81",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-182",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "182位",
+   "sub": "1790",
+   "title": "鉄球オオニューラトリル",
+   "who": "とっとり",
+   "mons": [
+    "リザードン",
+    "ガブリアス",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "オオニューラ",
+    "リキキリン"
+   ],
+   "url": "https://note.com/tottori2323/n/nbe9613f4c9c0",
+   "src": "note"
+  },
+  {
+   "id": "d-gc3-192",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "192位",
+   "sub": "1790",
+   "title": "トリックルームの王ヤドキング",
+   "who": "かめっと♪",
+   "mons": [
+    "イッカネズミ",
+    "エルレイド",
+    "ヤドキング",
+    "ジジーロン",
+    "*グソクムシャ",
+    "イダイトウ♂"
+   ],
+   "url": "https://kamesuke1120.hatenablog.com/entry/2026/12/29/114155",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "d-gc3-6",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "6位",
+   "sub": "1840",
+   "title": "Nemanja Sandic",
+   "who": "Nemanja Sandic（ドイツ）",
+   "mons": [
+    "ヘイラッシャ",
+    "サーナイト",
+    "イエッサン♀",
+    "グレンアルマ",
+    "シャリタツ",
+    "オオニューラ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-12",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "12位",
+   "sub": "1827",
+   "title": "メガボーマンダ",
+   "who": "Jannik Koch（ドイツ）",
+   "mons": [
+    "ドドゲザン",
+    "ゴリランダー",
+    "ヒードラン",
+    "アシレーヌ",
+    "*ボーマンダ",
+    "オオニューラ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-13",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "13位",
+   "sub": "1827",
+   "title": "メガユキメノコ＋メガライチュウY",
+   "who": "William Raes（ベルギー）",
+   "mons": [
+    "ブリジュラス",
+    "ゴリランダー",
+    "*ユキメノコ",
+    "イダイトウ♂",
+    "ドドゲザン",
+    "*ライチュウY"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-20",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "20位",
+   "sub": "1821",
+   "title": "メガライチュウY＋メガムクホーク",
+   "who": "Adam Cherfaoui（フランス）",
+   "mons": [
+    "*ライチュウY",
+    "*ムクホーク",
+    "アシレーヌ",
+    "ゴリランダー",
+    "サーフゴー",
+    "ヒスイウインディ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-28",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "28位",
+   "sub": "1811",
+   "title": "メガライチュウY＋メガフラエッテ",
+   "who": "Luis Gutiérrez（メキシコ）",
+   "mons": [
+    "レジロック",
+    "*ライチュウY",
+    "イダイトウ♂",
+    "ゴリランダー",
+    "ガオガエン",
+    "*フラエッテ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-31",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "31位",
+   "sub": "1811",
+   "title": "Kynan Campbell",
+   "who": "Kynan Campbell（シンガポール）",
+   "mons": [
+    "ボーマンダ",
+    "ライチュウ",
+    "ドドゲザン",
+    "オオニューラ",
+    "イダイトウ♂",
+    "アシレーヌ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-37",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "37位",
+   "sub": "1809",
+   "title": "メガサーナイト＋メガボーマンダ",
+   "who": "Michael Kelsch（ドイツ）",
+   "mons": [
+    "グレンアルマ",
+    "イエッサン♀",
+    "オオニューラ",
+    "*サーナイト",
+    "*ボーマンダ",
+    "ミロカロス"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-56",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "56位",
+   "sub": "1804",
+   "title": "メガカイリュー＋メガハッサム",
+   "who": "Naoya Osumi",
+   "mons": [
+    "*カイリュー",
+    "ブリジュラス",
+    "ペリッパー",
+    "イダイトウ♂",
+    "*ハッサム",
+    "オオニューラ"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "d-gc3-63",
+   "fmt": "double",
+   "kind": "tourney",
+   "grp": "グローバルチャレンジ2027 Ⅲ（公式オンライン・12/25-28）",
+   "date": "2026-12-25",
+   "dateEnd": "2026-12-28",
+   "place": "63位",
+   "sub": "1802",
+   "title": "メガムクホーク",
+   "who": "Wa",
+   "mons": [
+    "エルフーン",
+    "*ムクホーク",
+    "ヤバソチャ",
+    "コノヨザル",
+    "メタグロス",
+    "イダイトウ♂"
+   ],
+   "url": "https://victoryroad.pro/2027-global-challenge-iii/",
+   "src": "Victory Road"
+  },
+  {
+   "id": "s-mcs2612-1",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "1位",
+   "sub": "1894",
+   "title": "柔靭サイクル",
+   "who": "うわっきー",
+   "mons": [
+    "グライオン",
+    "ドヒドイデ",
+    "ブラッキー",
+    "*ボーマンダ",
+    "ギルガルド",
+    "*フラエッテ"
+   ],
+   "url": "https://mega-salamance.hatenablog.com/entry/2026/12/21/202153",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "s-mcs2612-3",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "3位",
+   "sub": "1875",
+   "title": "カバルカリザX",
+   "who": "せっきー",
+   "mons": [
+    "*ルカリオZ",
+    "*リザードンX",
+    "カバルドン",
+    "ラティオス",
+    "マスカーニャ",
+    "アシレーヌ"
+   ],
+   "url": "https://pkmn-ys1224.hatenablog.com/entry/2026/12/21/221209",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "s-mcs2612-36",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "36位",
+   "sub": "1804",
+   "title": "絆変化ゲッコウガ入り御三家統一",
+   "who": "バイトぽけ",
+   "mons": [
+    "*バシャーモ",
+    "ゲッコウガ（きずなへんげ）",
+    "エンペルト",
+    "ゴリランダー",
+    "ラウドボーン",
+    "*メガニウム"
+   ],
+   "url": "https://baitopoke.hatenablog.com/entry/2026/12/27/120000",
+   "src": "はてなブログ"
+  },
+  {
+   "id": "s-mcs2612-84",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "84位",
+   "sub": "1791",
+   "title": "ラティグソクドラン",
+   "who": "あっくんパパ",
+   "mons": [
+    "ラティオス",
+    "グソクムシャ",
+    "ヒードラン",
+    "イダイトウ",
+    "（他2体は記事参照）"
+   ],
+   "url": "https://pokesol.app/u/yamakazu1130/articles/e3a8b1dc50e2c487",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-163",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "163位",
+   "sub": "1754",
+   "title": "メガガブリアスZ＋メガメタグロス",
+   "who": "ルルカ",
+   "mons": [
+    "*ガブリアスZ",
+    "ブリジュラス",
+    "ヒスイダイケンキ",
+    "ミミッキュ",
+    "*メタグロス",
+    "ヒートロトム"
+   ],
+   "url": "https://pokesol.app/u/luka_pokemon/articles/e155b88fec84d365",
+   "src": "ポケノート"
+  },
+  {
+   "id": "s-mcs2612-321",
+   "fmt": "single",
+   "kind": "tourney",
+   "grp": "マンスリーチャレンジ 2026.12（シングル公式大会）",
+   "date": "2026-12-18",
+   "dateEnd": "2026-12-21",
+   "place": "321位",
+   "title": "多忙な方へのピクシー構築",
+   "who": "pha_renkon",
+   "mons": [
+    "ペンドラー",
+    "ブラッキー",
+    "*ピクシー",
+    "*ゲンガー",
+    "グライオン",
+    "ヘイラッシャ"
+   ],
+   "url": "https://pokesol.app/u/pha_renkon/articles/2e3ea2d86376013f",
+   "src": "ポケノート"
   }
  ]
 }
