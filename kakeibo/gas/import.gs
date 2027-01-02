@@ -13,6 +13,7 @@ const KI = {
   LEDGER: '取込明細', HISTORY: '取込履歴', RULES: '店名ルール', CARDS: 'カード設定',
   ORDERS: 'Amazon注文', FIXED: '固定費確認表', MASTER: '費目マスタ',
   NO_CARD: '（カード以外）', FIRST: 3,
+  HAND: ['現金', 'paypay', 'ポイント', '銀行引落', '交通系IC'], // 手入力で使う決済方法
   HEAD: {
     '取込明細': ['取込ID', '取込日時', '月シート', '利用日', 'カード名', '支払者', '元の店名', '金額', '詳細', '中分類', '区分', '状態', 'Claude詳細', 'Claude中分類', 'Claudeメモ'],
     '取込履歴': ['取込日時', 'カード名', '支払者', 'ファイル名', '追加件数', '追加金額', '重複など', '要確認'],
@@ -31,6 +32,8 @@ function kakeiboImport(body) {
     case 'reviewSave': return kiLocked_(() => kiReviewSave_(body));
     case 'reviewDone': return kiLocked_(() => kiReviewDone_(body));
     case 'addEntry': return kiLocked_(() => kiAddEntry_(body));
+    case 'updateEntry': return kiLocked_(() => kiUpdateEntry_(body));
+    case 'deleteEntry': return kiLocked_(() => kiDeleteEntry_(body));
     default: return null;
   }
 }
@@ -261,8 +264,8 @@ function kiInfo_(body) {
   const sh = /^\d{6}$/.test(String(body.ym || '')) ? kiSs_().getSheetByName(String(body.ym)) : null;
   if (sh && /未計上の契約/.test(String(sh.getRange('L56').getValue()))) missing = String(sh.getRange('M56').getValue()).split('、').filter(Boolean);
   return {
-    ok: true, features: { import: true }, cards: kiCards_(), missing: missing,
-    methods: ['現金', 'paypay', 'ポイント', '銀行引落', '交通系IC'],
+    ok: true, features: { import: true, edit: true }, cards: kiCards_(), missing: missing,
+    methods: KI.HAND,
     review: ledger.filter(x => x.state === '要確認' || x.state === 'Claude推定')
       .map(x => ({ id: x.id, ym: x.ym, date: x.date, card: x.card, payer: x.payer, shop: x.shop, amount: x.amount, detail: x.detail, mid: x.mid, kind: x.kind, state: x.state, note: x.note })),
   };
@@ -333,16 +336,53 @@ function kiFireClaude_(count) {
 }
 
 /* ---------- 現金など手入力 ---------- */
-function kiAddEntry_(body) {
+function kiEntry_(body) {
   const amount = Number(body.amount), detail = String(body.detail || '').trim();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(body.date))) throw new Error('日付を入れてください');
-  if (!['現金', 'paypay', 'ポイント', '銀行引落', '交通系IC'].includes(body.method)) throw new Error('決済方法を選んでください');
+  if (!KI.HAND.includes(body.method)) throw new Error('決済方法を選んでください');
   if (!kiMids_().has(body.mid)) throw new Error('分類を選んでください');
   if (!detail || !Number.isInteger(amount) || amount <= 0 || !body.payer) throw new Error('入力内容を確認してください');
-  const ym = kiYm_(body.date), m = kiMonth_(ym);
+  return { date: body.date, kind: body.kind || '変動費', payer: body.payer, mid: body.mid, detail: detail, amount: amount, method: body.method, card: KI.NO_CARD };
+}
+function kiEntryMonth_(ym) {
+  const m = kiMonth_(ym);
   if (!m) throw new Error(ym + 'のシートがありません');
-  const r = kiWriteMonth_(m, [{ date: body.date, kind: body.kind || '変動費', payer: body.payer, mid: body.mid, detail: detail, amount: amount, method: body.method, card: KI.NO_CARD }]);
-  return { ok: true, added: { ym: ym, r: r[0] } };
+  return m;
+}
+function kiAddEntry_(body) {
+  const e = kiEntry_(body), ym = kiYm_(e.date);
+  return { ok: true, added: { ym: ym, r: kiWriteMonth_(kiEntryMonth_(ym), [e])[0] } };
+}
+/** 画面で見ていた行（was）が、いまもシートの同じ場所にあるか確かめる。カード払いは取込の記録とずれるので対象外 */
+function kiFindHand_(was) {
+  const m = kiEntryMonth_(String(was && was.ym)), x = m.rows.find(v => v.r === Number(was.r));
+  const same = k => String(x[k]).trim() === String(was[k]).trim();   // 画面側は前後の空白を除いた値を持っている
+  if (!x || x.amount !== Number(was.amount) || !['date', 'detail', 'payer', 'mid', 'method'].every(same))
+    throw new Error('シート側の内容が変わっています。再読み込みしてからやり直してください');
+  if (!KI.HAND.includes(x.method) || (x.card && x.card !== KI.NO_CARD)) throw new Error('カード払いの明細はここでは変更できません');
+  return { m: m, r: x.r };
+}
+/** E列（大分類の数式）と右側の集計は残す */
+function kiClearRow_(hit) {
+  hit.m.sh.getRange(hit.r, 2, 1, 3).clearContent();
+  hit.m.sh.getRange(hit.r, 6, 1, 5).clearContent();
+}
+function kiUpdateEntry_(body) {
+  const e = kiEntry_(body), hit = kiFindHand_(body.was), ym = kiYm_(e.date);
+  if (ym === String(body.was.ym)) {
+    hit.m.sh.getRange(hit.r, 2, 1, 3).setValues([[kiDate_(e.date), e.kind, e.payer]]);
+    hit.m.sh.getRange(hit.r, 6, 1, 5).setValues([[e.mid, kiText_(e.detail), e.amount, e.method, e.card]]);
+    return { ok: true, updated: { ym: ym, r: hit.r } };
+  }
+  if (ym < FIRST_MONTH) throw new Error('その月はサイトに表示されないため、移せません');
+  // 別の月に変えたとき。先に移動先へ書き、書けてから元の行を空にする
+  const r = kiWriteMonth_(kiEntryMonth_(ym), [e])[0];
+  kiClearRow_(hit);
+  return { ok: true, updated: { ym: ym, r: r } };
+}
+function kiDeleteEntry_(body) {
+  kiClearRow_(kiFindHand_(body.was));
+  return { ok: true };
 }
 
 /* ---------- 固定費 ---------- */
