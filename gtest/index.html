@@ -118,7 +118,12 @@ details.q summary b{font-size:18px;line-height:1.5}
 details.q>div{padding:0 0 14px 36px}
 details.q>div p+p{margin-top:8px}
 #find{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:8px 14px;background:var(--sf);font-size:16px;margin:12px 0 4px}
-textarea{width:100%;min-height:90px;border:1.5px solid var(--line);border-radius:10px;background:var(--sf);padding:10px;font-size:16px;margin-block:10px}
+#code{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--sf);padding:10px;font-size:16px;margin-block:10px}
+.sync{display:inline-flex;align-items:center;gap:7px;border:1px solid #ffffff66;background:none;color:#fff;border-radius:10px;min-height:44px;padding:4px 12px;font-size:14px}
+.sync i{width:9px;height:9px;border-radius:50%;background:#fff;opacity:.5}
+.sync[data-s=ok] i{background:#7fe0ab;opacity:1}.sync[data-s=err] i{background:#ffd15c;opacity:1}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qr{display:block;width:min(240px,70vw);margin:14px auto;background:#fff;border-radius:10px}
 /* 日程 */
 .day{border-top:1px solid var(--line);padding:14px 0 4px}
 .day.now{border:2px solid var(--red);border-radius:12px;padding:12px 14px 4px;margin-block:10px}
@@ -132,7 +137,7 @@ ul{margin:8px 0;padding-left:1.3em}li+li{margin-top:6px}
 </head>
 <body>
 <header id='top'><div class='in'>
-  <a href='../'>← まとめサイト</a>
+  <div class='hd'><a href='../'>← まとめサイト</a><button class='sync' id='sync' data-s='off'><i></i><span>同期オフ</span></button></div>
   <div class='cd'><div><h1>G検定 一問一答</h1><p>1月16日（土）13:00 開始</p></div><div class='days' id='days'></div></div>
 </div></header>
 <main class='in' id='app'><p>問題を読み込んでいます…</p></main>
@@ -147,8 +152,9 @@ ul{margin:8px 0;padding-left:1.3em}li+li{margin-top:6px}
 <script>
 {
 /* 問題は questions.json（a[0] が正解、p＝テキストのページ、b＝問題集の［問題ページ, 解答ページ, 番号］）。
-   記録は端末の localStorage（KEY）だけに保存する。 */
-const KEY='gtest.v1', EXAM='2027-01-16', LAST=397;
+   記録は端末の localStorage（KEY）に置き、同期中は ENDPOINT の Apps Script（スプレッドシート「G検定の記録」に付属）にも送る。
+   D＝この端末が付けた記録、R＝ほかの端末の記録、S＝合算した表示用。各端末は D だけを書くので、同時に使っても消えない。 */
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzuuW312bZCzNoNw6Z192m9rfj2rpgF2e7wQnNxXLyrM_aeAm6f7VckvVdBMIYvl40vzg/exec', KEY='gtest.v2', OLD='gtest.v1', EXAM='2027-01-16', LAST=397;
 const CH=['','人工知能とは','人工知能をめぐる動向','機械学習の概要','ディープラーニングの概要','ディープラーニングの要素技術','ディープラーニングの応用例','AIの社会実装に向けて','数理・統計','法律と契約','AI倫理・ガバナンス'];
 /* 日程。c：章の未回答を解く、m：まとめて始めるモード */
 const PLAN=[
@@ -173,11 +179,58 @@ const day=(t=Date.now())=>new Date(t+9*36e5).toISOString().slice(0,10), utc=s=>D
 const gap=(a,b)=>Math.round((utc(b)-utc(a))/864e5), md=s=>`${+s.slice(5,7)}/${+s.slice(8)}（${'日月火水木金土'[new Date(utc(s)).getUTCDay()]}）`;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const pct=(a,b)=>b?Math.round(a/b*100):0;
-const blank=()=>({r:{},star:{},done:{},page:310,days:{},ex:[],ses:null});
-let S=blank(), Q=[], M={}, tab='home', F={c:[],st:'all',n:20,ord:'rand'}, L={st:'all',c:0,q:'',n:40}, clock=0, saved=true;
-try{ const o=JSON.parse(localStorage.getItem(KEY)); if(o&&o.r) S={...blank(),...o}; }catch(e){}
-const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(S)); saved=true; }catch(e){ if(saved) say('この端末に記録を保存できません'); saved=false; } };
-let mt; const say=t=>{ $('#msg').textContent=t; $('#msg').hidden=false; clearTimeout(mt); mt=setTimeout(()=>$('#msg').hidden=true,2600); };
+const fresh=(z=0)=>({r:{},star:{},done:{},page:[310,0],days:{},ex:[],z});
+const rnd=(n,a)=>[...crypto.getRandomValues(new Uint32Array(n))].map(x=>a[x%a.length]).join('');
+let D=fresh(), R={}, KEYC='', DEV='', DIRTY=false, S={ses:null}, Q=[], M={}, tab='home', F={c:[],st:'all',n:20,ord:'rand'}, L={st:'all',c:0,q:'',n:40}, clock=0, saved=true;
+/* 全端末の記録を合わせる。回数は合計、正誤は最後に答えた端末、★・チェック・ページは新しい方 */
+const view=()=>{ const z=Math.max(D.z,...Object.values(R).map(d=>d.z)); if(z>D.z){ D=fresh(z); DIRTY=true; }
+  const ds=[D,...Object.values(R).filter(d=>d.z===z)], o={r:{},star:{},done:{},days:{},ex:[],page:310,ses:S.ses}, at={}, seen={}, xs={}; let pt=-1;
+  for(const d of ds){
+    for(const k in d.r){ const r=d.r[k], m=o.r[k]; if(!m){ o.r[k]={...r}; continue; } if(m.t===r.t){ m.n=Math.max(m.n,r.n); m.o=Math.max(m.o,r.o); } else { m.n+=r.n; m.o+=r.o; if(r.t>m.t){ m.l=r.l; m.t=r.t; } } }
+    for(const f of ['star','done']) for(const k in d[f]){ const [v,t]=d[f][k], a=f+k; if(!(at[a]>t)){ at[a]=t; if(v) o[f][k]=1; else delete o[f][k]; } }
+    for(const k in d.days) o.days[k]=(o.days[k]||0)+d.days[k];
+    for(const e of d.ex) if(!xs[e.t]){ xs[e.t]=1; o.ex.push(e); }
+    if(d.page[1]>pt){ pt=d.page[1]; o.page=d.page[0]; } }
+  o.ex.sort((a,b)=>a.t-b.t); S=o; };
+/* 保存先や古い形式から読んだ記録を、決まった形だけに整える */
+const clean=d=>{ const o=fresh(), num=v=>Number.isFinite(v)&&v>=0?v:0, P=/^\d{4}-\d\d-\d\d$/; if(!d||typeof d!=='object') return o; o.z=num(d.z);
+  for(const k in d.r||{}) if(M[k]&&d.r[k]){ const r=d.r[k]; o.r[k]={n:num(r.n),o:num(r.o),l:r.l?1:0,t:num(r.t)}; }
+  for(const f of ['star','done']) for(const k in d[f]||{}) if(f==='star'?M[k]:/^\d{4}-\d\d-\d\d\/\d$/.test(k)){ const v=d[f][k]; o[f][k]=Array.isArray(v)?[v[0]?1:0,num(v[1])]:[v?1:0,1]; }
+  for(const k in d.days||{}) if(P.test(k)) o.days[k]=num(d.days[k]);
+  for(const e of Array.isArray(d.ex)?d.ex:[]) if(e&&P.test(e.d)) o.ex.push({d:e.d,name:String(e.name).slice(0,40),n:num(e.n),ok:num(e.ok),t:num(e.t)});
+  const p=Array.isArray(d.page)?d.page:[d.page,1]; if(p[0]>=1&&p[0]<=LAST) o.page=[Math.round(p[0]),num(p[1])]; return o; };
+const load=()=>{ let o=null, old=null; try{ o=JSON.parse(localStorage.getItem(KEY)); if(!o) old=JSON.parse(localStorage.getItem(OLD)); }catch(e){}
+  R={}; if(o&&o.D){ D=clean(o.D); for(const k in o.R||{}) R[k]=clean(o.R[k]); KEYC=/^[A-Za-z0-9]{24}$/.test(o.key)?o.key:''; DEV=o.dev; DIRTY=!!o.dirty; S.ses=o.ses||null; } else if(old&&old.r){ D=clean(old); S.ses=old.ses||null; DIRTY=true; }
+  if(!/^[a-z0-9]{12}$/.test(DEV||'')) DEV=rnd(12,'abcdefghijklmnopqrstuvwxyz0123456789'); view(); };
+const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify({D,R,key:KEYC,dev:DEV,dirty:DIRTY,ses:S.ses})); saved=true; }catch(e){ if(saved) say('この端末に記録を保存できません'); saved=false; } };
+/* 記録を変えたとき：合算し直して保存し、少し待ってから送る */
+let pushT; const touch=()=>{ DIRTY=true; view(); save(); clearTimeout(pushT); pushT=setTimeout(sync,3000); };
+const setv=(f,k,v)=>{ D[f][k]=[v?1:0,Date.now()]; touch(); };
+let busy=false, next=false, stat=['off','同期オフ'];
+const status=(a,b)=>{ stat=[a,b]; $('#sync').dataset.s=a; $('#sync span').textContent=b; const e=$('#sst'); if(e) e.textContent=b; };
+async function sync(keep){ if(!KEYC||!ENDPOINT) return status('off','同期オフ'); if(!Q.length) return; if(busy){ next=true; return; } busy=true; clearTimeout(pushT);
+  const key=KEYC, body={key,dev:DEV}, sent=DIRTY?JSON.stringify(D):''; if(sent) body.doc=D; let good=false;
+  try{ const r=await fetch(ENDPOINT,{method:'POST',body:JSON.stringify(body),keepalive:keep===true}), j=await r.json(); if(!j.ok) throw new Error(j.error);
+    if(key===KEYC){ const was=JSON.stringify(R), n={}; for(const k in j.docs) n[k]=clean(j.docs[k]); R=n; if(sent&&JSON.stringify(D)===sent) DIRTY=false; if(!j.known) DIRTY=true;
+      const z=D.z; view(); save(); status('ok','同期済み '+new Date().toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'})); good=true;
+      if((JSON.stringify(R)!==was||D.z!==z)&&$('#quiz').hidden&&!/INPUT/.test(document.activeElement?.tagName)) draw(); } }
+  catch(e){ status('err',navigator.onLine?'同期できません':'オフライン'); }
+  busy=false; if(next||(good&&DIRTY)){ next=false; clearTimeout(pushT); pushT=setTimeout(sync,1500); } }
+const join=k=>{ KEYC=k; R={}; DIRTY=true; save(); status('off','同期しています'); sync(); };
+const link=()=>location.origin+location.pathname+'#k='+KEYC;
+const codeOf=t=>(/(?:#k=|^)([A-Za-z0-9]{24})$/.exec(String(t).trim())||[])[1];
+const fromHash=()=>{ if(!location.hash.startsWith('#k=')) return; const k=codeOf(location.hash); history.replaceState(null,'',location.pathname); if(!k) return say('同期リンクが途中で切れています');
+  if(k===KEYC) return say('この端末はもうつながっています'); if(KEYC&&!confirm('この端末は別の同期コードにつながっています。切り替えますか？')) return; join(k); say('この端末をつなぎました'); };
+/* QRコード（バージョン5・誤り訂正L・バイトモード固定。106文字まで） */
+const qr=txt=>{ const N=37, b=[...new TextEncoder().encode(txt)]; if(b.length>106) return ''; let bits='0100'+b.length.toString(2).padStart(8,'0')+b.map(x=>x.toString(2).padStart(8,'0')).join('')+'0000'; bits=bits.padEnd(Math.ceil(bits.length/8)*8,'0'); const d=bits.match(/.{8}/g).map(x=>parseInt(x,2)); for(let i=0;d.length<108;i++) d.push(i%2?17:236);
+  const E=[],G=[]; for(let i=0,x=1;i<255;i++){E[i]=x;G[x]=i;x<<=1;if(x>255)x^=285} const mul=(a,c)=>a&&c?E[(G[a]+G[c])%255]:0; let g=[1]; for(let i=0;i<26;i++){const n=Array(g.length+1).fill(0);g.forEach((c,j)=>{n[j]^=c;n[j+1]^=mul(c,E[i])});g=n}
+  const e=[...d,...Array(26).fill(0)]; for(let i=0;i<108;i++){const c=e[i];if(c)g.forEach((v,j)=>e[i+j]^=mul(v,c))} const all=[...d,...e.slice(108)].map(x=>x.toString(2).padStart(8,'0')).join('')+'0000000';
+  const m=Array.from({length:N},()=>Array(N).fill(null)), set=(r,c,v)=>{if(r>=0&&c>=0&&r<N&&c<N)m[r][c]=v?1:0};
+  for(const [r,c] of [[0,0],[0,N-7],[N-7,0]]) for(let i=-1;i<8;i++) for(let j=-1;j<8;j++){const k=Math.max(Math.abs(i-3),Math.abs(j-3));set(r+i,c+j,k!==2&&k<4)}
+  for(let i=-2;i<3;i++) for(let j=-2;j<3;j++) set(30+i,30+j,Math.max(Math.abs(i),Math.abs(j))!==1); for(let i=8;i<N-8;i++){set(6,i,i%2===0);set(i,6,i%2===0)}
+  const fm='111011111000100'; /* L・マスク0 */ for(let i=0;i<15;i++){ const v=+fm[i]; if(i<6)set(8,i,v);else if(i<8)set(8,i+1,v);else if(i===8)set(7,8,v);else set(14-i,8,v); if(i<7)set(N-1-i,8,v);else set(8,N-15+i,v); } set(N-8,8,1);
+  let p=0,up=true; for(let c=N-1;c>0;c-=2){ if(c===6)c--; for(let i=0;i<N;i++){ const r=up?N-1-i:i; for(const x of [c,c-1]) if(m[r][x]===null){ m[r][x]=(+all[p++])^((r+x)%2===0?1:0); } } up=!up; }
+  return `<svg class='qr' viewBox='-4 -4 45 45' role='img' aria-label='同期リンクのQRコード' shape-rendering='crispEdges'><path fill='#000' d='${m.map((w,r)=>w.map((v,c)=>v?`M${c} ${r}h1v1h-1z`:'').join('')).join('')}'/></svg>`; };let mt; const say=t=>{ $('#msg').textContent=t; $('#msg').hidden=false; clearTimeout(mt); mt=setTimeout(()=>$('#msg').hidden=true,2600); };
 const st=q=>{ const r=S.r[q.id]; return !r?'new':r.l?'ok':'ng'; };
 const tally=a=>{ const t={ok:0,ng:0,new:0,n:a.length}; a.forEach(q=>t[st(q)]++); return t; };
 const of=(c,s)=>Q.filter(q=>(!c||!c.length||c.includes(q.c))&&(s==='all'||!s||(s==='star'?S.star[q.id]:st(q)===s)));
@@ -235,11 +288,14 @@ log(){
   <div class='pills'>${[['all','すべて'],['new','未回答'],['ng','不正解'],['ok','正解'],['star','★']].map(([v,l])=>`<button class='pill' data-ls='${v}' aria-pressed='${L.st===v}'>${l}</button>`).join('')}</div>
   ${L.c?`<p style='margin-top:10px'><button class='pill' data-lc='0'>${CH[L.c]} だけを表示中　解除</button></p>`:''}
   <input id='find' type='search' placeholder='言葉で探す（例：LSTM）' value='${esc(L.q)}' aria-label='問題を言葉で探す'><div id='rows'>${rows()}</div>
-  <h2>記録の引き継ぎ</h2><p>記録はこの端末のブラウザだけに保存されます。スマホとiPadなど、別の端末に移すときに使ってください。</p>
-  <textarea id='code' aria-label='引き継ぎコード' placeholder='別の端末でコピーしたコードを、ここに貼り付けます'></textarea>
-  <div class='two'><button class='btn' data-act='copy'>この端末の記録をコピー</button><button class='btn' data-act='paste'>貼り付けた記録を合わせる</button></div>
-  <p style='margin-top:10px'><button class='btn wide' data-act='reset'>この端末の記録をすべて消す</button></p>`;
-},
+  <h2 id='share'>端末の同期</h2>${KEYC?`<p>この端末は同期中です。状態：<b id='sst'>${esc(stat[1])}</b>${Object.keys(R).length?`（ほかに${Object.keys(R).length}台の記録あり）`:''}</p>
+  <p style='margin-top:10px'>別の端末をつなぐには、カメラで下のQRコードを読むか、同期リンクを送って開きます。端末ごとに1回だけです。</p>${qr(link())}
+  <div class='two'><button class='btn main' data-act='copy'>リンクをコピー</button><button class='btn' data-act='now'>今すぐ同期</button></div>
+  <p class='mut' style='margin-top:10px'>リンクを知っている人は、この記録を見て書き込めます。自分の端末にだけ送ってください。</p>
+  <p style='margin-top:10px'><button class='btn wide' data-act='leave'>この端末だけ同期をやめる</button></p>`:`<p>スマホ・iPad・PCの記録を1つにまとめます。最初の1台で「同期を始める」を押し、出てきたQRコードやリンクを、ほかの端末で開いてください。</p>
+  <p style='margin-top:12px'><button class='btn main wide' data-act='begin'>この端末で同期を始める</button></p>
+  <p style='margin-top:18px'><label for='code'>すでに始めている端末があるとき</label></p><input id='code' autocomplete='off' autocapitalize='off' spellcheck='false' placeholder='同期リンクを貼り付け' style='margin:6px 0 10px'><button class='btn wide' data-act='join'>つなぐ</button>`}
+  <p style='margin-top:26px'><button class='btn wide' data-act='reset'>${KEYC?'すべての端末の記録を消す':'記録をすべて消す'}</button></p>`;},
 plan(){
   const d=day();
   return `<h2 style='margin-top:0'>1月16日までの日程</h2><p>1/4までにテキストを読み終え、1/8までに一問一答を1周します。1/9から総仕上げと模試、1/12からは間違い直しだけに絞ります。</p>
@@ -269,7 +325,7 @@ const go=x=>{ const c=x.c, nm=c?'第'+c.join('・')+'章':'';
   if(x.m==='weak'){ const w=CH.slice(1).map((_,i)=>[i+1,tally(of([i+1]))]).filter(k=>k[1].ok+k[1].ng).sort((a,b)=>a[1].ok/(a[1].ok+a[1].ng)-b[1].ok/(b[1].ok+b[1].ng)).slice(0,3).map(k=>k[0]); if(!w.length) return say('先に問題を解くと、苦手な分野が分かります');
     return begin(mix([...mix(of(w,'ng')),...mix(of(w,'new')),...mix(of(w,'ok'))].slice(0,30)),'苦手な分野'); }
   let a=of(c,'new'); const re=!a.length; if(re) a=mix(of(c)); begin(a.slice(0,x.n||999),nm+(re?'（2周目）':'')); };
-const mark=(q,ok)=>{ const r=S.r[q.id]||{n:0,o:0}; r.n++; if(ok) r.o++; r.l=ok?1:0; r.t=Date.now(); S.r[q.id]=r; const d=day(); S.days[d]=(S.days[d]||0)+1; };
+const mark=(q,ok)=>{ const r=D.r[q.id]||{n:0,o:0}; r.n++; if(ok) r.o++; r.l=ok?1:0; r.t=Date.now(); D.r[q.id]=r; const d=day(); D.days[d]=(D.days[d]||0)+1; touch(); };
 const open=()=>{ const s=S.ses; if(s.exam&&!s.run){ s.run=Date.now(); save(); } $('#quiz').hidden=false; document.body.style.overflow='hidden'; clearInterval(clock); if(s.exam) clock=setInterval(tick,500); show(); };
 const left=s=>s.ms-(s.run?Date.now()-s.run:0);
 const pause=()=>{ const s=S.ses; if(s&&s.run){ s.ms=left(s); s.run=0; } save(); };
@@ -287,8 +343,8 @@ const show=()=>{ const s=S.ses, q=M[s.ids[s.i]], pm=s.pm[s.i], a=s.ans[s.i], rev
   if(rev) $('#res').scrollIntoView({block:'nearest'}); };
 const grid=()=>{ const s=S.ses; $('.qb').innerHTML=`<div class='in'><h3>回答の一覧</h3><p class='mut'>灰色は回答済み、枠の色が付いたものは見直しの印です。</p><div class='grid'>${s.ids.map((id,i)=>`<button data-j='${i}' class='${s.ans[i]!=null?'a':''} ${s.flag[id]?'f':''}' aria-label='問${i+1} ${s.ans[i]!=null?'回答済み':'未回答'}'>${i+1}</button>`).join('')}</div><p style='margin-top:16px'><button class='btn main wide' data-q='end'>採点する</button></p></div>`; };
 const finish=()=>{ const s=S.ses; clearInterval(clock); const qs=s.ids.map(i=>M[i]);
-  if(s.exam){ qs.forEach((q,i)=>{ if(s.ans[i]!=null) mark(q,s.ans[i]===0); }); S.ex.push({d:day(),name:s.name,n:qs.length,ok:s.ans.filter(a=>a===0).length,t:Date.now()}); }
-  S.ses=null; save();
+  if(s.exam){ qs.forEach((q,i)=>{ if(s.ans[i]!=null) mark(q,s.ans[i]===0); }); D.ex.push({d:day(),name:s.name,n:qs.length,ok:s.ans.filter(a=>a===0).length,t:Date.now()}); D.ex=D.ex.slice(-40); }
+  S.ses=null; if(s.exam) touch(); else save(); sync();
   const use=s.exam?qs.map((q,i)=>[q,s.ans[i]]):qs.map((q,i)=>[q,s.ans[i]]).filter(x=>x[1]!=null), ok=use.filter(x=>x[1]===0).length, bad=use.filter(x=>x[1]!==0);
   const by=CH.map((c,i)=>{const a=use.filter(x=>x[0].c===i);return a.length&&{c,i,n:a.length,ok:a.filter(x=>x[1]===0).length}}).filter(Boolean);
   again=bad.map(x=>x[0]);
@@ -298,28 +354,19 @@ const finish=()=>{ const s=S.ses; clearInterval(clock); const qs=s.ids.map(i=>M[
   <div class='qf'><div class='in'><button class='btn' data-q='close'>閉じる</button>${bad.length?`<button class='btn main' data-q='again'>間違えた${bad.length}問をもう一度</button>`:'<span></span>'}</div></div>`; };
 let again=[];
 
-/* ---------- 引き継ぎ（新しい記録を優先して合わせる） ---------- */
-const merge=o=>{ if(!o||typeof o.r!=='object'||!o.r) throw 0; const num=v=>Number.isFinite(v)&&v>=0?v:0; let n=0;
-  for(const k in o.r){ const r=o.r[k]; if(!M[k]||!r) continue; const c={n:num(r.n),o:num(r.o),l:r.l?1:0,t:num(r.t)}, m=S.r[k]; if(!m||c.t>m.t){ S.r[k]=c; n++; } }
-  for(const k in o.star||{}) if(M[k]) S.star[k]=1;
-  for(const k in o.done||{}) if(/^\d{4}-\d\d-\d\d\/\d$/.test(k)&&o.done[k]) S.done[k]=1;
-  for(const k in o.days||{}) if(/^\d{4}-\d\d-\d\d$/.test(k)) S.days[k]=Math.max(S.days[k]||0,num(o.days[k]));
-  for(const e of Array.isArray(o.ex)?o.ex:[]) if(e&&/^\d{4}-\d\d-\d\d$/.test(e.d)&&!S.ex.some(x=>x.t===e.t)) S.ex.push({d:e.d,name:String(e.name),n:num(e.n),ok:num(e.ok),t:num(e.t)});
-  S.ex.sort((a,b)=>a.t-b.t); S.page=Math.min(LAST,Math.max(S.page,num(o.page))); save(); return n; };
-
 /* ---------- 操作 ---------- */
 document.addEventListener('click',async e=>{ const b=e.target.closest('button'); if(!b||b.disabled) return; const d=b.dataset, s=S.ses;
   if(d.tab){ tab=d.tab; draw(1); }
   else if(d.go) go(JSON.parse(d.go));
   else if(d.one) begin([M[d.one]],M[d.one].t);
-  else if(d.page){ S.page=Math.min(LAST,Math.max(1,S.page+ +d.page)); save(); draw(); }
+  else if(d.page){ D.page=[Math.min(LAST,Math.max(1,S.page+ +d.page)),Date.now()]; touch(); draw(); }
   else if(d.f){ F[d.f]=d.f==='n'?+d.v:d.v; draw(); }
   else if(d.ls){ L.st=d.ls; L.n=40; draw(); }
   else if(d.lc!=null){ L.c=+d.lc; L.n=40; draw(); $('#list').scrollIntoView(); }
   else if(d.a!=null){ const k=+d.a; if(s.exam){ s.ans[s.i]=s.ans[s.i]===k?null:k; } else if(s.ans[s.i]==null){ s.ans[s.i]=k; mark(M[s.ids[s.i]],k===0); } save(); show(); }
   else if(d.j!=null){ s.i=+d.j; save(); show(); }
   else if(d.q==='close') close();
-  else if(d.q==='star'){ const id=s.ids[s.i], o=s.exam?s.flag:S.star; if(o[id]) delete o[id]; else o[id]=1; save(); b.setAttribute('aria-pressed',!!o[id]); }
+  else if(d.q==='star'){ const id=s.ids[s.i]; if(s.exam){ if(s.flag[id]) delete s.flag[id]; else s.flag[id]=1; save(); } else setv('star',id,!S.star[id]); b.setAttribute('aria-pressed',!!(s.exam?s.flag:S.star)[id]); }
   else if(d.q==='grid') $('.grid')?show():grid();
   else if(d.q==='prev'){ s.i--; save(); show(); }
   else if(d.q==='next'){ s.i++; save(); show(); }
@@ -329,19 +376,26 @@ document.addEventListener('click',async e=>{ const b=e.target.closest('button');
   else if(d.act==='resume') open();
   else if(d.act==='start'){ let a=of(F.c,F.st); if(F.ord==='rand') a=mix(a); begin(a.slice(0,F.n),F.c.length?'第'+[...F.c].sort((x,y)=>x-y).join('・')+'章':'全分野'); }
   else if(d.act==='more'){ L.n+=40; $('#rows').innerHTML=rows(); }
-  else if(d.act==='copy'){ const {ses,...o}=S, t=JSON.stringify(o); $('#code').value=t; try{ await navigator.clipboard.writeText(t); say('コピーしました'); }catch(x){ $('#code').select(); say('選択した文字をコピーしてください'); } }
-  else if(d.act==='paste'){ try{ const n=merge(JSON.parse($('#code').value)); draw(); say(`${n}問の記録を取り込みました`); }catch(x){ say('コードを読み取れませんでした'); } }
-  else if(d.act==='reset'){ if(confirm('この端末の正誤・★・模試・日程のチェックをすべて消します。元に戻せません。')){ S=blank(); save(); draw(1); say('記録を消しました'); } }
-});
+  else if(b.id==='sync'){ tab='log'; draw(); $('#share').scrollIntoView(); sync(); }
+  else if(d.act==='begin'){ join(rnd(24,'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789')); draw(); $('#share').scrollIntoView(); }
+  else if(d.act==='join'){ const k=codeOf($('#code').value); if(!k) return say('同期リンクを読み取れませんでした'); join(k); draw(); $('#share').scrollIntoView(); say('この端末をつなぎました'); }
+  else if(d.act==='copy'){ try{ await navigator.clipboard.writeText(link()); say('コピーしました'); }catch(x){ prompt('このリンクをコピーしてください',link()); } }
+  else if(d.act==='now'){ status('off','同期しています'); sync(); }
+  else if(d.act==='leave'){ if(confirm('この端末の同期をやめますか？ 記録はこの端末にも、ほかの端末にも残ります。')){ for(const k in R) if(R[k].z!==D.z) delete R[k]; KEYC=''; save(); status('off','同期オフ'); draw(); } }
+  else if(d.act==='reset'){ if(confirm((KEYC?'つないだすべての端末':'この端末')+'の正誤・★・模試・日程のチェックを消します。元に戻せません。')){ D=fresh(Date.now()); R={}; S.ses=null; touch(); sync(); draw(1); say('記録を消しました'); } }});
 document.addEventListener('change',e=>{ const d=e.target.dataset;
-  if(d.done){ if(e.target.checked) S.done[d.done]=1; else delete S.done[d.done]; save(); }
+  if(d.done){ setv('done',d.done,e.target.checked); }
   else if(d.ch){ const c=+d.ch; F.c=e.target.checked?[...F.c,c]:F.c.filter(x=>x!==c); draw(); $('#c'+c).focus({preventScroll:true}); }
-  else if(e.target.id==='pg'){ S.page=Math.min(LAST,Math.max(1,Math.round(+e.target.value)||S.page)); save(); draw(); } });
+  else if(e.target.id==='pg'){ D.page=[Math.min(LAST,Math.max(1,Math.round(+e.target.value)||S.page)),Date.now()]; touch(); draw(); } });
 document.addEventListener('input',e=>{ if(e.target.id==='find'){ L.q=e.target.value; L.n=40; $('#rows').innerHTML=rows(); } });
 document.addEventListener('keydown',e=>{ if($('#quiz').hidden||e.ctrlKey||e.metaKey||e.altKey) return; const k='1234'.indexOf(e.key), o=document.querySelectorAll('.op'); if(k>=0&&o[k]) o[k].click(); else if(e.key==='Escape') close(); });
-addEventListener('pagehide',pause);
-document.addEventListener('visibilitychange',()=>{ const s=S.ses; if(document.hidden) save(); else if(s&&s.exam&&!$('#quiz').hidden){ if(!s.run) s.run=Date.now(); } else if(Q.length&&$('#quiz').hidden) draw(); });
-fetch('questions.json?v=1').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(a=>{ Q=a; Q.forEach(q=>M[q.id]=q); const s=S.ses; if(s){ if(s.ids.some(i=>!M[i])) S.ses=null; else if(s.run) s.run=0; } draw(); })
+addEventListener('pagehide',()=>{ pause(); if(DIRTY) sync(true); });
+addEventListener('hashchange',fromHash); addEventListener('online',()=>sync());
+/* 同じブラウザの別のタブで変わったとき */
+addEventListener('storage',e=>{ if(e.key===KEY&&e.newValue&&Q.length){ const ses=S.ses; load(); if(!$('#quiz').hidden) S.ses=ses; else draw(); } });
+setInterval(()=>{ if(!document.hidden) sync(); },60000);
+document.addEventListener('visibilitychange',()=>{ const s=S.ses; if(document.hidden){ save(); if(DIRTY) sync(true); return; } sync(); if(s&&s.exam&&!$('#quiz').hidden){ if(!s.run) s.run=Date.now(); } else if(Q.length&&$('#quiz').hidden) draw(); });
+fetch('questions.json?v=1').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(a=>{ Q=a; Q.forEach(q=>M[q.id]=q); load(); const s=S.ses; if(s){ if(s.ids.some(i=>!M[i])) S.ses=null; else if(s.run) s.run=0; } save(); draw(); fromHash(); sync(); })
  .catch(()=>{ $('#app').innerHTML=`<p>問題を読み込めませんでした。通信を確かめて、ページを開き直してください。</p>`; });
 }
 </script>
