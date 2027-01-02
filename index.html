@@ -11,7 +11,7 @@
 <link rel='preconnect' href='https://fonts.googleapis.com'>
 <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap'>
 <style>
-/* Layout: 棚に並んだ7つの置き物（押すと各ボードへ）→ いま見ておきたいこと → 絵のついたボード一覧 */
+/* Layout: 棚に並んだ8つの置き物（押すと各ボードへ）→ いま見ておきたいこと → 絵のついたボード一覧 */
 :root{--bg:#fbf3e4;--surface:#fffdf8;--ink:#2b211b;--muted:#75655a;--line:#e8dac3;--wood:#c58f58;--wood-2:#9a6a3c;--wall:#f5e6cb;--dot:#ead6b4;
   --f-d:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Zen Kaku Gothic New',sans-serif;--f-b:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#1b1613;--surface:#27201b;--ink:#f6ece0;--muted:#bda998;--line:#40352d;--wood:#8a6038;--wood-2:#5d3f24;--wall:#2a211a;--dot:#3a2e24;color-scheme:dark}}
@@ -71,8 +71,8 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
 
 /* 色：--c は塗り（白文字が読める濃さ）、--t は文字 */
 .c-poke{--c:#12804c;--t:#0f6e41}.c-goods{--c:#1f6fd6;--t:#1a5fb8}.c-ai{--c:#7a48d8;--t:#6a3bc4}
-.c-event{--c:#cf4520;--t:#b83a18}.c-game{--c:#946200;--t:#805500}.c-pay{--c:#0c7c88;--t:#0a6a75}.c-sake{--c:#2f3f78;--t:#2f3f78}
-@media (prefers-color-scheme:dark){.c-poke{--t:#5fd29a}.c-goods{--t:#83b8ff}.c-ai{--t:#c0a2ff}.c-event{--t:#ff9d7d}.c-game{--t:#f2c14e}.c-pay{--t:#66d0da}.c-sake{--t:#a9b8f0}}
+.c-event{--c:#cf4520;--t:#b83a18}.c-game{--c:#946200;--t:#805500}.c-pay{--c:#0c7c88;--t:#0a6a75}.c-sake{--c:#2f3f78;--t:#2f3f78}.c-study{--c:#c21f48;--t:#b01a40}
+@media (prefers-color-scheme:dark){.c-poke{--t:#5fd29a}.c-goods{--t:#83b8ff}.c-ai{--t:#c0a2ff}.c-event{--t:#ff9d7d}.c-game{--t:#f2c14e}.c-pay{--t:#66d0da}.c-sake{--t:#a9b8f0}.c-study{--t:#ff8fa9}}
 @media (max-width:900px){
   .hero .in{grid-template-columns:1fr}.lead{max-width:none}
   .now{grid-template-columns:1fr}.boards{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -134,13 +134,22 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
     <path d='M30 30c10 4 22 4 32 0M13 92c21 7 45 7 66 0' fill='none' stroke='#4566c4' stroke-width='5'/><path d='M46 50c8 8 13 13 13 20a13 13 0 0 1-26 0c0-7 5-12 13-20z' fill='#4566c4'/>
     <path d='M72 88h42l-5 26c-1 4-3 6-7 6H84c-4 0-6-2-7-6z' fill='#f4ead8'/><ellipse cx='93' cy='88' rx='21' ry='7' fill='#fffaf0'/><ellipse cx='93' cy='89' rx='16' ry='4.6' fill='#4566c4'/><ellipse cx='93' cy='89' rx='9' ry='2.6' fill='#fffaf0'/>
   </symbol>
+  <symbol id='o-study' viewBox='0 0 120 120'>
+    <rect x='10' y='94' width='84' height='26' rx='5' fill='#1b7f4d'/><path d='M18 99h76v16H18z' fill='#fffaf0'/><path d='M18 105h76M18 110h76' stroke='#dccfb6' stroke-width='1.6'/>
+    <path d='M12 20c16-8 32-7 46 3v68c-14-9-30-10-46-3z' fill='#fffaf0'/><path d='M104 20c-16-8-32-7-46 3v68c14-9 30-10 46-3z' fill='#f0e4cd'/>
+    <path d='M21 33c10-3 19-2 28 2M21 46c10-3 19-2 28 2M21 59c10-3 19-2 28 2M21 72c10-3 19-2 28 2' fill='none' stroke='#8b7a6b' stroke-width='3.4' stroke-linecap='round'/>
+    <path d='M21 46c10-3 19-2 28 2' fill='none' stroke='#7fdca6' stroke-width='9' stroke-linecap='round' opacity='.75'/>
+    <path d='M67 35c9-4 18-5 28-2M67 48c9-4 18-5 28-2M67 61c9-4 18-5 28-2' fill='none' stroke='#8b7a6b' stroke-width='3.4' stroke-linecap='round'/>
+    <path d='M62 28 106 22v56l-44 7z' fill='#ff5b7f' opacity='.82'/><path d='M62 28 106 22v9l-44 6z' fill='#ffa3b6' opacity='.7'/>
+    <g transform='rotate(38 98 74)'><rect x='91' y='38' width='14' height='56' fill='#ffc83d'/><rect x='91' y='38' width='5' height='56' fill='#ffe08a'/><rect x='91' y='30' width='14' height='10' rx='3' fill='#e0503a'/><path d='M91 94h14l-7 15z' fill='#f3d9b0'/><path d='m95.500 103 2.500 6 2.500-6z' fill='#2b211b'/></g>
+  </symbol>
 </svg>
 
 <header class='hero'>
   <div class='in'>
     <div>
       <h1>安間の<br><span class='em'>好きなもの</span><br>まとめサイト</h1>
-      <p class='lead'>ポケモン、グッズ、AI、おでかけ、ボードゲーム、日本酒。気になる情報を自動で集めて、棚に並べています。見たいものを選んでください。</p>
+      <p class='lead'>ポケモン、グッズ、AI、おでかけ、ボードゲーム、日本酒、試験勉強。気になる情報を自動で集めて、棚に並べています。見たいものを選んでください。</p>
     </div>
     <nav class='shelf' id='shelf' aria-label='ボードへの近道'></nav>
   </div>
@@ -149,7 +158,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 calc(28px + env(safe-area
   <div id='nowBox' hidden><h2>いま見ておきたいこと</h2><div class='now' id='now'></div></div>
   <div><h2>ボード一覧</h2><div class='boards' id='boards'></div></div>
 </main>
-<footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲーム・家計簿・日本酒を除く）。</div></footer>
+<footer><div class='in'>イラストはこのサイト用に描いたものです。各ボードの情報は毎週土曜の朝に自動で更新します（ボードゲーム・家計簿・日本酒・G検定を除く）。</div></footer>
 
 <script src='assets/board.js?v=2'></script>
 <script>
@@ -179,7 +188,10 @@ const BOARDS = [
     bg:`<rect width='480' height='240' fill='#0c7c88'/><circle cx='240' cy='130' r='130' fill='#1592a0'/><g fill='#ffc83d'>${[[64,188],[64,174],[64,160],[112,188],[112,174],[372,188]].map(([x,y])=>`<rect x='${x-22}' y='${y}' width='44' height='12' rx='6' stroke='#b57e00' stroke-width='2'/>`).join('')}</g><path d='M352 40h78v128l-13-9-13 9-13-9-13 9-13-9-13 9z' fill='#fff'/><path d='M366 62h50M366 80h34M366 98h50M366 116h26' stroke='#9fd3d8' stroke-width='7' stroke-linecap='round'/><path d='M398 136h20' stroke='#cf4520' stroke-width='7' stroke-linecap='round'/><g fill='#8fe3d6'><rect x='40' y='96' width='18' height='42' rx='4'/><rect x='66' y='72' width='18' height='66' rx='4'/><rect x='92' y='52' width='18' height='86' rx='4'/></g>` },
   { title:'ふたりの日本酒帖', short:'日本酒', c:'c-sake', obj:'o-sake', url:'sake/', note:'3,336銘柄',
     desc:'全国の日本酒を甘口・辛口で検索。祐人と陽奈子がいつ飲んだかと、感想のメモを残せます。',
-    bg:`<rect width='480' height='240' fill='#2f3f78'/><circle cx='240' cy='124' r='104' fill='#3d5196'/><g fill='#f4d98a'><path d='M70 206V96M410 206V96' stroke='#d9b95c' stroke-width='5'/>${[0,1,2,3].map(i=>[70,410].map(x=>`<ellipse cx='${x-15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(32 ${x-15} ${104+i*22})'/><ellipse cx='${x+15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(-32 ${x+15} ${104+i*22})'/>`).join('')).join('')}<ellipse cx='70' cy='84' rx='7' ry='14'/><ellipse cx='410' cy='84' rx='7' ry='14'/></g><rect y='206' width='480' height='34' fill='#222e5c'/>` }
+    bg:`<rect width='480' height='240' fill='#2f3f78'/><circle cx='240' cy='124' r='104' fill='#3d5196'/><g fill='#f4d98a'><path d='M70 206V96M410 206V96' stroke='#d9b95c' stroke-width='5'/>${[0,1,2,3].map(i=>[70,410].map(x=>`<ellipse cx='${x-15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(32 ${x-15} ${104+i*22})'/><ellipse cx='${x+15}' cy='${104+i*22}' rx='15' ry='7' transform='rotate(-32 ${x+15} ${104+i*22})'/>`).join('')).join('')}<ellipse cx='70' cy='84' rx='7' ry='14'/><ellipse cx='410' cy='84' rx='7' ry='14'/></g><rect y='206' width='480' height='34' fill='#222e5c'/>` },
+  { title:'G検定 一問一答', short:'G検定', c:'c-study', obj:'o-study', url:'gtest/', note:'344問・試験は1/16',
+    desc:'スマホで解ける一問一答。分野別・間違い直し・ランダム・模試で出題し、正誤を記録します。試験日までの日程つき。',
+    bg:`<rect width='480' height='240' fill='#c21f48'/><path d='M0 0h200L120 240H0z' fill='#d6345c'/><g transform='rotate(-10 84 112)'><rect x='36' y='52' width='100' height='126' rx='8' fill='#fff'/><path d='M52 80h68M52 100h68M52 120h44M52 150h56' stroke='#d9c7cb' stroke-width='7' stroke-linecap='round'/><path d='M52 100h68' stroke='#7fdca6' stroke-width='13' stroke-linecap='round'/></g><g transform='rotate(9 398 112)'><rect x='348' y='52' width='100' height='126' rx='8' fill='#fff'/><circle cx='398' cy='100' r='25' fill='none' stroke='#1b7f4d' stroke-width='9'/><path d='M366 146h64M366 162h42' stroke='#d9c7cb' stroke-width='7' stroke-linecap='round'/></g><rect y='206' width='480' height='34' fill='#8f1434'/>` }
 ];
 const $ = s => document.querySelector(s);
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';');
