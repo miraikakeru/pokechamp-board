@@ -163,7 +163,7 @@ const PLAN=[
  ['2027-01-04','3時間',[['テキスト p.349〜397（第7章の章末問題と第8章）。これで読了'],['一問一答 第9章・第10章',{c:[9,10]}]]],
  ['2027-01-05','3時間',[['一問一答 第3章・第4章',{c:[3,4]}],['問題集 第8章 数理・統計（p.220〜231）。テキストにない範囲'],['一問一答 第8章',{c:[8]}]]],
  ['2027-01-06','1時間',[['一問一答 第5章',{c:[5]}],['ここまでの間違い直し',{m:'ng'}]]],
- ['2027-01-07','45分',[['一問一答 第6章の前半（40問）',{c:[6],n:40}]]],
+ ['2027-01-07','45分',[['一問一答 第6章の前半（60問）',{c:[6],n:60}]]],
  ['2027-01-08','1時間',[['一問一答 第6章の残り',{c:[6]}],['第6章の間違い直し',{m:'ng',c:[6]}]]],
  ['2027-01-09','1時間30分',[['問題集 第11章 総仕上げの問1〜95（p.270〜302）'],['間違えた論点を一問一答で確認',{m:'ng'}]]],
  ['2027-01-10','2時間',[['13:00から、問題集 第11章の問96〜191（p.302〜337）を66分で解く'],['採点と、間違えた問題の解説を読む']]],
@@ -396,7 +396,7 @@ addEventListener('hashchange',fromHash); addEventListener('online',()=>sync());
 addEventListener('storage',e=>{ if(e.key===KEY&&e.newValue&&Q.length){ const ses=S.ses; load(); if(!$('#quiz').hidden) S.ses=ses; else draw(); } });
 setInterval(()=>{ if(!document.hidden) sync(); },60000);
 document.addEventListener('visibilitychange',()=>{ const s=S.ses; if(document.hidden){ save(); if(DIRTY) sync(true); return; } sync(); if(s&&s.exam&&!$('#quiz').hidden){ if(!s.run) s.run=Date.now(); } else if(Q.length&&$('#quiz').hidden) draw(); });
-fetch('questions.json?v=1').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(a=>{ Q=a; Q.forEach(q=>M[q.id]=q); load(); const s=S.ses; if(s){ if(s.ids.some(i=>!M[i])) S.ses=null; else if(s.run) s.run=0; } save(); draw(); fromHash(); sync(); })
+fetch('questions.json?v=2').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(a=>{ Q=a; Q.forEach(q=>M[q.id]=q); load(); const s=S.ses; if(s){ if(s.ids.some(i=>!M[i])) S.ses=null; else if(s.run) s.run=0; } save(); draw(); fromHash(); sync(); })
  .catch(()=>{ $('#app').innerHTML=`<p>問題を読み込めませんでした。通信を確かめて、ページを開き直してください。</p>`; });
 }
 </script>
