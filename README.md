@@ -17,7 +17,7 @@
 - `/kakeibo/` … 今月の支払い（家計簿スプレッドシートを Apps Script 経由で表示・現金払いを入力。家計データはリポジトリに置かない。合言葉が必要）
   - カード明細の取込・要確認は `kakeibo/csv.js`（CSVの読み取り）と `kakeibo/gas/import.gs`（Apps Script に追加するファイル。導入手順は先頭のコメント）。Apps Script に追加するまで、サイトには取込・要確認のタブは出ない
 - `/sake/` … ふたりの日本酒帖（日本酒を甘口・辛口で探し、飲んだ日とメモを残す。銘柄データは さけのわデータ https://sakenowa.com を加工、写真は Wikimedia Commons。`sake/data.json` は `pwsh sake/build.ps1` で作り直す。概要は `sake/curated.txt`、写真の対応は `sake/photos.txt`。飲んだ記録はリポジトリに置かず、端末と、Apps Script 経由のスプレッドシートに保存。合言葉はなく、ページを開いた人は誰でも見て書き込める）
-- `/gtest/` … G検定 一問一答（2027-01-16 の試験用。問題は `gtest/questions.json` の344問で、このサイト用に書き下ろしたもの。`a` の先頭が正解、`p` はテキスト、`b` は問題集の該当ページ。市販の本の文章は載せない。日程は `gtest/index.html` の `PLAN`。解いた記録は端末のブラウザだけに保存）
+- `/gtest/` … G検定 一問一答（2027-01-16 の試験用。問題は `gtest/questions.json` の478問で、このサイト用に書き下ろしたもの。`a` の先頭が正解、`p` はテキスト、`b` は問題集の該当ページ。市販の本の文章は載せない。日程は `gtest/index.html` の `PLAN`。解いた記録は端末のブラウザに保存し、同期を始めた端末どうしではスプレッドシート「G検定の記録」に付属の Apps Script を通して合算する）
 - ボードのデータは `pokechamp/data.json`。毎週土曜1時の自動更新はこの `pokechamp/data.json` を書き換えます。
 - favicon・アイコン・`manifest.webmanifest` はルートに置き、ボードから `../` で参照しています。
 
