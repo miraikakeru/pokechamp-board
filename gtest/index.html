@@ -261,6 +261,7 @@ home(){
     <button class='btn go' data-go='{"m":"exam"}'>模試<small>145問・100分</small></button>
     <button class='btn go' data-go='{"m":"speed"}'>スピード練習<small>50問・33分20秒</small></button>
   </div>
+  <a class='btn go wide' href='sheet.html' style='margin-top:10px;color:inherit;text-decoration:none'>一覧シート<small>要点をA4・4ページ分にまとめた表。印刷用PDFもあります</small></a>
   <h2>進み具合</h2>${bar(t)}${key(t)}<p class='mut'>全${Q.length}問。最後に答えたときの正誤で数えます。</p>
   <h2>テキストの読んだページ</h2>
   <div class='page'><button class='btn' data-page='-1' aria-label='1ページ戻す'>−</button><input id='pg' type='number' inputmode='numeric' min='1' max='${LAST}' value='${S.page}' aria-label='読み終えたページ'><button class='btn' data-page='1' aria-label='1ページ進める'>＋</button><button class='btn' data-page='5'>＋5</button><span>/ ${LAST}</span></div>

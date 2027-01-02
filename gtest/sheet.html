@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang='ja'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<meta name='robots' content='noindex'>
+<meta name='theme-color' content='#c21f48' media='(prefers-color-scheme:light)'>
+<meta name='theme-color' content='#3a0d1b' media='(prefers-color-scheme:dark)'>
+<title>G検定 一覧シート</title>
+<link rel='icon' href='../favicon.svg' type='image/svg+xml'>
+<link rel='apple-touch-icon' href='../apple-touch-icon.png'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap'>
+<style>
+:root{--bg:#fff;--ink:#221a1c;--mut:#6d5f62;--line:#d5cccd;--hero:#c21f48;--mk:#ffe96b;--mki:#111;--warn:#b04d00;--wbg:#fff6ea;color-scheme:light}
+.p1{--c:#1f4e8c;--t:#1f4e8c;--l:#e6eef8}.p2{--c:#a3273f;--t:#a3273f;--l:#fae9ec}.p3{--c:#1c6b4f;--t:#1c6b4f;--l:#e3f2ec}.p4{--c:#6a3d91;--t:#6a3d91;--l:#f0e8f7}
+@media (prefers-color-scheme:dark){:root{--bg:#171113;--ink:#f6ecee;--mut:#bda9ae;--line:#43363a;--hero:#3a0d1b;--mk:#6b5a00;--mki:#fff3b0;--warn:#ffb066;--wbg:#33261a;color-scheme:dark}
+.p1{--t:#8fbcf5;--l:#1d2a3c}.p2{--t:#ff9db0;--l:#3a2026}.p3{--t:#7fd6b4;--l:#1a3229}.p4{--t:#cda6f0;--l:#2e2239}}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif;overflow-x:clip}
+:focus-visible{outline:3px solid var(--hero);outline-offset:2px}
+.in{max-width:1180px;margin:0 auto;padding-inline:max(14px,env(safe-area-inset-left,0px))}
+header{background:var(--hero);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 0 18px}header a{color:#fff;text-underline-offset:3px}
+header .bk{font-size:14px;display:inline-block;padding:8px 0}h1{margin:2px 0 4px;font-size:clamp(26px,6.5vw,38px);line-height:1.2;font-weight:900}header p{margin:0 0 12px;font-size:14px}
+header mark{color:#111;background:#ffe96b}
+.pdf{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border-radius:10px;background:#fff;color:#8f1434!important;font-weight:700;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}nav .in{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-block:6px}
+nav a{display:grid;place-items:center;min-height:46px;border-radius:8px;background:var(--c);color:#fff;text-decoration:none;font-weight:700;font-size:12px;line-height:1.25;text-align:center;padding:3px}
+main{padding-block:6px calc(40px + env(safe-area-inset-bottom,0px))}
+h2{margin:24px 0 12px;font-size:22px;line-height:1.3;font-weight:900;color:var(--t);display:flex;gap:10px;align-items:center}h2 span{background:var(--c);color:#fff;border-radius:8px;min-width:36px;text-align:center}
+.b section{break-inside:avoid;margin:0 0 20px}
+h3{margin:0;font-size:17px;line-height:1.4;color:#fff;background:var(--c);padding:5px 12px;border-radius:8px 8px 0 0}h3 small{font-weight:400;font-size:13px;margin-left:6px}
+table{width:100%;border-collapse:collapse}table+table{margin-top:8px}td,th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:middle;overflow-wrap:anywhere}
+th{background:var(--l);font-weight:700}tr>th:first-child:not(:only-child){width:33%}thead th{text-align:center}td.c{text-align:center}
+b{color:var(--t)}mark{background:var(--mk);color:var(--mki);font-weight:700;padding:0 2px}
+p.k{margin:8px 2px 0}.f{font-weight:700}.nb{border:0;font-size:14px}
+.w{margin:8px 0 0;border:1.5px solid var(--warn);background:var(--wbg);border-radius:8px;padding:8px 12px}.w::before{content:"注意 ";color:var(--warn);font-weight:700}.w.q::before{content:"公式 "}
+.flow{display:grid;grid-template-columns:1fr;gap:4px;margin:8px 0;text-align:center}.flow div{background:var(--l);border:1px solid var(--t);border-radius:8px;padding:6px}.flow i{font-style:normal;color:var(--t);transform:rotate(90deg)}.flow br{display:none}.flow b::after{content:"："}
+svg.g{width:54px;height:30px;display:block;margin:auto;color:var(--t)}
+@media (min-width:860px){.b{column-count:2;column-gap:20px}body{font-size:15px}nav a{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class='in'><a class='bk' href='./'>← G検定 一問一答</a><h1>一覧シート</h1><p><mark>黄色</mark>＝最優先　色文字＝覚える語</p><a class='pdf' href='sheet.pdf'>印刷用PDFを開く（A4・4ページ）</a></div></header>
+<nav aria-label='シートの切り替え'><div class='in'><a class='p1' href='#s1'>1<br>歴史・機械学習</a><a class='p2' href='#s2'>2<br>DLの基礎</a><a class='p3' href='#s3'>3<br>応用・生成AI</a><a class='p4' href='#s4'>4<br>実装・法律・倫理</a></div></nav>
+<main class='in'>
+<section class="p p1" id="s1"><h2><span>1</span>AIの歴史と機械学習</h2><div class="b">
+
+<section><h3>AIブームは「何で解こうとし、なぜ終わったか」</h3><table>
+<tr><th>第一次<br>1950後半〜60年代</th><td><mark>探索・推論</mark></td><td>迷路など<b>トイ・プロブレム</b>しか解けず終了</td></tr>
+<tr><th>第二次<br>1980年代</th><td><mark>知識</mark>（エキスパートシステム）</td><td><mark>知識獲得のボトルネック</mark>で終了</td></tr>
+<tr><th>第三次<br>2010年代〜</th><td><mark>機械学習・特徴表現学習</mark></td><td><b>ビッグデータ</b>＋GPU＋手法の進歩で発展</td></tr></table></section>
+
+<section><h3>年表</h3><table><tr><th>1956</th><td><mark>ダートマス会議</mark>「人工知能」の語が登場</td></tr>
+<tr><th>1960年代</th><td><b>ELIZA</b>（人工無脳の元祖）</td></tr>
+<tr><th>1970年代</th><td><b>MYCIN</b>（感染症の診断）</td></tr>
+<tr><th>1984</th><td><b>Cyc</b>（常識をすべて入力）</td></tr>
+<tr><th>1997</th><td><b>Deep Blue</b>がチェス王者に勝利</td></tr>
+<tr><th>2011</th><td><b>ワトソン</b>がクイズ番組で勝利</td></tr>
+<tr><th>2012</th><td><mark>AlexNet</mark>がILSVRC優勝</td></tr>
+<tr><th>2015</th><td><mark>ResNet</mark>が人間の認識精度を超える</td></tr>
+<tr><th>2016</th><td><b>AlphaGo</b>がイ・セドルに勝利</td></tr>
+<tr><th>2017</th><td><mark>Transformer</mark></td></tr>
+<tr><th>2018</th><td><b>BERT・GPT</b></td></tr>
+<tr><th>2022</th><td><b>ChatGPT</b>公開</td></tr></table></section>
+
+<section><h3>人名 → キーワード</h3><table><tr><th>マッカーシー</th><td>「人工知能」の命名</td></tr>
+<tr><th>サール</th><td><mark>中国語の部屋</mark>、強い／弱いAI</td></tr>
+<tr><th>チューリング</th><td><b>チューリングテスト</b></td></tr>
+<tr><th>ハルナッド</th><td><b>シンボルグラウンディング</b></td></tr>
+<tr><th>サミュエル</th><td>機械学習の定義</td></tr>
+<tr><th>カーツワイル</th><td><mark>シンギュラリティ 2045年</mark></td></tr>
+<tr><th>ワイゼンバウム</th><td>ELIZA</td></tr>
+<tr><th>ルカン</th><td>LeNet（CNNの原型）</td></tr>
+<tr><th>福島邦彦</th><td>ネオコグニトロン</td></tr>
+<tr><th>ヒントン</th><td>ディープラーニングの父の1人</td></tr></table></section>
+
+<section><h3>取り違えやすい「AIの問題」</h3><table>
+<tr><th>フレーム問題</th><td><mark>関係ある事柄だけを選べない</mark></td></tr>
+<tr><th>シンボルグラウンディング</th><td><mark>記号と実世界の意味が結びつかない</mark></td></tr>
+<tr><th>身体性</th><td>知能には、環境と関わる<b>身体</b>が必要</td></tr>
+<tr><th>中国語の部屋</th><td>規則どおり操作できても<b>理解とは限らない</b></td></tr>
+<tr><th>AI効果</th><td>仕組みが分かると「<b>知能ではない</b>」と思う</td></tr>
+<tr><th>イライザ効果</th><td>単純な機械に<b>知性や感情を感じる</b>（逆）</td></tr></table></section>
+
+<section><h3>探索と知識表現</h3><table><tr><th>幅優先</th><td>浅い順。<b>最短経路が分かる</b>、メモリ多</td></tr>
+<tr><th>深さ優先</th><td>行けるだけ深く。メモリ少、<b>最短とは限らない</b></td></tr>
+<tr><th>Mini-Max</th><td>自分は<b>最大</b>、相手は<b>最小</b>の手</td></tr>
+<tr><th>αβ法</th><td>不要な枝を切る。<b>最大</b>を選ぶ局面＝<b>α</b>カット、<b>最小</b>＝<b>β</b>カット</td></tr>
+<tr><th>モンテカルロ</th><td>終局まで<b>ランダム</b>に打ち勝率で評価</td></tr>
+<tr><th>STRIPS</th><td><b>前提条件・行動・結果</b>で計画</td></tr>
+<tr><th>is-a</th><td>継承「ネコは動物」</td></tr>
+<tr><th>part-of</th><td>部分「車輪は自転車の一部」</td></tr>
+<tr><th>ヘビーウェイト<br>オントロジー</th><td>人が<b>厳密</b>に記述（Cyc）</td></tr>
+<tr><th>ライトウェイト<br>オントロジー</th><td><b>自動</b>で関係を発見（ワトソン）</td></tr>
+<tr><th>DENDRAL</th><td>有機化合物の構造推定</td></tr>
+<tr><th>SHRDLU</th><td>積み木の世界を言葉で操作</td></tr></table></section>
+
+<section><h3>AIの4レベル</h3><p class="k">①単純な<b>制御</b>（エアコン）→②<b>探索・推論・知識</b>（掃除ロボット）→③<b>機械学習</b>（検索エンジン）→④<mark>特徴量も学習＝ディープラーニング</mark></p></section>
+
+<section><h3>前処理</h3><p class="k"><b>正規化</b>＝0〜1にそろえる　<b>標準化</b>＝<mark>平均0・分散1</mark>　<b>白色化</b>＝無相関にして標準化<br><b>ワンホット</b>＝該当だけ1　<b>次元の呪い</b>＝次元が増えると必要なデータが急増</p></section>
+
+<section><h3>教師あり学習 <small>正解ラベルあり</small></h3><table>
+<tr><th>線形回帰</th><td><b>回帰</b>。説明変数が複数なら<b>重回帰</b></td></tr>
+<tr><th>ロジスティック回帰</th><td>名前は回帰でも<mark>分類</mark>。シグモイド関数を使う</td></tr>
+<tr><th>SVM</th><td><mark>マージン最大化</mark>。<b>カーネルトリック</b>で計算量を抑え非線形に対応</td></tr>
+<tr><th>k近傍法(kNN)</th><td>近いk個の<b>多数決</b>で分類（教師<b>あり</b>）</td></tr>
+<tr><th>自己回帰(AR)</th><td>時系列。複数の変数なら<b>VAR</b></td></tr></table>
+<table><thead><tr><th>アンサンブル</th><th>学び方</th><th>代表</th></tr></thead>
+<tr><th>バギング</th><td><mark>並列</mark>・多数決や平均</td><td><b>ランダムフォレスト</b></td></tr>
+<tr><th>ブースティング</th><td><mark>逐次</mark>・前の誤りを重視</td><td><b>AdaBoost、XGBoost</b></td></tr>
+<tr><th>スタッキング</th><td>予測結果を別のモデルに入力</td><td>—</td></tr></table></section>
+
+<section><h3>教師なし学習 <small>正解ラベルなし</small></h3><table>
+<tr><th>k-means</th><td>階層<mark>なし</mark>クラスタリング。kは人が決める</td></tr>
+<tr><th>ウォード法</th><td>階層<mark>あり</mark>。結果は<b>デンドログラム</b>（樹形図）</td></tr>
+<tr><th>主成分分析(PCA)</th><td>相関をもとに<b>次元削減</b>。t-SNE・MDS・SVDも次元削減</td></tr>
+<tr><th>トピックモデル(LDA)</th><td>1文書が<b>複数の話題</b>に属せる</td></tr>
+<tr><th>協調フィルタリング</th><td><b>他の利用者</b>の行動で推薦。<mark>コールドスタート</mark>が弱点</td></tr>
+<tr><th>コンテンツベース</th><td><b>商品の特徴</b>で推薦。新商品に強い</td></tr></table></section>
+
+<section><h3>強化学習 <small>報酬の合計を最大にする行動を学ぶ</small></h3><table>
+<tr><th>活用と探索</th><td><b>ε-greedy</b>＝確率εでランダム　<b>UCB</b>＝試行の少ない手を優先</td></tr>
+<tr><th>マルコフ性</th><td>次の状態は<b>今の状態と行動だけ</b>で決まる</td></tr>
+<tr><th>割引率</th><td>将来の報酬を割り引く。0に近いほど<b>目先</b>重視</td></tr>
+<tr><th>Q学習／SARSA</th><td><b>価値</b>を学ぶ。Q学習は<b>最大のQ値</b>、SARSAは<b>実際に取る行動</b>で更新</td></tr>
+<tr><th>方策勾配法</th><td><b>方策を直接</b>学ぶ。代表は<b>REINFORCE</b></td></tr>
+<tr><th>Actor-Critic</th><td>行動役＋評価役。<b>A3C</b>は並列・非同期</td></tr></table></section>
+
+<section><h3>混同行列と評価指標</h3><table class="c"><tr><th></th><th>予測 陽性</th><th>予測 陰性</th><td rowspan="3" class="nb">後半＝<b>予測</b>、前半＝<b>当たり外れ</b><br>見逃し＝<b>偽陰性</b><br>空振り＝<b>偽陽性</b></td></tr><tr><th>正解 陽性</th><td class="c"><b>TP</b> 真陽性</td><td class="c">FN 偽陰性</td></tr><tr><th>正解 陰性</th><td class="c">FP 偽陽性</td><td class="c"><b>TN</b> 真陰性</td></tr></table>
+<table>
+<tr><th>正解率</th><td class="f">(TP＋TN)／全体</td><td>不均衡データでは当てにならない</td></tr>
+<tr><th>適合率</th><td class="f">TP／(TP＋<mark>FP</mark>)</td><td><mark>誤検出</mark>を減らしたい（迷惑メール）</td></tr>
+<tr><th>再現率</th><td class="f">TP／(TP＋<mark>FN</mark>)</td><td><mark>見逃し</mark>を減らしたい（がん検診）</td></tr>
+<tr><th>F値</th><td class="f">2PR／(P＋R)</td><td>適合率と再現率の<b>調和平均</b></td></tr>
+<tr><th>AUC</th><td class="f">ROC曲線の下の面積</td><td>1が最良、<b>0.5＝ランダム</b></td></tr>
+<tr><th>回帰</th><td colspan="2">MSE＝2乗の平均　<b>RMSE</b>＝その平方根　<b>MAE</b>＝絶対値の平均（外れ値に強い）　決定係数＝1に近いほど良い</td></tr>
+<tr><th>AIC・BIC</th><td colspan="2">当てはまりの良さと単純さの両立を測る。<b>小さいほど良い</b>（オッカムの剃刀）</td></tr></table></section>
+
+<section><h3>過学習と検証</h3><table><thead><tr><th></th><th>訓練誤差</th><th>テスト誤差</th><th>対策</th></tr></thead>
+<tr><th>過学習</th><td class="c">小</td><td class="c"><mark>大</mark></td><td>データを増やす・<b>正則化</b>・早期終了・単純なモデル</td></tr>
+<tr><th>未学習</th><td class="c"><mark>大</mark></td><td class="c">大</td><td>複雑なモデル・学習を続ける・正則化を弱める</td></tr></table>
+<p class="k"><b>ホールドアウト</b>＝1回だけ分割　<b>k-分割交差検証</b>＝k回入れ替え（少データ向き・計算は多い）<br><b>検証</b>データ＝調整用　<b>テスト</b>データ＝最後の評価用<br><mark>データリーケージ</mark>＝本来使えない情報が混ざり、精度が<b>見かけだけ高くなる</b></p></section>
+
+</div></section>
+<section class="p p2" id="s2"><h2><span>2</span>ディープラーニングの基礎</h2><div class="b">
+
+<section><h3>活性化関数</h3><table>
+<tr><th>シグモイド</th><td><svg class="g" viewBox="0 0 48 26"><path d="M0 22H48M24 1V25" stroke="#aaa" fill="none"/><path d="M1 21C20 21 21 20 24 13S28 5 47 5" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></td><td>0〜1。微分の最大が<mark>0.25</mark>→<b>勾配消失</b>しやすい</td></tr>
+<tr><th>tanh</th><td><svg class="g" viewBox="0 0 48 26"><path d="M0 13H48M24 1V25" stroke="#aaa" fill="none"/><path d="M1 23C19 23 21 22 24 13S29 3 47 3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></td><td>−1〜1。微分の最大が<b>1</b>→少しましになる</td></tr>
+<tr><th>ReLU</th><td><svg class="g" viewBox="0 0 48 26"><path d="M0 22H48M24 1V25" stroke="#aaa" fill="none"/><path d="M1 22H24L45 2" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></td><td>正はそのまま、負は0。<mark>勾配消失しにくい</mark></td></tr>
+<tr><th>Leaky ReLU</th><td><svg class="g" viewBox="0 0 48 26"><path d="M0 19H48M24 1V25" stroke="#aaa" fill="none"/><path d="M1 24L24 19L43 2" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></td><td><b>負側に小さな傾き</b>。必ずReLUより良いとは限らない</td></tr></table></section>
+
+<section><h3>出力層と誤差関数の組み合わせ</h3><table><thead><tr><th>タスク</th><th>出力層</th><th>誤差関数</th></tr></thead>
+<tr><th>回帰</th><td>恒等写像</td><td><b>平均二乗誤差</b></td></tr>
+<tr><th>2クラス分類</th><td>シグモイド</td><td rowspan="2"><mark>交差エントロピー</mark></td></tr>
+<tr><th>多クラス分類</th><td><mark>ソフトマックス</mark>（合計1）</td></tr>
+<tr><th>距離学習</th><td colspan="2"><b>Contrastive</b>＝2つ組　<b>Triplet</b>＝3つ組</td></tr>
+<tr><th>分布の差</th><td colspan="2"><b>KL情報量</b>。<mark>非対称</mark>（入れ替えると値が変わる）</td></tr></table></section>
+
+<section><h3>勾配の問題 <small>誤差逆伝播法は出力層→入力層へ</small></h3><table>
+<tr><th>勾配消失</th><td>1より小さい値を何度も掛け、<b>入力層側</b>が学べない</td><td>ReLU・<b>スキップ結合</b>・<b>バッチ正規化</b>・初期値・LSTM</td></tr>
+<tr><th>勾配爆発</th><td>勾配が大きくなりすぎ不安定</td><td><b>勾配クリッピング</b></td></tr>
+<tr><th>初期値</th><td colspan="2"><b>Xavier</b>→シグモイド・tanh　<b>He</b>→<b>ReLU</b></td></tr>
+<tr><th>信用割当問題</th><td colspan="2">どの重みに誤差の責任があるか→<b>誤差逆伝播法</b>で解決</td></tr></table></section>
+
+<section><h3>最適化手法 <small>勾配降下法の進化</small></h3><table>
+<tr><th>SGD</th><td>一部のデータを<b>ランダム</b>に選んで更新</td></tr>
+<tr><th>モーメンタム</th><td>前回の更新方向を引き継ぐ（<b>慣性</b>）</td></tr>
+<tr><th>NAG</th><td>モーメンタム改良。<b>少し先</b>の勾配を見る</td></tr>
+<tr><th>AdaGrad</th><td>パラメータごとに<b>学習率を自動調整</b>。やがて更新が止まる</td></tr>
+<tr><th>RMSprop・AdaDelta</th><td>AdaGradの<b>更新停止を改善</b></td></tr>
+<tr><th>Adam</th><td><mark>モーメンタム＋RMSprop</mark></td></tr>
+<tr><th>AdaBound</th><td>Adam＋<b>学習率の上限・下限</b></td></tr></table>
+<p class="k"><b>局所最適解</b>＝周りより低いだけの点　<b>鞍点</b>＝<mark>ある方向で極小、別の方向で極大</mark><br><b>学習率</b>　大→発散・飛び越え　小→遅い・局所解にはまる</p></section>
+
+<section><h3>学習の単位</h3><table><tr><th>バッチ学習</th><td>全データで1回更新</td></tr>
+<tr><th>オンライン学習</th><td>1件ごとに更新</td></tr>
+<tr><th>ミニバッチ</th><td><b>一部ずつ</b>で更新</td></tr>
+<tr><th>エポック</th><td><b>全データを1周</b></td></tr></table>
+<p class="k"><b>イテレーション</b>＝更新回数。1,000件をバッチサイズ100なら<mark>10イテレーション＝1エポック</mark></p></section>
+
+<section><h3>過学習を防ぐ</h3><table>
+<tr><th>L1正則化</th><td>絶対値の和。<mark>重みが0になる＝特徴選択</mark>（ラッソ）</td></tr>
+<tr><th>L2正則化</th><td>2乗の和。<mark>重みを小さくする</mark>（リッジ）</td></tr>
+<tr><th>L0正則化</th><td>0でない重みの<b>個数</b>。計算が大変</td></tr>
+<tr><th>Elastic Net</th><td>L1＋L2</td></tr>
+<tr><th>ドロップアウト</th><td>学習時にノードを<b>ランダムに無効化</b>＝アンサンブルに近い</td></tr>
+<tr><th>早期終了</th><td>検証誤差が上がり始めたら<b>止める</b></td></tr></table>
+<p class="k"><b>ノーフリーランチ定理</b>＝万能の手法はない<br><b>二重降下現象</b>＝誤差が下がる→上がる→<b>また下がる</b></p></section>
+
+<section><h3>ハイパーパラメータ <small>学習前に人が決める値</small></h3><p class="k"><b>グリッドサーチ</b>＝総当たり　<b>ランダムサーチ</b>＝無作為　<b>ベイズ最適化</b>＝過去の結果から有望な値を予測</p></section>
+
+<section><h3>計算装置</h3><p class="k"><b>CPU</b>＝順番に多様な処理　<b>GPU</b>＝<mark>大量の単純計算を並列</mark>　<b>GPGPU</b>＝GPUを画像以外に使う　<b>TPU</b>＝Googleのテンソル計算用</p></section>
+
+<section><h3>正規化4種 <small>どの範囲でそろえるか</small></h3><table><tr><th>バッチ</th><td><mark>ミニバッチ全体</mark>×チャンネルごと</td></tr>
+<tr><th>レイヤー</th><td><mark>1件</mark>×全チャンネル（RNN・Transformer）</td></tr>
+<tr><th>インスタンス</th><td>1件×<b>1チャンネル</b></td></tr>
+<tr><th>グループ</th><td>1件×<b>チャンネルの組</b></td></tr></table></section>
+
+<section><h3>CNN</h3><table>
+<tr><th>畳み込み層</th><td>フィルタで特徴抽出。<b>重み共有</b>でパラメータが少ない</td></tr>
+<tr><th>プーリング層</th><td>最大値・平均値で縮小。<mark>学習パラメータなし</mark></td></tr>
+<tr><th>ストライド</th><td>フィルタの<b>移動幅</b></td></tr>
+<tr><th>パディング</th><td>周囲を埋めて<b>サイズを保つ</b></td></tr>
+<tr><th>GAP</th><td>チャンネルごとに<b>全体を平均</b>→パラメータ激減</td></tr>
+<tr><th>スキップ結合</th><td><mark>層を飛び越えて足す</mark>→深くできる（ResNet）</td></tr>
+<tr><th>Dilated(Atrous)</th><td>すき間を空けて<b>広い範囲</b>を見る</td></tr>
+<tr><th>Depthwise Separable</th><td><b>Depthwise</b>（空間方向）＋<b>Pointwise</b>（1×1、チャンネル方向）で<mark>計算量を削減</mark></td></tr></table>
+<p class="w q">出力サイズ＝<b>(入力＋2×パディング−フィルタ)÷ストライド＋1</b><br>例：入力32、フィルタ5、パディング2、ストライド1 →(32＋4−5)÷1＋1＝<b>32</b></p></section>
+
+<section><h3>RNN <small>時系列・言葉を扱う</small></h3><table>
+<tr><th>RNN</th><td>過去の隠れ状態を使う。学習は<b>BPTT</b></td></tr>
+<tr><th>LSTM</th><td><mark>CEC＋3ゲート（入力・出力・忘却）</mark></td></tr>
+<tr><th>GRU</th><td>軽量版。<mark>2ゲート（リセット・更新）</mark></td></tr>
+<tr><th>双方向RNN</th><td>過去と<b>未来</b>の両方を使う</td></tr>
+<tr><th>Seq2Seq</th><td>エンコーダ＋デコーダ。<b>入出力の長さが違ってよい</b></td></tr>
+<tr><th>教師強制</th><td>学習時、前の時刻の<b>正解</b>を次の入力に使う</td></tr>
+<tr><th>エルマン／ジョルダン</th><td><b>隠れ層</b>を戻す／<b>出力層</b>を戻す</td></tr></table></section>
+
+<section><h3>Attention と Transformer</h3><table>
+<tr><th>Self-Attention</th><td><mark>同じ文の中</mark>の単語どうしの関係</td></tr>
+<tr><th>Source-Target</th><td><mark>入力文と出力文</mark>の関係。Q＝デコーダ、K・V＝エンコーダ</td></tr>
+<tr><th>Multi-Head</th><td>複数のAttentionを<b>並列</b>に使う</td></tr>
+<tr><th>位置エンコーディング</th><td><b>語順</b>の情報を足す</td></tr></table>
+<p class="k">Transformer＝<mark>RNNを使わずAttentionのみ</mark>→<b>並列計算で速い</b>・長い文に強い</p></section>
+
+<section><h3>オートエンコーダ</h3><table>
+<tr><th>オートエンコーダ</th><td>入力を<b>復元</b>。中間層で<b>次元削減</b></td></tr>
+<tr><th>積層</th><td>1層ずつ<b>事前学習</b>→最後にファインチューニング</td></tr>
+<tr><th>VAE</th><td>潜在変数を<mark>確率分布（平均と分散）</mark>で表し<b>生成</b>。派生：β-VAE、InfoVAE</td></tr></table></section>
+
+<section><h3>データ拡張</h3><table><tr><th>Cutout</th><td>一部を<b>一定値</b>で隠す</td></tr>
+<tr><th>Random Erasing</th><td>一部を<b>ランダム値</b>で隠す</td></tr>
+<tr><th>Mixup</th><td>2枚を<b>重ねる</b></td></tr>
+<tr><th>CutMix</th><td>一部を<b>切り貼り</b></td></tr>
+<tr><th>Paraphrasing</th><td>文を<b>言い換え</b></td></tr>
+<tr><th>Noising</th><td>単語を<b>入替・削除・挿入</b></td></tr></table>
+<p class="k"><b>RandAugment</b>＝拡張手法をランダムに選ぶ<br><b>注意</b>：「6」を上下反転すると「9」。意味が変わる拡張は不可</p></section>
+
+</div></section>
+<section class="p p3" id="s3"><h2><span>3</span>画像・言語・音声・強化学習・生成AI</h2><div class="b">
+
+<section><h3>画像認識モデル <small>名前 → 一言</small></h3><table>
+<tr><th>ネオコグニトロン</th><td>福島邦彦。CNNの原点（S細胞・C細胞）</td></tr>
+<tr><th>LeNet</th><td>1998年 ルカン。畳み込み＋プーリング</td></tr>
+<tr><th>AlexNet</th><td><mark>2012年優勝</mark>。ブームの火付け役</td></tr>
+<tr><th>GoogLeNet</th><td>2014年優勝。<mark>Inceptionモジュール</mark></td></tr>
+<tr><th>VGG</th><td>2014年2位。<b>3×3</b>のフィルタを重ねる</td></tr>
+<tr><th>ResNet</th><td><mark>2015年優勝。スキップ結合</mark>・152層</td></tr>
+<tr><th>Wide ResNet</th><td>層を減らし<b>チャンネル数を増やす</b></td></tr>
+<tr><th>DenseNet</th><td>前の<b>全層</b>の出力を<b>連結</b></td></tr>
+<tr><th>SENet</th><td>2017年優勝。<b>チャンネルに重み付け</b></td></tr>
+<tr><th>MobileNet</th><td><b>Depthwise Separable</b>で軽量化</td></tr>
+<tr><th>NASNet／MnasNet</th><td><b>構造を自動探索(NAS)</b>／計算量も考慮</td></tr>
+<tr><th>EfficientNet</th><td><b>深さ・幅・解像度</b>をバランスよく拡大</td></tr>
+<tr><th>ViT／Swin</th><td><b>Transformerを画像に</b>。画像をパッチに分割</td></tr></table></section>
+
+<section><h3>画像のタスク</h3><table>
+<tr><th rowspan="2">物体検出</th><td><mark>2段階</mark>：R-CNN→Fast→<b>Faster R-CNN</b>、FPN（高精度）</td></tr>
+<tr><td><mark>1段階</mark>：<b>YOLO、SSD</b>（高速）</td></tr>
+<tr><th>セマンティック<br>セグメンテーション</th><td><mark>画素ごとにクラス</mark>（同じ種類は区別しない）<br>FCN＝全層畳み込み　SegNet　<b>U-Net</b>＝医療画像<br>PSPNet＝複数の大きさでプーリング　DeepLab＝Atrous</td></tr>
+<tr><th>インスタンス</th><td><mark>物体を1個ずつ区別</mark>。<b>Mask R-CNN</b></td></tr>
+<tr><th>パノプティック</th><td>上の2つの<b>両方</b></td></tr>
+<tr><th>姿勢推定</th><td><b>OpenPose</b>（複数人を同時に）</td></tr></table></section>
+
+<section><h3>自然言語処理</h3><p class="k"><b>形態素解析</b>（単語に分割）→<b>構文解析</b>（係り受け）→<b>意味解析</b>→<b>文脈解析</b></p><table>
+<tr><th>BoW</th><td>単語の<b>出現回数</b>。語順は無視</td></tr>
+<tr><th>TF-IDF</th><td><mark>その文書に多く、他の文書に少ない</mark>語ほど重要</td></tr>
+<tr><th>n-gram</th><td>連続するn個の単位</td></tr>
+<tr><th>word2vec</th><td><b>skip-gram</b>＝<mark>中央→周辺</mark>　<b>CBOW</b>＝<mark>周辺→中央</mark></td></tr>
+<tr><th>fastText</th><td><b>部分文字列</b>も使い、未知語に強い</td></tr>
+<tr><th>ELMo</th><td><b>文脈</b>で意味を変える（双方向LSTM）</td></tr></table>
+<table><thead><tr><th></th><th>BERT</th><th>GPT</th></tr></thead>
+<tr><th>構造</th><td><mark>エンコーダ</mark></td><td><mark>デコーダ</mark></td></tr>
+<tr><th>事前学習</th><td><b>MLM</b>（穴埋め）＋<b>NSP</b>（2文が連続か）</td><td><b>次の単語</b>を予測</td></tr>
+<tr><th>得意・開発</th><td>理解・分類／Google</td><td>文章生成／OpenAI</td></tr></table></section>
+
+<section><h3>大規模言語モデル(LLM)</h3><table>
+<tr><th>スケーリング則</th><td><b>データ・パラメータ・計算量</b>を増やすほど性能が上がる</td></tr>
+<tr><th>創発的能力</th><td>ある規模を超えると<b>急にできる</b>ようになる</td></tr>
+<tr><th>RLHF</th><td><mark>人間の評価</mark>を報酬にして調整（ChatGPT）</td></tr>
+<tr><th>RAG</th><td><mark>外部の文書を検索</mark>して回答に使う</td></tr>
+<tr><th>ハルシネーション</th><td>もっともらしい<b>誤り</b></td></tr>
+<tr><th>LoRA</th><td><b>少ない追加パラメータ</b>だけを学習</td></tr>
+<tr><th>CoT</th><td><b>途中の考え方</b>も書かせる指示</td></tr>
+<tr><th>GLUE</th><td>言語理解の<b>評価テスト集</b></td></tr></table></section>
+
+<section><h3>学習の使い回し</h3><table>
+<tr><th>転移学習</th><td>学習済みモデルを別のタスクへ（主に追加した層を学習）</td></tr>
+<tr><th>ファインチューニング</th><td><b>元の重みも</b>含めて微調整</td></tr>
+<tr><th>Zero／One／Few-shot</th><td>例が<b>0件／1件／少し</b></td></tr>
+<tr><th>自己教師あり</th><td><b>データから正解を自動作成</b>（穴埋めなど）</td></tr>
+<tr><th>半教師あり</th><td>少しの正解あり＋<b>大量の正解なし</b></td></tr>
+<tr><th>破壊的忘却</th><td>新しく学ぶと<b>前の知識を忘れる</b></td></tr></table></section>
+
+<section><h3>生成モデル</h3><table>
+<tr><th>GAN</th><td><mark>生成器と識別器を競わせる</mark>。弱点は<b>モード崩壊</b></td></tr>
+<tr><th>DCGAN</th><td>GANに<b>CNN</b>を採用</td></tr>
+<tr><th>Pix2Pix／CycleGAN</th><td>画像変換。<mark>ペアが必要／不要</mark></td></tr>
+<tr><th>拡散モデル</th><td>ノイズを加え、<b>逆に取り除いて</b>生成</td></tr>
+<tr><th>Flowベース</th><td><b>逆変換できる</b>関数を重ねる</td></tr>
+<tr><th>NeRF</th><td>複数の写真から<b>別の視点</b>の画像（3次元）</td></tr>
+<tr><th>WaveNet</th><td>音声を生成。<b>Dilated Causal</b>畳み込み</td></tr></table></section>
+
+<section><h3>マルチモーダル <small>画像＋文章など</small></h3><table><tr><th>CLIP</th><td>画像と文章の<b>近さ</b>を学ぶ</td></tr>
+<tr><th>DALL-E</th><td><b>文章→画像</b></td></tr>
+<tr><th>Flamingo</th><td>画像＋文→<b>文章のみ</b></td></tr>
+<tr><th>Unified-IO</th><td>幅広いタスクを<b>1つで</b></td></tr></table>
+<p class="k"><b>Image Captioning</b>＝画像→説明文　<b>VQA</b>＝画像について質問に答える</p></section>
+
+<section><h3>音声処理</h3><table>
+<tr><th>PCM</th><td><b>標本化→量子化→符号化</b>でデジタル化(A-D変換)</td></tr>
+<tr><th>FFT</th><td>音を<b>周波数ごとの強さ</b>に分解</td></tr>
+<tr><th>フォルマント</th><td>スペクトル包絡の<b>山</b>。母音の区別に使う</td></tr>
+<tr><th>メル尺度／MFCC</th><td><b>人の聴覚</b>に合わせた尺度／それで得る音色の特徴量</td></tr>
+<tr><th>音素／音韻</th><td><b>その言語で</b>意味を区別する最小単位／<b>言語によらず</b>人が区別できる音</td></tr>
+<tr><th>HMM／CTC</th><td>従来の音響モデル／<b>入出力の長さの違い</b>を空文字で解決</td></tr></table></section>
+
+<section><h3>深層強化学習</h3><table>
+<tr><th>DQN</th><td>Q学習＋DL。<mark>経験再生</mark>・<b>ターゲットネットワーク</b></td></tr>
+<tr><th>改良版</th><td><b>ダブル</b>＝過大評価を防ぐ　<b>デュエリング</b>＝状態価値と優位性に分ける<br><b>ノイジー</b>＝重みにノイズ　<b>Rainbow</b>＝全部入り<br><b>Ape-X</b>＝分散学習　<b>Agent57</b>＝Atari 57種で人超え</td></tr>
+<tr><th>AlphaGo</th><td>囲碁。人の棋譜＋自己対局＋モンテカルロ木探索</td></tr>
+<tr><th>AlphaGo Zero</th><td><mark>自己対局のみ</mark>（棋譜なし）</td></tr>
+<tr><th>AlphaZero</th><td>囲碁＋<b>将棋・チェス</b></td></tr>
+<tr><th>AlphaStar／OpenAI Five</th><td><b>スタークラフト2／Dota2</b></td></tr></table>
+<table><tr><th>sim2real</th><td>シミュレーションで学び<b>現実へ</b></td></tr>
+<tr><th>ドメインランダム化</th><td>条件を<b>ランダムに変え</b>現実との差に強く</td></tr>
+<tr><th>報酬成形</th><td>報酬の<b>設計を調整</b></td></tr>
+<tr><th>模倣学習</th><td><b>手本</b>をまねる</td></tr>
+<tr><th>オフライン</th><td><b>集めたデータだけ</b>で学ぶ</td></tr>
+<tr><th>残差強化学習</th><td>既存の制御との<b>差</b>を学ぶ</td></tr></table></section>
+
+<section><h3>説明可能AI(XAI)</h3><table><tr><th>CAM</th><td>根拠の領域を表示。<mark>GAPが必要</mark></td></tr>
+<tr><th>Grad-CAM</th><td><mark>勾配</mark>を使う。GAP不要</td></tr>
+<tr><th>LIME</th><td><b>単純なモデルで近似</b></td></tr>
+<tr><th>SHAP</th><td><b>シャープレイ値</b>で貢献度</td></tr></table>
+<p class="k"><b>Permutation Importance</b>＝特徴量の値を<b>並べ替え</b>、精度の低下を見る</p></section>
+
+<section><h3>モデルの軽量化</h3><table>
+<tr><th>プルーニング</th><td>重要でない重みを<mark>取り除く</mark></td></tr>
+<tr><th>量子化</th><td>数値を<mark>少ないビット数</mark>で表す</td></tr>
+<tr><th>蒸留</th><td>大きい<b>教師</b>の知識を小さい<b>生徒</b>へ</td></tr>
+<tr><th>宝くじ仮説</th><td>大きな網の中に、<b>同等の精度の小さな網</b>がある</td></tr></table>
+<p class="k"><b>エッジAI</b>＝端末側で処理→<b>低遅延・通信量減・情報が外に出にくい</b></p></section>
+</div></section>
+<section class="p p4" id="s4"><h2><span>4</span>社会実装・数理・法律・倫理</h2><div class="b">
+
+<section><h3>AIプロジェクト</h3><table>
+<tr><th>CRISP-DM</th><td><mark>ビジネス理解→データ理解→データ準備→モデリング→評価→展開</mark>（行き来する）</td></tr>
+<tr><th>CRISP-ML(Q)</th><td>上に<b>運用後の監視・保守</b>と品質保証を追加</td></tr>
+<tr><th>MLOps</th><td><b>開発と運用</b>をつなぎ、継続して改善</td></tr>
+<tr><th>PoC</th><td>本開発の前に<mark>実現できるか検証</mark></td></tr>
+<tr><th>BPR／RPA</th><td><b>業務の流れを根本から見直す</b>／定型作業の自動化</td></tr>
+<tr><th>開発手法</th><td><b>アジャイル</b>＝小さく繰り返す（AI向き）　<b>ウォーターフォール</b>＝順番に進む</td></tr>
+<tr><th>データドリフト</th><td>データの傾向が変わり<b>運用中に精度が低下</b>→再学習</td></tr>
+<tr><th>アノテーション</th><td>データに<b>正解ラベル</b>を付ける。基準の統一が大切</td></tr>
+<tr><th>クラウド</th><td><b>IaaS</b>＝設備　<b>PaaS</b>＝開発環境　<b>SaaS</b>＝完成ソフト　<b>FaaS</b>＝関数を実行</td></tr>
+<tr><th>道具</th><td><b>Docker</b>＝コンテナ型の仮想環境　<b>Jupyter</b>＝ブラウザで実行しながら記録　<b>Web API</b>＝外から予測を呼び出す</td></tr></table></section>
+
+<section><h3>統計の用語</h3><table>
+<tr><th>分散／標準偏差</th><td>散らばり／<b>分散の平方根</b>（元と同じ単位）</td></tr>
+<tr><th>共分散</th><td>一緒に動く程度。<b>単位で値が変わる</b></td></tr>
+<tr><th>相関係数</th><td>共分散÷標準偏差の積。<mark>−1〜1</mark></td></tr>
+<tr><th>偏相関係数</th><td><mark>第3の変数の影響を除いた</mark>相関</td></tr>
+<tr><th>擬似相関</th><td>第3の要因による<b>見かけの</b>相関。相関≠因果</td></tr>
+<tr><th>平均・中央・最頻</th><td>外れ値に弱いのは<b>平均値</b>だけ</td></tr></table>
+<table><tr><th>ベルヌーイ</th><td>成功・失敗が<b>1回</b></td></tr>
+<tr><th>二項</th><td>それを<b>n回</b>した成功回数</td></tr>
+<tr><th>ポアソン</th><td><b>一定期間</b>に起こる回数</td></tr>
+<tr><th>正規</th><td>釣り鐘型。<mark>連続型</mark>（±1σに約68％）</td></tr></table></section>
+
+<section><h3>検定・推定・情報量・距離</h3><table>
+<tr><th>帰無／対立仮説</th><td><b>否定したい</b>（差がない）／<b>示したい</b></td></tr>
+<tr><th>p値</th><td><mark>有意水準(5％など)より小さい→帰無仮説を棄却</mark></td></tr>
+<tr><th>第1種／第2種の過誤</th><td>正しい帰無仮説を<b>棄却</b>／誤った帰無仮説を<b>棄却しない</b></td></tr>
+<tr><th>最尤推定</th><td>手元のデータが<b>最も起こりやすい</b>パラメータを選ぶ</td></tr>
+<tr><th>自己情報量</th><td><b>めったに起きない</b>ほど大。平均が<b>エントロピー</b></td></tr>
+<tr><th>相互情報量</th><td>一方を知ると他方がどれだけ分かるか。<b>独立なら0</b></td></tr>
+<tr><th>距離</th><td><b>ユークリッド</b>＝直線　<b>マンハッタン</b>＝差の合計　<b>マハラノビス</b>＝<b>相関</b>を考慮　<b>コサイン類似度</b>＝<b>向き</b></td></tr></table></section>
+
+<section><h3>落とせない計算</h3><table>
+<tr><th>期待値</th><td>値×確率の合計。サイコロ＝21÷6＝<b>3.5</b></td></tr>
+<tr><th>条件付き確率</th><td class="f">P(A|B)＝P(A∩B)÷P(B)</td></tr>
+<tr><th>ベイズの定理</th><td class="f">P(A|B)＝P(B|A)P(A)÷P(B)</td></tr>
+<tr><th>微分</th><td>xⁿ→<b>nxⁿ⁻¹</b>　例：x²−4x＋5→2x−4＝0→<b>x＝2で最小</b></td></tr></table></section>
+
+<section><h3>個人情報保護法 <small>狭いほど義務が重い</small></h3><table>
+<tr><th>個人情報</th><td>生存する個人を識別できる情報。<b>他と照合</b>して分かるものも含む</td></tr>
+<tr><th>個人識別符号</th><td><b>顔・指紋データ、旅券番号、マイナンバー</b>など。単独で個人情報</td></tr>
+<tr><th>個人データ</th><td><b>データベース化</b>した個人情報</td></tr>
+<tr><th>保有個人データ</th><td>事業者が<b>開示・訂正・削除</b>できるもの</td></tr>
+<tr><th>要配慮個人情報</th><td>病歴・信条・人種・犯罪歴。<mark>取得に原則、本人の同意</mark></td></tr></table>
+<table><thead><tr><th></th><th>仮名加工情報</th><th>匿名加工情報</th></tr></thead>
+<tr><th>復元</th><td><mark>他の情報と照合すれば可能</mark></td><td><mark>できない</mark></td></tr>
+<tr><th>第三者提供</th><td><b>原則禁止</b>（社内の分析用）</td><td><b>同意なしで可能</b>（項目の公表が必要）</td></tr></table>
+<p class="k">第三者への提供は<b>原則、本人の同意</b>。<b>委託・事業承継・共同利用</b>は「第三者」にあたらない</p></section>
+
+<section><h3>知的財産</h3><table>
+<tr><th>著作権法30条の4</th><td>AIの学習目的なら<mark>原則、許諾なしで利用可</mark>。ただし<b>著作権者の利益を不当に害する</b>場合は不可</td></tr>
+<tr><th>AI生成物</th><td>人の<b>創作的な関与</b>がなければ著作物にならない。既存作品への<b>類似性＋依拠性</b>があれば侵害</td></tr>
+<tr><th>著作物でない</th><td><b>アイデア・事実・単なるデータ</b>、アルゴリズム</td></tr>
+<tr><th>特許</th><td><b>新規性・進歩性・産業上の利用可能性</b>。発明者は<b>人間のみ</b></td></tr>
+<tr><th>営業秘密</th><td><mark>秘密管理性・有用性・非公知性</mark></td></tr>
+<tr><th>限定提供データ</th><td>限定提供性・相当蓄積性・電磁的管理性（<b>共有が前提</b>）</td></tr></table></section>
+
+<section><h3>AI開発の契約</h3><div class="flow"><div><b>アセスメント</b><br>秘密保持契約<br>(NDA)</div><i>→</i><div><b>PoC</b><br>導入検証<br>契約</div><i>→</i><div><b>開発</b><br>ソフトウェア<br>開発契約</div><i>→</i><div><b>追加学習</b><br>保守運用契約<br>など</div></div>
+<table><tr><th>請負</th><td><mark>仕事の完成</mark>が義務</td></tr>
+<tr><th>準委任</th><td><mark>作業を行うこと</mark>が目的。<b>AI開発向き</b></td></tr></table>
+<p class="w">AIは<b>性能を事前に保証しにくい</b>。「未知のデータへの精度を保証する」は不適切な選択肢の定番</p></section>
+
+<section><h3>ルールと原則</h3><table>
+<tr><th>人間中心のAI社会原則</th><td>理念：<mark>尊厳・多様性・持続可能性</mark>。目標は<b>AI-Readyな社会</b></td></tr>
+<tr><th>AI事業者ガイドライン</th><td>2024年。<b>開発者・提供者・利用者</b>の3者が対象。法的拘束力なし</td></tr>
+<tr><th>EUのAI規則</th><td><mark>リスクベース</mark>：許容できない（<b>禁止</b>）→高→限定（透明性）→最小</td></tr>
+<tr><th>GDPR</th><td>EUの個人データ保護規則。<mark>EU域外の企業にも適用</mark>されうる</td></tr>
+<tr><th>広島AIプロセス</th><td>2023年 <b>G7</b>。生成AIの国際的な指針</td></tr>
+<tr><th>AI推進法</th><td>日本・2025年。<b>推進が中心、罰則なし</b></td></tr>
+<tr><th>ハードロー／ソフトロー</th><td>法律（強制力あり）／<b>指針・自主ルール</b>（柔軟）</td></tr></table></section>
+
+<section><h3>偏り・公平性</h3><table>
+<tr><th>サンプリングバイアス</th><td><mark>集めたデータ</mark>が偏る</td></tr>
+<tr><th>アルゴリズムバイアス</th><td><mark>AIの出力</mark>が特定の属性に不利になる</td></tr>
+<tr><th>代理変数</th><td>性別を除いても、<b>関連する別の変数</b>から差別が残る</td></tr>
+<tr><th>フィルターバブル</th><td><b>アルゴリズム</b>が好みの情報だけ表示</td></tr>
+<tr><th>エコーチェンバー</th><td><b>似た人どうし</b>で同じ意見が響き合う</td></tr></table></section>
+
+<section><h3>AIへの攻撃 <small>いつ・何を狙うか</small></h3><table>
+<tr><th>敵対的攻撃</th><td><mark>推論時の入力</mark>に細工し誤認識させる</td></tr>
+<tr><th>データ汚染</th><td><mark>学習データ</mark>に不正なデータを混ぜる</td></tr>
+<tr><th>モデル汚染</th><td>細工した<b>学習済みモデル</b>を配る</td></tr>
+<tr><th>モデル窃取／データ窃取</th><td>入出力から<b>モデル</b>／<b>学習データ</b>を推測</td></tr>
+<tr><th>プロンプトインジェクション</th><td>LLMへの<b>指示文</b>で制限を破る</td></tr></table></section>
+
+<section><h3>倫理のキーワード</h3><table>
+<tr><th>〜バイ・デザイン</th><td>プライバシーや安全を<mark>企画・設計の段階から</mark>組み込む</td></tr>
+<tr><th>透明性／説明責任</th><td>情報を<b>開示</b>／結果に<b>責任を負い説明</b></td></tr>
+<tr><th>トレーサビリティ</th><td>データや判断の<b>来歴を追跡</b>できる</td></tr>
+<tr><th>ELSI</th><td><b>倫理・法・社会</b>の課題をまとめて検討</td></tr>
+<tr><th>LAWS／CCW</th><td>自律型致死兵器／その規制を話し合う<b>条約</b></td></tr>
+<tr><th>環境</th><td>大規模な学習は<b>電力・CO₂</b>が多い</td></tr></table></section>
+
+<section><p class="w">法律・倫理は<b>「最も不適切」を選ぶ問題</b>が多い。「必ず」「すべて」「一切」「責任がなくなる」と言い切る選択肢をまず疑う</p></section>
+</div></section>
+</main>
+</body>
+</html>
