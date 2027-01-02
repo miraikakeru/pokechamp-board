@@ -97,7 +97,9 @@ button{cursor:pointer}
 .it .y b{font-family:var(--f-data);font-size:16px}
 .tag{border-radius:6px;padding:0 6px;background:var(--sunk)}
 .tag.cash{background:var(--cash-soft);color:var(--cash);font-weight:700}
-.del{border:1px solid var(--line);background:none;border-radius:8px;font-size:11px;padding:1px 8px;color:var(--muted)}
+.acts{display:flex;gap:6px}
+.del,.edit{border:1px solid var(--line);background:none;border-radius:8px;font-size:12px;min-height:30px;padding:2px 10px;color:var(--muted)}
+.edit{color:var(--accent);font-weight:700}
 .empty{color:var(--muted);text-align:center;padding:28px 0}
 
 /* 内訳 */
@@ -662,13 +664,15 @@ function renderList(){
     `<div class='grp'>${h ? `<div class='grp-h'><b>${esc(h)}</b><span>${list.length}件　<span class='num'>${yen(sumOf(list))}</span></span></div>` : ''}${list.map(r => item(r, showCat)).join('')}</div>`).join('');
 }
 
+// 手入力した行だけ修正できる。カード払いは取込の記録とつながっているので「要確認」で直す
+const canEdit = r => !!(state.info && state.info.features.edit) && state.info.methods.includes(r.method) && (!r.card || r.card === '（カード以外）');
 function item(r, showCat){
-  const isCash = r.method === '現金';
+  const isCash = r.method === '現金', edit = canEdit(r);
   const dt = new Date(r.date + 'T00:00:00');
   const day = state.sort.startsWith('date') || isNaN(dt) ? '' : `<span>${dt.getMonth() + 1}/${dt.getDate()}</span>`;
   const cat = showCat ? `<span class='tag'>${esc(state.sort === 'big' ? (r.mid || '—') : `${r.big || '—'}・${r.mid || '—'}`)}</span>` : '';
   return `<div class='it'><div class='d'>${esc(r.detail || r.mid || '（詳細なし）')}</div>
-    <div class='y'><b>${yen(r.amount)}</b>${isCash ? `<button class='del' type='button' data-r='${r.r}'>取消</button>` : ''}</div>
+    <div class='y'><b>${yen(r.amount)}</b>${edit || isCash ? `<span class='acts'>${edit ? `<button class='edit' type='button' data-r='${r.r}'>修正</button>` : ''}<button class='del' type='button' data-r='${r.r}'>取消</button></span>` : ''}</div>
     <div class='m'>${day}${cat}<span>${esc(r.payer)}</span><span class='tag${isCash ? ' cash' : ''}'>${esc(r.method || '—')}</span>${r.card && r.card !== '（カード以外）' ? `<span>${esc(r.card)}</span>` : ''}${r.kind && r.kind !== '変動費' ? `<span>${esc(r.kind)}</span>` : ''}</div></div>`;
 }
 
@@ -722,11 +726,13 @@ $('#next').onclick = e => e.currentTarget.dataset.ym && load(e.currentTarget.dat
 $('#reload').onclick = () => { other.clear(); trendOpen = false; load(state.month && state.month.ym); };
 
 /* ---------- 現金入力 ---------- */
-let fPayer = '';
+let fPayer = '', editing = null;   // editing＝修正中の行（新しく入力するときは null）
+const was = r => ({ym: state.month.ym, r: r.r, date: r.date, detail: r.detail, amount: r.amount, payer: r.payer, mid: r.mid, method: r.method});
 // よく使う店をすぐ選べるよう、この端末で入力した内容を新しい順に8件まで覚える（金額は覚えない）
 const recents = () => { try { const a = JSON.parse(localStorage.getItem(LS.recent) || '[]'); return Array.isArray(a) ? a : []; } catch { return []; } };
-function openAdd(){
+function openAdd(row){
   const m = state.master; if (!m) return;
+  editing = row ? was(row) : null;
   $('#fDate').value = today(); $('#fDate').min = '2026-11-01';
   $('#fKind').innerHTML = m.kinds.map(k => `<option${k === '変動費' ? ' selected' : ''}>${esc(k)}</option>`).join('');
   const groups = groupBy(m.cats, c => c.big);
@@ -744,16 +750,28 @@ function openAdd(){
   $('#addTitle').textContent = state.info ? '支払いを手入力' : '現金払いを記録';
   $('#fMethod').innerHTML = ((state.info && state.info.methods) || ['現金']).map(x => `<option>${esc(x)}</option>`).join('');
   $('#fDetail').value = ''; $('#fAmount').value = ''; $('#addErr').textContent = '';
+  $('#addSubmit').textContent = row ? '修正を保存' : '記録する';
+  if (row) {
+    $('#addTitle').textContent = '支払いを修正'; $('#recentBox').hidden = true;
+    $('#fDate').value = row.date; $('#fKind').value = row.kind; $('#fMethod').value = row.method; $('#fMid').value = row.mid;
+    $('#fDetail').value = row.detail; $('#fAmount').value = row.amount; fPayer = row.payer; draw();
+  }
   $('#addDlg').showModal();
 }
 $('#addForm').addEventListener('submit', async e => {
   e.preventDefault();
   const amount = Number($('#fAmount').value.replace(/[^\d]/g, ''));
   const body = {action:'add', date: $('#fDate').value, kind: $('#fKind').value, payer: fPayer, mid: $('#fMid').value, detail: $('#fDetail').value.trim(), amount};
-  const err = !body.date ? '日付を入れてください' : !body.mid ? '分類を選んでください' : !body.detail ? '詳細を入れてください' : !(amount > 0) ? '金額を入れてください' : '';
+  const err = !body.date ? '日付を入れてください' : !body.kind ? '区分を選んでください' : !body.payer ? '支払者を選んでください' : !body.mid ? '分類を選んでください' : !body.detail ? '詳細を入れてください' : !(amount > 0) ? '金額を入れてください' : '';
   if (err) { $('#addErr').textContent = err; return; }
-  const btn = $('#addSubmit'); btn.disabled = true; btn.textContent = '記録中…'; $('#addErr').textContent = '';
+  const btn = $('#addSubmit'); btn.disabled = true; btn.textContent = editing ? '保存中…' : '記録中…'; $('#addErr').textContent = '';
   try {
+    if (editing) {
+      const j = await api({...body, action:'updateEntry', method: $('#fMethod').value, was: editing});
+      other.clear(); $('#addDlg').close(); await load(j.updated.ym);
+      toast(j.updated.ym === editing.ym ? '修正しました' : `修正して、${ymLabel(j.updated.ym)}に移しました`);
+      return;
+    }
     // 現金はこれまでの処理のまま。それ以外の決済方法は新しい処理で記録する
     const method = $('#fMethod').value, cash = method === '現金';
     const j = await api(cash ? body : {...body, action:'addEntry', method});
@@ -764,17 +782,19 @@ $('#addForm').addEventListener('submit', async e => {
     if (!cash) load(j.added.ym); else if (state.info) loadInfo();
     toast(`${ymLabel(j.added.ym)}のシート ${j.added.r}行目に記録しました`);
   } catch (err) { $('#addErr').textContent = err.message; }
-  finally { btn.disabled = false; btn.textContent = '記録する'; loadPrev(); }
+  finally { btn.disabled = false; btn.textContent = editing ? '修正を保存' : '記録する'; loadPrev(); }
 });
 $('#addCancel').onclick = () => $('#addDlg').close();
-$('#fab').onclick = openAdd;
+$('#fab').onclick = () => openAdd();
 
 $('#list').addEventListener('click', async e => {
-  const b = e.target.closest('.del'); if (!b) return;
+  const b = e.target.closest('.del,.edit'); if (!b) return;
   const r = state.month.rows.find(x => x.r === Number(b.dataset.r)); if (!r) return;
-  if (!confirm(`この現金払いをスプレッドシートから消します。\n\n${r.date}　${r.detail}　${yen(r.amount)}（${r.payer}）\n\nよろしいですか？`)) return;
+  if (b.classList.contains('edit')) { openAdd(r); return; }
+  if (!confirm(`この支払いをスプレッドシートから消します。\n\n${r.date}　${r.detail}　${yen(r.amount)}（${r.payer}）\n\nよろしいですか？`)) return;
   b.disabled = true;
   try {
+    if (r.method !== '現金') { const ym = state.month.ym; await api({action:'deleteEntry', was: was(r)}); await load(ym); toast('取り消しました'); return; }
     const j = await api({action:'delete', ym: state.month.ym, r: r.r, date: r.date, detail: r.detail, amount: r.amount});
     state.months = j.months; state.month = j.month; render(); toast('取り消しました');
   } catch (err) { toast(err.message); b.disabled = false; }
